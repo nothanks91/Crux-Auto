@@ -1,0 +1,64 @@
+name: Build & Test
+
+# Runs unit tests and builds Power + Play debug APKs on push and pull requests.
+# On push to main or manual dispatch, publishes the Power debug APK to the "beta" prerelease.
+on:
+  push:
+    branches: [ main ]
+    paths-ignore: [ '**.md', 'changelogs/**', 'site/**', '.github/ISSUE_TEMPLATE/**' ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Run unit tests
+        run: ./gradlew --no-daemon :core:testDebugUnitTest :app:testPowerDebugUnitTest
+
+      - name: Build Power & Play debug APKs
+        run: ./gradlew --no-daemon assemblePowerDebug assemblePlayDebug
+
+      - name: Upload Power APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CruxAuto-power-debug
+          path: app/build/outputs/apk/power/debug/*.apk
+
+      - name: Upload Play APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CruxAuto-play-debug
+          path: app/build/outputs/apk/play/debug/*.apk
+
+      - name: Publish to "beta" prerelease
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/power/debug/*.apk CruxAuto-beta.apk
+          cp app/build/outputs/apk/play/debug/*.apk CruxAuto-play-beta.apk
+          SHORT=$(git rev-parse --short HEAD)
+          MSG=$(git log -1 --pretty=%s)
+          NOTES=$(printf 'Crux Auto Beta test build (Power & Play flavors).\n\nBuilt from commit %s: %s\n\nInstall `CruxAuto-beta.apk` for the unlocked Power build (Android Auto Developer Mode -> Unknown sources required):\nhttps://github.com/%s/releases/download/beta/CruxAuto-beta.apk' "$SHORT" "$MSG" "$GITHUB_REPOSITORY")
+          git tag -f beta
+          git push -f origin refs/tags/beta
+          if gh release view beta >/dev/null 2>&1; then
+            gh release upload beta CruxAuto-beta.apk CruxAuto-play-beta.apk --clobber
+            gh release edit beta --title "Beta · $SHORT" --notes "$NOTES" --prerelease --latest=false
+          else
+            gh release create beta CruxAuto-beta.apk CruxAuto-play-beta.apk --title "Beta · $SHORT" --notes "$NOTES" --prerelease --latest=false
+          fi

@@ -1,0 +1,2363 @@
+﻿# Crux · ms translation. Format: english<TAB>translation. See I18n.java.
+Radio	Radio
+Camera	Kamera
+Files	Fail
+Settings	Tetapan
+Music	Muzik
+Navigation	Navigasi
+Browser	Pelayar
+Web browser	Pelayar web
+Head unit	Unit utama
+First choose the Bluetooth music app	Pilih dahulu aplikasi muzik Bluetooth
+Bluetooth music	Muzik Bluetooth
+Couldn't open the app	Tidak dapat membuka aplikasi
+My app	Aplikasi saya
+My vehicle	Kenderaan saya
+Tap to add a photo of your vehicle	Ketik untuk letak gambar kenderaan anda
+Speed	Kelajuan
+Map diagnostics	Diagnostik peta
+Searching for GPS…	Mencari GPS…
+Searching GPS	Mencari GPS
+Live · offline	Langsung · tanpa internet
+Last position · offline	Lokasi terakhir · tanpa internet
+Live map	Peta langsung
+Last known position	Lokasi terakhir diketahui
+Nothing playing	Tiada sedang dimainkan
+Radio, Bluetooth or USB	Radio, Bluetooth atau USB
+Internet on the screen	Internet dari skrin
+Couldn't open “{}”. Long-press it to choose another app.	Tidak dapat membuka «{}». Tekan lama untuk pilih aplikasi lain.
+Button {} · {}	Butang {} · {}
+Change app or function	Tukar aplikasi atau fungsi
+Rename	Tukar nama
+Reset ({})	Tetapkan semula ({})
+Button reset	Butang ditetapkan semula
+Close	Tutup
+Close  ✕	Tutup  ✕
+★  Crux functions (Music, Navigation, Android Auto…)	★  Fungsi Crux (Muzik, Navigasi, Android Auto…)
+What does button {} open?	Apakah yang dibuka butang {}?
+Button {} function	Fungsi butang {}
+Button {} name (empty = the app's name)	Nama butang {} (kosong = nama aplikasi)
+Save	Simpan
+Cancel	Batal
+Saved: {}	Disimpan: {}
+Choose your music app	Pilih aplikasi muzik anda
+Choose your navigation app	Pilih aplikasi navigasi anda
+Automatic · {}	Automatik · {}
+{}\n    → {}	{}\n    → {}
+Good morning	Selamat pagi
+Good afternoon	Selamat petang
+Good evening	Selamat malam
+Player diagnostics	Diagnostik pemain
+Accessibility	Kebolehcapaian
+Turn on “Android Auto album art” (Crux)	Hidupkan «Kulit album Android Auto» (Crux)
+Couldn't open Accessibility	Tidak dapat membuka Kebolehcapaian
+Turn on “AA current track” in Open Headunit	Hidupkan «Trek semasa AA» dalam Open Headunit
+“No installed apps work with this USB accessory”	«Tiada aplikasi berfungsi dengan aksesori USB ini»
+That message is caused by a factory mirroring app (EasyConnection/CarbitLink) that grabs the USB before the app you chose.\n\n1. Unplug the phone.\n2. Settings → Apps → EasyConnection → “Clear data”.\n3. Turn the car off and on.\n4. In Open Headunit → USB, if your phone shows as “Ignored”, tap it to allow it.	Notis itu berpunca daripada aplikasi cerminan kilang (EasyConnection/CarbitLink) yang mengambil USB sebelum aplikasi pilihan anda.\n\n1. Cabut telefon.\n2. Tetapan → Aplikasi → EasyConnection → «Padam data».\n3. Matikan dan hidupkan semula kereta.\n4. Dalam Open Headunit → USB, jika telefon anda tertera sebagai «Diabaikan», ketik untuk benarkan.
+Open EasyConnection	Buka EasyConnection
+No mirroring apps installed	Tiada aplikasi cerminan dipasang
+Exporting… this can take a minute	Mengeksport… mungkin ambil masa seminit
+Diagnostics ready	Diagnostik siap
+Saved to:\n{}\n\nCopy the CruxDiag folder to a USB drive and attach it to an issue in the Crux repository on GitHub.	Disimpan di:\n{}\n\nSalin folder CruxDiag ke pemacu USB dan lampirkannya dalam «issue» repositori Crux di GitHub.
+12 hours	12 jam
+24 hours	24 jam
+Automatic	Automatik
+Auto	Auto
+12 hours (a.m./p.m.)	12 jam (a.m./p.m.)
+Time format	Format masa
+Applies when Crux restarts	Berkesan selepas Crux dimulakan semula
+Red	Merah
+Orange	Oren
+Yellow	Kuning
+Green	Hijau
+Teal	Firuz
+Blue	Biru
+Purple	Ungu
+Pink	Merah jambu
+Silver	Perak
+Welcome to Crux	Selamat datang ke Crux
+Let's set up the launcher your way: your name, your vehicle, the color and the photo. It takes less than a minute and you can change it later with the gear ⚙.	Mari sesuaikan pelancar ikut citarasa anda: nama, kenderaan, warna dan gambar anda. Kurang dari seminit dan boleh ditukar kemudian dengan gear ⚙.
+Start	Mula
+What's your name?	Siapa nama anda?
+Vehicle name (e.g. Mazda 2, Spark GT)	Nama kenderaan (cth.: Mazda 2, Spark GT)
+Short tag (trim or plate). Leave it empty if you don't want one	Label pendek (varian atau plat). Biarkan kosong jika tidak mahu
+Later	Kemudian
+Not found	Tidak dijumpai
+Which app does each button open?	Aplikasi apa yang dibuka setiap butang?
+Looks good	Dah elok
+Next	Seterusnya
+Accent color	Warna aksen
+Choose another photo	Pilih gambar lain
+Remove the photo	Buang gambar
+Choose photo	Pilih gambar
+Vehicle photo	Gambar kenderaan
+Where should we get the photo from?	Dari mana ambil gambar?
+Tip: use a side or front photo of the car on a plain background (white, gray or sky). The background is removed automatically.	Petua: guna gambar kereta dari sisi atau depan dengan latar polos (putih, kelabu atau langit). Latar akan dibuang sendiri.
+Storage / USB	Storan / USB
+Gallery	Galeri
+Choose the photo	Pilih gambar
+Looking for photos…	Mencari gambar…
+No photos found (.jpg/.png). Copy them to the USB drive or to Download.	Tiada gambar dijumpai (.jpg/.png). Salin ke pemacu USB atau ke Download.
+Removing the background…	Membuang latar…
+Couldn't open the image	Tidak dapat membuka imej
+Couldn't open the image: {}	Tidak dapat membuka imej: {}
+The photo already has a transparent background	Gambar sudah berlatar lutsinar
+No plain background detected (it will be used as is)	Tiada latar polos dikesan (akan digunakan seadanya)
+Preview · level {} of 4	Pratonton · tahap {} daripada 4
+Preview · level {} of 4 (also removes the floor reflection)	Pratonton · tahap {} daripada 4 (turut buang pantulan lantai)
+Use this one	Guna ini
+Photo saved	Gambar disimpan
+Couldn't save the photo	Tidak dapat menyimpan gambar
+Remove more background	Buang lagi latar
+Removing more background…	Membuang lagi latar…
+Not a valid image	Bukan imej yang sah
+Chosen app	Aplikasi dipilih
+CarPlay needs an Apple authentication chip inside the head unit, so it can't be enabled with an app alone.\n\n• If your screen has built-in CarPlay, long-press this button and choose its app (ZLink, CarLink, TLink…).\n• If not, you can use a USB CarPlay adapter for Android screens (Carlinkit/AutoKit style): install its app and this button will open it.	CarPlay memerlukan cip pengesahan Apple dalam unit utama, jadi ia tidak boleh dihidupkan dengan aplikasi sahaja.\n\n• Jika skrin anda ada CarPlay terbina dalam, tekan lama butang ini dan pilih aplikasinya (ZLink, CarLink, TLink…).\n• Jika tidak, anda boleh guna penyesuai CarPlay USB untuk skrin Android (jenis Carlinkit/AutoKit): pasang aplikasinya dan butang ini akan membukanya.
+Got it	Faham
+Choose app	Pilih aplikasi
+Back to home	Kembali ke utama
+Your vehicle	Kenderaan anda
+Appearance	Penampilan
+Connection	Sambungan
+Shortcuts & apps	Pintasan & aplikasi
+Map & weather	Peta & cuaca
+System	Sistem
+About	Perihal
+Details	Butiran
+Your name	Nama anda
+Shown in the home screen greeting	Dipaparkan dalam ucapan skrin utama
+Vehicle name	Nama kenderaan
+Tag	Label
+Trim or plate. Leave it empty to hide it	Varian atau plat. Biarkan kosong untuk sembunyikan
+Tag (empty to hide it)	Label (kosong untuk sembunyikan)
+Photo	Gambar
+It's cropped and its background removed automatically	Dipotong dan latarnya dibuang automatik
+Set	Ditetapkan
+No photo	Tiada gambar
+Language	Bahasa
+Automatic: the system's language	Automatik: ikut sistem
+Theme	Tema
+Mode	Mod
+Automatic: light from 6 a.m. to 6 p.m.	Automatik: cerah 6 pagi hingga 6 petang
+Dark	Gelap
+Light	Cerah
+Color	Warna
+Buttons, player ring, route and tags	Butang, gelang pemain, laluan dan label
+Clock	Jam
+Phone	Telefon
+How to connect the phone	Cara sambung telefon
+The app that opens when connecting via USB	Aplikasi yang dibuka bila disambung melalui USB
+Ask	Tanya
+Android Auto app	Aplikasi Android Auto
+Orange button on the center card	Butang oren pada kad tengah
+CarPlay app	Aplikasi CarPlay
+Needs a screen with CarPlay or an adapter	Perlu skrin dengan CarPlay atau penyesuai
+None	Tiada
+Help	Bantuan
+The phone says “No installed apps work…”	Telefon memaparkan «Tiada aplikasi berfungsi…»
+How to stop EasyConnection from grabbing the USB	Cara elak EasyConnection mengambil USB
+Bottom bar (long-press them on the home screen to change them)	Bar bawah (tekan lama di utama untuk tukar)
+App: {}	Aplikasi: {}
+Function: {}	Fungsi: {}
+Preferred apps	Aplikasi pilihan
+Opens when you tap the player	Dibuka bila ketik pemain
+Tap to choose	Ketik untuk pilih
+Opens with the map button	Dibuka dengan butang peta
+App for each function	Aplikasi setiap fungsi
+The app that plays Bluetooth audio (used to switch the sound)	Aplikasi yang membunyikan Bluetooth (digunakan untuk alih bunyi)
+Review all buttons	Semak semua butang
+Quick list of what each one opens, like in the setup wizard	Senarai ringkas apa yang dibuka setiap satu, seperti dalam wizard
+Reset	Ditetapkan semula
+Reset shortcuts	Tetapkan semula pintasan
+The bar goes back to default and factory apps are searched again	Bar kembali seperti biasa dan aplikasi kilang dicari semula
+Shortcuts reset	Pintasan ditetapkan semula
+Weather	Cuaca
+Show the weather	Tunjuk cuaca
+At the top, next to the greeting (needs internet)	Di atas, sebelah ucapan (perlu internet)
+Unit	Unit
+City	Bandar
+Empty = automatic via GPS	Kosong = automatik melalui GPS
+{} (GPS)	{} (GPS)
+City (empty = automatic via GPS)	Bandar (kosong = automatik melalui GPS)
+Preferred navigation app	Aplikasi navigasi pilihan
+Opens with the map button (Waze, Maps, OsmAnd…)	Dibuka dengan butang peta (Waze, Maps, OsmAnd…)
+Map	Peta
+Map brightness	Kecerahan peta
+Dark mode only	Mod gelap sahaja
+Low	Rendah
+Medium	Sederhana
+High	Tinggi
+Sources tried and errors	Sumber dicuba dan ralat
+Map unavailable	Peta tidak tersedia
+Map source (advanced)	Sumber peta (lanjutan)
+Custom URL with {z}/{x}/{y}	URL sendiri dengan {z}/{x}/{y}
+Custom	Tersuai
+Tile URL {z}/{x}/{y} (empty = automatic)	URL jubin {z}/{x}/{y} (kosong = automatik)
+© OpenStreetMap contributors	© Penyumbang OpenStreetMap
+Music app	Aplikasi muzik
+Preferred music app	Aplikasi muzik pilihan
+Opens when you tap the player on the home screen	Dibuka bila ketik pemain di utama
+Now playing	Sedang dimainkan
+Android Auto album art	Kulit album Android Auto
+Reads the Open Headunit notification (accessibility)	Membaca notifikasi Open Headunit (kebolehcapaian)
+On	Hidup
+Off	Mati
+Music from any app	Muzik dari mana-mana aplikasi
+Android 5+: notification access	Android 5+: akses notifikasi
+Couldn't open the setting	Tidak dapat membuka tetapan
+Active source, notification reader and Bluetooth	Sumber aktif, pembaca notifikasi dan Bluetooth
+Bluetooth audio	Audio Bluetooth
+Back to Bluetooth when Android Auto disconnects	Kembali ke Bluetooth bila Android Auto diputuskan
+When the cable is unplugged, briefly opens the Bluetooth music app so the sound keeps playing over Bluetooth	Bila kabel dicabut, buka sekejap aplikasi muzik Bluetooth supaya bunyi terus melalui Bluetooth
+Listen to Bluetooth	Dengar Bluetooth
+On this screen, tap ▶ on the home screen: Crux switches the sound to Bluetooth (for example, coming from the radio)	Pada skrin ini, ketik ▶ di utama: Crux mengalih bunyi ke Bluetooth (contohnya, jika sebelum ini dari radio)
+Switch to Bluetooth when you press play on the phone (beta)	Alih ke Bluetooth bila tekan main di telefon (percubaan)
+Briefly opens “Bluetooth audio” and comes back. Some screens don't detect play from the phone	Buka sekejap «Audio Bluetooth» dan kembali. Sesetengah skrin tidak mengesan main dari telefon
+Try now	Cuba sekarang
+Briefly opens “Bluetooth audio” and returns home	Buka «Audio Bluetooth» sekejap dan kembali ke utama
+Open the Bluetooth music app when the phone connects	Buka aplikasi muzik Bluetooth bila telefon disambung
+For screens that only play Bluetooth with their app open: opens it for a moment and returns home	Untuk skrin yang hanya membunyikan Bluetooth dengan aplikasinya dibuka: bukanya sekejap dan kembali ke utama
+Bluetooth music app	Aplikasi muzik Bluetooth
+The one that plays Bluetooth on this screen	Yang membunyikan Bluetooth pada skrin ini
+Time before returning home	Masa sebelum kembali ke utama
+Raise it if the audio cuts out when returning	Naikkannya jika audio terputus semasa kembali
+Opens the Bluetooth music app and returns home	Buka aplikasi muzik Bluetooth dan kembali ke utama
+Advanced	Lanjutan
+Extra music broadcasts	Siaran muzik tambahan
+Broadcast names from other head units	Nama siaran (broadcast) unit utama lain
+Extra broadcast actions (comma separated)	Tindakan siaran tambahan (dipisahkan koma)
+Head unit settings	Tetapan unit utama
+The screen's settings (the brand's own, if any)	Tetapan skrin (yang berjenama jika ada)
+Setup wizard	Wizard persediaan awal
+Name, vehicle, color and photo	Nama, kenderaan, warna dan gambar
+Compatibility	Keserasian
+What works on this screen	Apa yang berfungsi pada skrin ini
+Each feature, the Android version it needs and its status here	Setiap fungsi, dari Android mana ia disokong dan statusnya di sini
+Support	Sokongan
+Export diagnostics	Eksport diagnostik
+Saves information about the audio apps to internal storage	Simpan maklumat aplikasi audio ke storan dalaman
+This screen:	Skrin ini:
+Note: the screen says Android {}, but inside it's {}.	Perhatian: skrin menyatakan Android {}, tetapi sebenarnya {}.
+Requires:	Memerlukan:
+Here:	Di sini:
+Home, map, weather, speedometer	Utama, peta, cuaca, meter kelajuan
+Track and album art over Bluetooth	Trek dan kulit album melalui Bluetooth
+factory Bluetooth app detected	aplikasi Bluetooth kilang dikesan
+depends on the brand	bergantung pada jenama
+Home ▶ button switches the sound to Bluetooth	Butang ▶ di utama mengalih bunyi ke Bluetooth
+Clinkway / Autochips screens	Skrin Clinkway / Autochips
+works even coming from the radio	berfungsi walaupun dari radio
+on other brands: “Open the Bluetooth music app when the phone connects”	pada jenama lain: «Buka aplikasi muzik Bluetooth semasa menyambung»
+on	hidup
+off; some screens don't detect play from the phone	mati; sesetengah skrin tidak mengesan main dari telefon
+Android Auto album art (Open Headunit)	Kulit album Android Auto (Open Headunit)
+Android 4.1+ · accessibility	Android 4.1+ · kebolehcapaian
+accessibility not turned on yet	kebolehcapaian belum dihidupkan
+Music from any app (Spotify, YouTube…)	Muzik dari mana-mana aplikasi (Spotify, YouTube…)
+notification access not granted yet	akses notifikasi belum diberikan
+not available on {}	tidak tersedia pada {}
+Android Auto with Open Headunit	Android Auto dengan Open Headunit
+Android 4.1+ · USB cable	Android 4.1+ · kabel USB
+Open Headunit installed	Open Headunit dipasang
+Open Headunit not installed yet	Open Headunit belum dipasang
+Screen's own Android Auto / CarPlay	Android Auto / CarPlay skrin
+If the screen has it	Jika skrin menyokongnya
+not detected	tidak dikesan
+Screen with CarPlay or USB adapter	Skrin dengan CarPlay atau penyesuai USB
+Map with secure internet (TLS 1.2)	Peta dengan internet selamat (TLS 1.2)
+Android 4.1+ (Crux enables it)	Android 4.1+ (Crux mengaktifkannya)
+on Android 4.x only some map servers respond	pada Android 4.x hanya sesetengah pelayan peta bertindak balas
+Install updates from the app	Pasang kemas kini dari aplikasi
+asks for “Install unknown apps” permission	minta kebenaran «Pasang aplikasi tidak dikenali»
+No crashes logged	Tiada kegagalan direkodkan
+Crash log	Log kegagalan
+Clear	Cerah
+Log cleared	Log dipadam
+Free and open source. A new life for Android car screens.	Percuma dan sumber terbuka. Hayat baharu untuk skrin Android kereta.
+Version	Versi
+Screen's Android	Android skrin
+Actual: {} · see what works here	Sebenar: {} · lihat apa yang berfungsi di sini
+Unexpected crashes or freezes of Crux on this screen	Ranap atau sekat luar jangkaan Crux pada skrin ini
+No crashes	Tiada kegagalan
+View	Lihat
+Updates	Kemas kini
+Installed from {}	Dipasang dari {}
+Updates arrive through that app	Kemas kini tiba melalui aplikasi itu
+Also notify about versions on GitHub	Maklumkan juga versi di GitHub
+Check for updates automatically	Semak kemas kini automatik
+Optional: GitHub downloads don't go through the store's review	Pilihan: muat turun GitHub tidak melalui semakan kedai
+When Crux opens with internet, once a day	Apabila Crux dibuka dengan internet, sekali sehari
+Updates from GitHub	Kemas kini dari GitHub
+You installed Crux from {}. If you turn this on, Crux will check the versions published at github.com/{} once a day and offer to download them from there.\n\nThose downloads don't go through the store's review. GitHub may have a version a little before the store.	Anda memasang Crux dari {}. Jika dihidupkan, Crux akan menyemak versi yang diterbitkan di github.com/{} sekali sehari dan menawarkan muat turun dari sana.\n\nMuat turun itu tidak melalui semakan kedai. GitHub mungkin ada versi sedikit lebih awal daripada kedai.
+Turn on	Hidupkan
+Update channel	Saluran kemas kini
+Check for updates	Cari kemas kini
+Not checked yet	Belum disemak lagi
+Last checked: {}	Semakan terakhir: {}
+Community	Komuniti
+Star it on GitHub	Beri bintang di GitHub
+Helps more people find Crux	Bantu lebih ramai temui Crux
+Give it a star ⭐	Beri bintang ⭐
+Open the repository and tap “Star”. Thanks!	Buka repositori dan ketik «Star». Terima kasih!
+Donate	Derma
+If Crux brought your screen back to life, buy me a coffee	Jika Crux menghidupkan semula skrin anda, belanja saya kopi
+Support the project ☕	Sokong projek ☕
+Crux is free. Donations help maintain it and test it on more screens.	Crux adalah percuma. Derma membantu mengekalkannya dan mengujinya pada lebih banyak skrin.
+Report a problem or suggest something	Laporkan masalah atau beri cadangan
+Create an issue on GitHub (attach the diagnostics)	Cipta «issue» di GitHub (lampirkan diagnostik)
+Report a problem	Laporkan masalah
+Tell us your screen model and its Android version. You can attach the CruxDiag folder (System → Export diagnostics).	Nyatakan model skrin dan versi Android anda. Anda boleh lampirkan folder CruxDiag (Sistem → Eksport diagnostik).
+Source code	Kod sumber
+GPL-3.0 license	Lesen GPL-3.0
+Credits & licenses	Kredit & lesen
+License	Lesen
+Maps	Peta
+© OpenStreetMap contributors, OpenTopoMap, Esri	© Penyumbang OpenStreetMap, OpenTopoMap, Esri
+Open Headunit (GPL-3.0) · Android Auto is a Google trademark	Open Headunit (GPL-3.0) · Android Auto ialah tanda dagangan Google
+QR codes	Kod QR
+Icons	Ikon
+Root certificates	Sijil punca
+Checking for updates…	Mencari kemas kini…
+Couldn't check	Tidak dapat menyemak
+This screen couldn't connect to GitHub ({}). You can check the versions from your phone:	Skrin ini tidak dapat menyambung ke GitHub ({}). Anda boleh semak versi dari telefon anda:
+You have the latest version ({})	Anda ada versi terkini ({})
+Sources checked:\n{}	Sumber disemak:\n{}
+incompatible encryption	enkripsi tidak serasi
+no internet	tanpa internet
+no internet / DNS	tanpa internet / DNS
+timed out	masa tamat
+network error	ralat rangkaian
+your app store	kedai aplikasi anda
+You have {} · new: {}	Anda ada {} · baharu: {}
+Improvements and fixes.	Penambahbaikan dan pembetulan.
+New Crux version	Versi baharu Crux
+You have {} · on GitHub: {}\nUpdate from {} when it arrives. Downloading from GitHub skips the store's review.	Anda ada {} · di GitHub: {}\nKemas kini dari {} bila tiba. Muat turun dari GitHub melangkau semakan kedai.
+View on GitHub	Lihat di GitHub
+Download from GitHub:	Muat turun dari GitHub:
+Download and install	Muat turun dan pasang
+Download the new version from:	Muat turun versi baharu dari:
+Skip this version	Langkau versi ini
+Downloading Crux {}…	Memuat turun Crux {}…
+Download it from your phone	Muat turun dari telefon anda
+This screen couldn't download the file. Scan the code, download the APK and copy it via USB.	Skrin ini tidak dapat memuat turun fail. Imbas kod, muat turun APK dan pindahkan melalui USB.
+Enjoying Crux?	Menikmati Crux?
+If you like using Crux, give it a star on GitHub. And if it brought your screen back to life, consider buying me a coffee ☕	Jika anda suka menggunakan Crux, beri bintang di GitHub. Dan jika ia menghidupkan semula skrin anda, pertimbangkan untuk belanja saya kopi ☕
+Give a star	Beri bintang
+Crux is free. Donations help maintain it.	Crux adalah percuma. Derma membantu mengekalkannya.
+Scan it with your phone's camera or go to:	Imbas dengan kamera telefon anda atau pergi ke:
+Open here	Buka di sini
+No browser available	Tiada pelayar tersedia
+Open Headunit · USB	Open Headunit · USB
+Tap to install	Ketik untuk pasang
+Screen or adapter	Skrin atau penyesuai
+Choose your screen's settings app	Pilih aplikasi tetapan skrin anda
+Couldn't open settings	Tidak dapat membuka tetapan
+Couldn't find the {} app. Choose it from the list.	Aplikasi {} tidak dijumpai. Pilih dari senarai.
+↺  Automatic (default)	↺  Automatik (lalai)
+Which app opens “{}”?	Apakah aplikasi yang membuka «{}»?
+This screen doesn't have built-in Android Auto.\n\nInstall the free app “Open Headunit” (github.com/andreknieriem/headunit-revived): copy its APK to the USB drive or to Download and tap the button again. Then connect the phone with a USB cable.	Skrin ini tiada Android Auto terbina dalam.\n\nPasang aplikasi percuma «Open Headunit» (github.com/andreknieriem/headunit-revived): salin APK-nya ke pemacu USB atau ke Download dan ketik butang semula. Kemudian sambung telefon dengan kabel USB.
+Android Auto via USB cable (needs the Android Auto app on the phone)	Android Auto melalui kabel USB (perlu aplikasi Android Auto di telefon)
+Screen mirroring (needs the CarbitLink app on the phone)	Cerminan skrin (perlu aplikasi CarbitLink di telefon)
+Android Auto / CarPlay built into the screen	Android Auto / CarPlay terbina dalam skrin
+Another app…	Aplikasi lain…
+How do you want to connect your phone?	Bagaimana anda mahu sambung telefon anda?
+Connection: {}. Change it by long-pressing the button.	Sambungan: {}. Tukarnya dengan menekan lama butang.
+the browser	pelayar
+“{}” needs a newer Android than this screen has. Opening the factory browser.	«{}» memerlukan Android lebih baharu daripada skrin ini. Membuka pelayar kilang.
+No browser found. Long-press it to choose one.	Tiada pelayar dijumpai. Tekan lama untuk pilih satu.
+Allow “Install unknown apps” for Crux and tap again.	Benarkan «Pasang aplikasi tidak dikenali» untuk Crux dan ketik semula.
+Turn on “Unknown sources” and tap again.	Hidupkan «Sumber tidak dikenali» dan ketik semula.
+Couldn't prepare {}	Tidak dapat menyediakan {}
+Couldn't open the installer for {}	Tidak dapat membuka pemasang untuk {}
+Apps  ·  Android {} (API {})	Aplikasi · Android {} (API {})
+Partly cloudy	Sebahagian mendung
+Cloudy	Mendung
+Fog	Kabus
+Drizzle	Renyai
+Rain	Hujan
+Snow	Salji
+Storm	Ribut
+Live map off	Peta langsung dimatikan
+Performance	Prestasi
+Turn it off if the screen is slow: a decorative map stays and the speedometer keeps working	Matikannya jika skrin perlahan: peta hiasan kekal dan meter kelajuan terus berfungsi
+Crux isn't your home screen yet	Crux belum menjadi skrin utama anda
+That's why the factory menu shows up when you start the car or tap Home.\n\nTap “Set now”, choose Crux and then “Always”.	Sebab itu menu kilang muncul bila kereta dihidupkan atau bila ketik Utama.\n\nKetik «Tetapkan sekarang», pilih Crux kemudian «Sentiasa».
+Set now	Tetapkan sekarang
+Not now	Bukan sekarang
+Don't ask again	Jangan tanya lagi
+Choose Crux and tap “Always”	Pilih Crux dan ketik «Sentiasa»
+Done: Crux is your home screen	Siap: Crux ialah skrin utama anda
+Set Crux manually	Tetapkan Crux manual
+Some screens don't show the list to choose from. Try this:\n\n1. Tap the screen's Home button (the house). If it asks which app to use, choose Crux → Always.\n2. If it doesn't ask: in the screen's settings look for Apps → Default apps → Home app and choose Crux.\n3. On Android 10 or newer, don't choose it from the screen's factory mode (“Launcher”, “Interface” or “UI”): on some brands that leaves other apps unable to open. On Android 4 to 9 you can use that option.\n\nIf your screen always goes back to its factory menu when it starts, turn on “Open Crux at startup” in Settings → System.	Sesetengah skrin tidak menunjukkan senarai pilihan. Cuba begini:\n\n1. Ketik butang Utama (rumah) skrin. Jika ditanya aplikasi mana, pilih Crux → Sentiasa.\n2. Jika tidak ditanya: dalam tetapan skrin cari Aplikasi → Aplikasi lalai → Skrin utama (atau «Aplikasi utama») dan pilih Crux.\n3. Pada Android 10 atau lebih baharu, jangan pilihnya dari mod kilang skrin («Launcher», «Antara muka» atau «UI»): pada sesetengah jenama, aplikasi lain tidak dapat dibuka. Pada Android 4 hingga 9 anda boleh guna pilihan itu.\n\nJika skrin anda sentiasa kembali ke menu kilang semasa dihidupkan, hidupkan «Buka Crux semasa dihidupkan» dalam Tetapan → Sistem.
+Home screen	Skrin utama
+The one that shows at startup and when you tap Home	Yang muncul semasa dihidupkan dan bila ketik Utama
+Crux ✓	Crux ✓
+Another · tap to change	Lain · ketik untuk tukar
+Open Crux at startup	Buka Crux semasa dihidupkan
+For screens that always start on their factory menu (Android 4 to 9)	Untuk skrin yang sentiasa bermula pada menu kilang (Android 4 hingga 9)
+Bluetooth music cuts out or doesn't show?	Muzik Bluetooth terputus atau tidak muncul?
+What to do in each case	Apa nak buat setiap keadaan
+• It cuts out when you leave the Bluetooth app: leave with the Home button (the house), not Back. Back closes the factory app, and the music with it.\n\n• It doesn't play until you open the Bluetooth app: turn on “Open the Bluetooth music app when the phone connects” (right here). It opens the app for a moment and returns home.\n\n• The song doesn't show on the home screen (Android 5 or newer): turn on “Music from any app” above and give Crux notification access.\n\n• Check in Settings → Shortcuts & apps that “Bluetooth music” is your screen's Bluetooth app.	• Terputus bila keluar dari aplikasi Bluetooth: keluar dengan butang Utama (rumah), bukan Kembali. Kembali menutup aplikasi kilang dan muzik bersamanya.\n\n• Tidak berbunyi sehingga aplikasi Bluetooth dibuka: hidupkan «Buka aplikasi muzik Bluetooth bila telefon disambung» (di sini). Buka aplikasi sekejap dan kembali ke utama.\n\n• Lagu tidak muncul di utama (Android 5 atau lebih baharu): hidupkan «Muzik dari mana-mana aplikasi» di atas dan beri Crux akses notifikasi.\n\n• Semak dalam Tetapan → Pintasan & aplikasi bahawa «Muzik Bluetooth» ialah aplikasi Bluetooth skrin anda.
+No permission	Tiada kebenaran
+GPS off	GPS dimatikan
+Units	Unit
+Automatic: mph in the US and UK	Automatik: mph di AS dan UK
+Permissions → Location → Allow	Kebenaran → Lokasi → Benarkan
+Turn on location for Crux in the screen's settings	Hidupkan lokasi untuk Crux dalam tetapan skrin
+Turn on location (GPS)	Hidupkan lokasi (GPS)
+Turn on location (GPS) in the screen's settings	Hidupkan lokasi (GPS) dalam tetapan skrin
+No location permission · tap here	Tiada kebenaran lokasi · ketik di sini
+Location off · tap here	Lokasi dimatikan · ketik di sini
+No GPS signal · tap here	Tiada isyarat GPS · ketik di sini
+Test version	Versi ujian
+Simulate screen	Simulasi skrin
+To try other sizes on a tablet or phone	Untuk cuba saiz lain pada tablet atau telefon
+Real	Sebenar
+Oil	Minyak
+Set up	Persediaan
+Change it!	Tukar!
+Estimated odometer	Odometer anggaran
+Next change	Pertukaran seterusnya
+{} to go	Tinggal {}
+It's due!	Dah sampai masa!
+Oil change	Tukar minyak
+I've done the oil change	Saya dah tukar minyak
+Correct the current odometer	Betulkan odometer semasa
+Change how often it's done	Tukar kekerapan selang
+Turn off the reminder	Matikan peringatan
+Oil change reminder	Peringatan tukar minyak
+Crux can't read the car's dashboard odometer. Enter it once and Crux will add the distance you drive using GPS, to remind you when the change is due.\n\nNow and then you can correct it with the real dashboard reading.	Crux tidak dapat membaca odometer papan pemuka kereta. Tulis sekali dan Crux akan menambah jarak perjalanan anda dengan GPS, untuk mengingatkan bila tiba masa tukar.\n\nSekali-sekala anda boleh betulkannya dengan bacaan sebenar papan pemuka.
+Odometer at the last oil change ({})	Berapa {} odometer semasa tukar minyak terakhir?
+Current dashboard odometer	Odometer semasa papan pemuka
+How many {} between oil changes?	Setiap berapa {} anda tukar minyak?
+Enter a valid number	Tulis nombor yang sah
+Dashboard odometer at the change	Odometer papan pemuka semasa tukar
+Time for an oil change	Masa untuk tukar minyak
+The estimated odometer is ≈ {} and the oil change is due (every {}).	Odometer anggaran ialah ≈ {} dan sudah tiba masa tukar minyak (setiap {}).
+Have you done it?	Dah buat?
+Done	Dah buat
+Not yet	Belum lagi
+Shown next to the speed; alerts you when it's due	Dipaparkan sebelah kelajuan dan memberi amaran bila tiba masa
+Current odometer	Odometer semasa
+Estimated with GPS. Correct it with the dashboard reading anytime	Dianggar dengan GPS. Betulkannya dengan papan pemuka bila-bila masa
+How often	Setiap berapa
+Map orientation	Orientasi peta
+Map points	Peta menghala
+Direction of travel: turns with the car while you drive	Ikut arah anda: berpusing dengan kereta semasa bergerak
+North up	Utara di atas
+Direction of travel	Ikut arah anda
+Last change	Pertukaran terakhir
+Correct the last change	Betulkan pertukaran terakhir
+Does your dashboard show kilometers or miles?	Adakah papan pemuka anda menunjukkan kilometer atau batu?
+Kilometers (km)	Kilometer (km)
+Miles (mi)	Batu (mi)
+Check the last change	Semak pertukaran terakhir
+The last change ({}) is higher than the current odometer ({}). Did you type it in a different unit?	Pertukaran terakhir ({}) melebihi odometer semasa ({}). Adakah anda menaipnya dalam unit lain?
+Correct	Betulkan
+Save anyway	Simpan juga
+Dashboard odometer when it was done	Bacaan odometer semasa ia dibuat
+Hidden: {}	Tersembunyi: {}
+Hide from the drawer	Sembunyikan dari laci
+App info	Maklumat aplikasi
+Hidden. To show it again: Settings → Shortcuts & apps → Hidden apps	Disembunyikan. Untuk melihatnya semula: Tetapan → Pintasan & aplikasi → Aplikasi tersembunyi
+App drawer	Laci aplikasi
+Hidden apps	Aplikasi tersembunyi
+Not shown in the drawer, but still installed and available for the buttons	Tidak dipaparkan dalam laci, tetapi masih dipasang dan boleh diletakkan pada butang
+Search apps	Cari aplikasi
+Apps hidden from the drawer	Aplikasi yang disembunyikan dari laci
+All apps are shown	Semua aplikasi dipaparkan
+Hidden apps: {}	Aplikasi tersembunyi: {}
+Uninstall	Nyahpasang
+Leave Crux	Keluar dari Crux
+Open the factory launcher	Buka pelancar kilang
+Leaves Crux without uninstalling it	Keluar dari Crux tanpa menyahpasangnya
+Disable Crux	Nyahaktifkan Crux
+If the screen got stuck on Crux: it turns itself off, with no Android pop-ups	Jika skrin tersekat pada Crux: ia mematikan dirinya sendiri, tanpa tetingkap Android
+Uninstall Crux	Nyahpasang Crux
+Android asks for confirmation	Android meminta pengesahan
+I couldn't find another home screen on this device	Tiada skrin utama lain ditemui pada peranti ini
+Which one is the factory launcher?	Yang mana pelancar kilang?
+Couldn't open it	Tidak dapat dibuka
+I couldn't find another home screen: Crux can't be disabled on this device	Tiada skrin utama lain ditemui: Crux tidak boleh dinyahaktifkan pada peranti ini
+Disable Crux?	Nyahaktifkan Crux?
+Crux stops being the home screen, no longer opens at startup and the factory launcher comes back. It doesn't need Android confirmations, so it works even if the screen got stuck.\n\nTo use it again later: uninstall it from the screen's settings and install it again.	Crux tidak lagi menjadi skrin utama, tidak dibuka semasa dihidupkan dan pelancar kilang kembali. Ia tidak memerlukan pengesahan Android, jadi ia berfungsi walaupun skrin tersekat.\n\nUntuk menggunakannya semula: nyahpasang dari tetapan skrin dan pasang semula.
+Disable	Nyahaktifkan
+Home layout	Reka letak skrin utama
+Music player	Pemain muzik
+Put it on the driver's side to keep it within reach	Letakkannya di sebelah pemandu supaya mudah dicapai
+Right	Kanan
+Left	Kiri
+Vehicle card	Kad kenderaan
+If you hide it, the speed moves to the top and the map and player get more room	Jika disembunyikan, kelajuan dipaparkan di atas dan peta serta pemain mendapat lebih ruang
+Button bar	Bar butang
+Side: the buttons go to the side and everything looks bigger on short screens like 1280×480	Sisi: butang dialihkan ke tepi dan semuanya kelihatan lebih besar pada skrin rendah seperti 1280×480
+Normal	Biasa
+Compact	Padat
+Side	Sisi
+Oil: set up	Minyak: tetapkan
+Change the oil!	Tukar minyak!
+Oil: {}	Minyak: {}
+Offline map	Peta luar talian
+Map file	Fail peta
+A .map file (e.g. colombia.map) in the screen's storage or on a USB drive: the map works without internet	Fail .map (cth. colombia.map) dalam storan skrin atau pada pemacu USB: peta berfungsi tanpa internet
+Error	Ralat
+Couldn't open: {}	Tidak dapat dibuka: {}
+Tap to stop using it	Ketik untuk berhenti menggunakannya
+Offline map removed	Peta luar talian dibuang
+Where do I get the map?	Di mana saya boleh dapatkan peta?
+Free OpenStreetMap maps by country	Peta OpenStreetMap percuma mengikut negara
+Looking for maps…	Mencari peta…
+No map found	Tiada peta ditemui
+There are no .map files in the screen's storage or on connected USB drives. Tap “How to get it” to see where to download one.	Tiada fail .map dalam storan skrin atau pada pemacu USB yang disambungkan. Ketik «Cara mendapatkannya» untuk melihat tempat memuat turun.
+How to get it	Cara mendapatkannya
+Choose the map	Pilih peta
+This file can't be used	Fail ini tidak boleh digunakan
+It must be a mapsforge map (.map), copied completely.	Ia mesti peta mapsforge (.map) yang disalin sepenuhnya.
+Offline map ready: {}	Peta luar talian sedia: {}
+Without storage permission, maps can't be searched	Tanpa kebenaran storan, peta tidak boleh dicari
+Last position · offline map	Kedudukan terakhir · peta luar talian
+file not found	fail tidak ditemui
+no permission to read the file	tiada kebenaran untuk membaca fail
+not a mapsforge map (.map)	bukan peta mapsforge (.map)
+the file is incomplete (was it copied completely?)	fail tidak lengkap (adakah ia disalin sepenuhnya?)
+1. On a computer or phone, download your country's map (mapsforge format, free):\ndownload.mapsforge.org/maps/v5\n\nColombia:\ndownload.mapsforge.org/maps/v5/south-america/colombia.map\n\n2. Copy it to a USB drive or to the screen's Download folder.\n\n3. In Settings → Map & weather → Offline map, tap “Map file” and choose it.\n\nThe map is used on the home screen even with internet. To update it, download a new one and replace the file.	1. Di komputer atau telefon, muat turun peta negara anda (format mapsforge, percuma):\ndownload.mapsforge.org/maps/v5\n\nColombia:\ndownload.mapsforge.org/maps/v5/south-america/colombia.map\n\n2. Salin ke pemacu USB atau ke folder Download skrin.\n\n3. Dalam Tetapan → Peta & cuaca → Peta luar talian, ketik «Fail peta» dan pilihnya.\n\nPeta digunakan pada skrin utama walaupun ada internet. Untuk mengemas kini, muat turun yang baharu dan gantikan fail.
+Tap to stop using or delete it	Ketik untuk berhenti menggunakan atau memadamnya
+Download a map	Muat turun peta
+Choose your country: it downloads free from OpenStreetMap (mapsforge) and works without internet	Pilih negara anda: dimuat turun percuma dari OpenStreetMap (mapsforge) dan berfungsi tanpa internet
+Loading the list of maps…	Memuatkan senarai peta…
+Couldn't load the list of maps	Senarai peta tidak dapat dimuatkan
+Check your internet connection and try again.	Semak sambungan internet dan cuba lagi.
+by region	mengikut wilayah
+Choose the continent	Pilih benua
+Size	Saiz
+Saved to	Disimpan di
+Free space	Ruang kosong
+storage	storan
+Uses data: best on WiFi or a generous plan. You can keep using the screen; if the signal drops or you turn it off, the download resumes later.	Menggunakan data: terbaik dengan WiFi atau pelan yang besar. Anda boleh terus menggunakan skrin; jika isyarat terputus atau anda mematikannya, muat turun disambung kemudian.
+There isn't enough free storage.	Ruang storan tidak mencukupi.
+Download	Muat turun
+Downloading the map… you can keep using the screen	Memuat turun peta… anda boleh terus menggunakan skrin
+Download in progress	Muat turun sedang berjalan
+Download paused	Muat turun dijeda
+Pause	Jeda
+Resume	Sambung
+Cancel download	Batalkan muat turun
+Download canceled	Muat turun dibatalkan
+Crux downloaded this map. You can stop using it or delete it to free up space.	Peta ini dimuat turun oleh Crux. Anda boleh berhenti menggunakannya atau memadamnya untuk mengosongkan ruang.
+You can stop using this map (the file isn't deleted).	Anda boleh berhenti menggunakan peta ini (fail tidak dipadam).
+Stop using it	Berhenti menggunakannya
+Delete the file	Padam fail
+Map deleted	Peta dipadam
+Map downloaded and ready: {}	Peta dimuat turun dan sedia: {}
+Downloading	Memuat turun
+Africa	Afrika
+Australia & Oceania	Australia & Oceania
+Central America & Caribbean	Amerika Tengah & Caribbean
+Europe	Eropah
+North America	Amerika Utara
+Russia	Rusia
+South America	Amerika Selatan
+no connection, retrying…	tiada sambungan, mencuba semula…
+the file is incomplete	fail tidak lengkap
+couldn't save the file	fail tidak dapat disimpan
+not enough space	ruang tidak mencukupi
+the download was interrupted	muat turun terputus
+No GPS signal · offline map	Tiada isyarat GPS · peta luar talian
+No GPS signal or internet	Tiada isyarat GPS atau internet
+No GPS signal · last position	Tiada isyarat GPS · kedudukan terakhir
+Auto: by schedule. System: follows the screen's dark mode (some switch it when you turn on the headlights)	Auto: ikut jadual. Sistem: ikut mod gelap skrin (sesetengah skrin menukarnya apabila lampu dinyalakan)
+Dark from	Gelap dari
+Light from	Cerah dari
+Wi-Fi and Bluetooth icons	Ikon Wi-Fi dan Bluetooth
+At the top, next to the weather. Tap to turn on or off; press and hold to open its settings	Di atas, di sebelah cuaca. Ketik untuk hidup atau matikan; tekan lama untuk buka tetapannya
+Turn off Wi-Fi?	Matikan Wi-Fi?
+The screen will lose internet (live map, weather and updates).	Skrin akan hilang internet (peta langsung, cuaca dan kemas kini).
+Turn off	Matikan
+This screen doesn't let other apps change Wi-Fi: opening its settings	Skrin ini tidak benarkan aplikasi lain menukar Wi-Fi: membuka tetapannya
+Turning on Wi-Fi…	Menghidupkan Wi-Fi…
+Wi-Fi off	Wi-Fi dimatikan
+Turn off Bluetooth?	Matikan Bluetooth?
+Your phone will disconnect (music and calls).	Telefon akan terputus (muzik dan panggilan).
+This screen doesn't let other apps change Bluetooth: opening its settings	Skrin ini tidak benarkan aplikasi lain menukar Bluetooth: membuka tetapannya
+Turning on Bluetooth…	Menghidupkan Bluetooth…
+Bluetooth off	Bluetooth dimatikan
+Side bar position	Kedudukan bar sisi
+Automatic: on the player's side	Automatik: di sebelah pemain muzik
+Button names	Nama butang
+Under each icon in the bar	Di bawah setiap ikon bar
+Location permission: {}	Kebenaran lokasi: {}
+NO (tap the map label)	TIDAK (ketik label peta)
+yes	ya
+Head unit GPS: {} · network location: {}	GPS unit: {} · lokasi rangkaian: {}
+not found	tidak dijumpai
+off	mati
+Last signal: {}	Isyarat terakhir: {}
+none since Crux opened	tiada sejak Crux dibuka
+{} s ago	{} s lalu
+{} min ago	{} min lalu
+Searching for {} min	Mencari sejak {} min
+Position: {}	Kedudukan: {}
+no GPS	tiada GPS
+Zoom: {}	Zum: {}
+Offline map: {}	Peta luar talian: {}
+none	tiada
+error: {}	ralat: {}
+{} · in use	{} · sedang digunakan
+{} · outside the file's area	{} · di luar kawasan fail
+Tiles drawn from the file: {} · {} ms each	Jubin dilukis daripada fail: {} · {} ms setiap satu
+Provider: {}	Pembekal: {}
+{} · no source answered ({} rounds)	{} · tiada sumber menjawab ({} pusingan)
+Tiles downloaded: {} · cached: {}	Jubin dimuat turun: {} · dalam cache: {}
+Errors in a row: {}	Ralat berturut-turut: {}
+Last error: {}	Ralat terakhir: {}
+Sources tried:	Sumber dicuba:
+• {}: {}	• {}: {}
+not tried	belum dicuba
+certificate	sijil
+OSM Germany	OSM Jerman
+OSM France	OSM Perancis
+OSM Humanitarian	OSM Kemanusiaan
+Esri dark gray	Esri kelabu gelap
+not started	belum bermula
+TLS ready ({}), {} roots	TLS sedia ({}), {} akar
+TLS ready ({}), {} roots, {} skipped	TLS sedia ({}), {} akar, {} dilangkau
+TLS not available: {}	TLS tidak tersedia: {}
+Wi-Fi and Bluetooth icons at the top	Ikon Wi-Fi dan Bluetooth di atas
+Bluetooth: phone status from the factory app; tap to open it	Bluetooth: status telefon daripada aplikasi kilang; ketik untuk membukanya
+Theme that follows the system dark mode	Tema ikut mod gelap sistem
+Screens that switch it (e.g. with the headlights)	Skrin yang menukarnya (cth. dengan lampu)
+the system is in dark mode	sistem dalam mod gelap
+the system is in light mode	sistem dalam mod cerah
+Loading…	Memuatkan…
+Waiting for location…	Menunggu lokasi…
+High {} · Low {}	Maks {} · Min {}
+Feels like {}	Terasa seperti {}
+Humidity {}	Kelembapan {}
+Wind {}	Angin {}
+NEXT HOURS	JAM BERIKUTNYA
+NEXT DAYS	HARI BERIKUTNYA
+Now	Sekarang
+Today	Hari ini
+Weather is off in Settings → Map & weather	Cuaca dimatikan dalam Tetapan → Peta dan cuaca
+Waiting for location to get the weather…	Menunggu lokasi untuk cuaca…
+Loading the weather…	Memuatkan cuaca…
+Speed and service	Kelajuan dan servis
+On the vehicle card (or at the top if you hide it). Turn it off if your car or screen has no GPS: the photo takes that space	Pada kad kenderaan (atau di atas jika anda sembunyikannya). Matikan jika kereta atau skrin tiada GPS: foto akan mengisi ruang itu
+Oil on the home screen	Minyak di skrin utama
+Next to the speed. Even if you hide it, the oil change alert still shows up	Di sebelah kelajuan. Walaupun disembunyikan, amaran tukar minyak tetap muncul
+Player card	Kad pemain muzik
+If you hide it, the map gets more space	Jika disembunyikan, peta mendapat lebih ruang
+Connection buttons	Butang sambungan
+With one or none, the weather fills the free space on the map	Dengan satu atau tiada, cuaca mengisi ruang kosong pada peta
+Android Auto and CarPlay	Android Auto dan CarPlay
+Android Auto only	Android Auto sahaja
+CarPlay only	CarPlay sahaja
+Navigation button	Butang navigasi
+The round map button that opens your navigation app	Butang bulat peta yang membuka aplikasi navigasi anda
+Large	Besar
+Extra large	Sangat besar
+Hidden	Tersembunyi
+Navigation button side	Kedudukan butang navigasi
+Automatic: on the player's side (the driver's side)	Automatik: di sebelah pemain muzik (sebelah pemandu)
+Use the original photo, without cropping or removing the background	Guna foto asal, tanpa memotong atau membuang latar belakang
+The background is removed automatically, or you can use it as is	Latar belakang dibuang secara automatik, atau anda boleh gunakannya seadanya
+Rain {}	Hujan {}
+Opening the photo…	Membuka foto…
+Preview	Pratonton
+Background removed · level {} of 4	Tanpa latar · tahap {} daripada 4
+Background removed · level {} of 4 (also removes the floor reflection)	Tanpa latar · tahap {} daripada 4 (juga membuang pantulan lantai)
+Use the original photo, with background	Guna foto asal, dengan latar
+Remove background	Buang latar
+No plain background found: the photo is used as is	Tiada latar rata dikesan: foto digunakan seadanya
+Used as is; you can remove the background if you want	Digunakan seadanya; jika mahu, anda boleh buang latarnya
+Number of buttons	Bilangan butang
+"Apps" always stays last	«Aplikasi» sentiasa di hujung
+Icon size	Saiz ikon
+Small	Kecil
+Bar icons	Ikon bar
+Apps: the icon of the app each button opens (radio, camera…)	Aplikasi: ikon aplikasi yang dibuka setiap butang (radio, kamera…)
+Icon pack	Pek ikon
+Install one (Nova or ADW packs work) and pick it here	Pasang satu (pek Nova atau ADW boleh) dan pilih di sini
+Changes the icons of the bar and the app drawer	Menukar ikon bar dan laci aplikasi
+None (default icons)	Tiada (ikon biasa)
+No icon packs installed	Tiada pek ikon dipasang
+That pack has no icon list (appfilter)	Pek itu tiada senarai ikon (appfilter)
+Pack ready: {} icons	Pek sedia: {} ikon
+Side: buttons go on the side and everything looks bigger on short screens like 1280×480. Hidden: the Apps button goes at the top	Sisi: butang di tepi dan semuanya lebih besar pada skrin rendah seperti 1280×480. Tersembunyi: butang Aplikasi di atas
+Text size	Saiz teks
+To read better from afar or fit more	Untuk baca lebih jelas dari jauh atau muat lebih banyak
+Speedometer	Meter kelajuan
+On the vehicle card. Uses the accent color	Pada kad kenderaan. Guna warna aksen
+Digital	Digital
+Analog	Analog
+Mixed	Campuran
+Speedometer on the map	Meter kelajuan di atas peta
+Round, in a corner of the map (instead of the speed at the top)	Bulat, di sudut peta (menggantikan kelajuan di atas)
+Maintenance	Penyelenggaraan
+Other maintenance	Penyelenggaraan lain
+Add maintenance	Tambah penyelenggaraan
+Filters, spark plugs, brakes, belt, insurance… Reminds you by distance, by time or whichever comes first	Penapis, palam pencucuh, brek, tali sawat, insurans… Peringatan ikut jarak, masa atau yang mana dahulu
+Air filter	Penapis udara
+Spark plugs	Palam pencucuh
+Brake pads	Pad brek
+Brake fluid	Minyak brek
+Coolant	Penyejuk
+Timing belt	Tali sawat masa
+Tire rotation	Putaran tayar
+Alignment and balancing	Penjajaran dan imbangan
+Battery check	Pemeriksaan bateri
+Mandatory insurance	Insurans wajib
+Vehicle inspection	Pemeriksaan kenderaan
+Other (type the name)	Lain (taip nama)
+Maintenance name	Nama penyelenggaraan
+By distance	Ikut jarak
+By time	Ikut masa
+Whichever comes first	Yang mana dahulu
+Every how many months?	Setiap berapa bulan?
+Every how many {}?	Setiap berapa {}?
+At how many {} was the last time?	Pada berapa {} kali terakhir?
+When was the last time?	Bilakah kali terakhir?
+Dashboard odometer	Odometer papan pemuka
+Crux can't read the car's odometer. Type it once and Crux adds what you drive using GPS.	Crux tidak boleh membaca odometer kereta. Taip sekali dan Crux menambah jarak perjalanan dengan GPS.
+Type it	Taip
+Last time	Kali terakhir
+Change how often	Tukar kekerapan
+Fix the last time	Betulkan kali terakhir
+Delete "{}"?	Padam «{}»?
+Dashboard odometer when done	Odometer semasa dibuat
+Time for: {}	Masa untuk: {}
+Due: {}!	Perlu: {}!
+Every {}	Setiap {}
+every {} month	setiap {} bulan
+every {} months	setiap {} bulan
+How often?	Berapa kerap?
+Days	Hari
+Weeks	Minggu
+Months	Bulan
+every day	setiap hari
+every week	setiap minggu
+every month	setiap bulan
+every {} days	setiap {} hari
+every {} weeks	setiap {} minggu
+(whichever first)	(yang mana dahulu)
+{} months	{} bulan
+{} day	{} hari
+{} days	{} hari
+App bar	Bar aplikasi
+Cards	Kad
+Top bar	Bar atas
+Bar layout	Reka letak bar
+Buttons (press and hold them on the home screen to change them)	Butang (tekan lama di skrin utama untuk menukarnya)
+Text	Teks
+Odometer	Odometer
+Type it once and Crux adds what you drive using GPS	Taip sekali dan Crux menambah jarak dengan GPS
+Reminds you when the change is due	Mengingatkan bila tiba masa tukar
+On the home screen	Di skrin utama
+Maintenance on the home screen	Penyelenggaraan di skrin utama
+Next to the speed you see the closest one (oil or another). Alerts still show up even if you hide it	Di sebelah kelajuan dipaparkan yang paling hampir (minyak atau lain). Amaran tetap muncul walaupun disembunyikan
+Shown next to the speed: turn on "Speed and service" in Home screen	Dipaparkan di sebelah kelajuan: hidupkan «Kelajuan dan servis» dalam Skrin utama
+Oil, filters, insurance and more	Minyak, penapis, insurans dan lain-lain
+They now have their own section	Kini ada bahagian tersendiri
+At startup	Semasa dihidupkan
+Default launcher	Pelancar lalai
+Speedometer corner	Sudut meter kelajuan
+Automatic: top, opposite the navigation button	Automatik: di atas, bertentangan dengan butang navigasi
+Top left	Atas kiri
+Top right	Atas kanan
+Bottom left	Bawah kiri
+Bottom right	Bawah kanan
+Speedometer size	Saiz meter kelajuan
+On short screens it's limited so it doesn't cover the map	Pada skrin rendah ia dihadkan supaya tidak menutup peta
+Choose an icon	Pilih ikon
+Change the icon	Tukar ikon
+Fuel filter	Penapis bahan api
+Air conditioning	Penyaman udara
+Car wash	Cucian kereta
+Source: {}	Sumber: {}
+Track: {}	Lagu: {}
+Album art: {}	Kulit album: {}
+Notification reader (accessibility): {}	Pembaca pemberitahuan (kebolehcapaian): {}
+ACTIVE	AKTIF
+Last Open Headunit notification: {}	Pemberitahuan terakhir Open Headunit: {}
+{} s, album art {}, texts {}	{} s, kulit album {}, teks {}
+Open Headunit running: {} · phone on USB in Android Auto mode: {}	Open Headunit berjalan: {} · telefon melalui USB dalam mod Android Auto: {}
+unknown	tidak diketahui
+Android Auto connected (for Crux): {}	Android Auto disambung (untuk Crux): {}
+Bluetooth app connected: {}	Aplikasi Bluetooth disambung: {}
+Automatic Bluetooth audio: {}	Audio Bluetooth automatik: {}
+not applicable (other brand)	tidak berkenaan (jenama lain)
+Bluetooth music app: {} · open on connect: {}	Aplikasi muzik Bluetooth: {} · buka semasa disambung: {}
+Sound on Bluetooth (estimated): {} · app in front: {}	Bunyi pada Bluetooth (anggaran): {} · aplikasi di hadapan: {}
+Activations: {}	Pengaktifan: {}
+Bluetooth events:	Peristiwa Bluetooth:
+(no events)	(tiada peristiwa)
+no	tidak
+connected to the Bluetooth app	disambung ke aplikasi Bluetooth
+the Bluetooth app closed	aplikasi Bluetooth ditutup
+it restarts too often: pausing for 15 min	terlalu kerap dimulakan semula: jeda 15 min
+enable audio: the phone isn't connected over Bluetooth	aktifkan audio: telefon tidak disambung melalui Bluetooth
+enable audio: the phone is paused	aktifkan audio: telefon sedang dijeda
+Bluetooth audio mode requested	mod audio Bluetooth diminta
+enabling audio failed: {}	gagal mengaktifkan audio: {}
+the phone started playing	telefon mula memainkan lagu
+check failed: {}	semakan gagal: {}
+another source in front: {}	sumber lain di hadapan: {}
+not switched: Crux has just started	tidak ditukar: Crux baru sahaja dimulakan
+not switched: call in progress	tidak ditukar: panggilan sedang berlangsung
+not switched: Android Auto has the sound	tidak ditukar: Android Auto memegang bunyi
+the sound is already on Bluetooth	bunyi sudah pada Bluetooth
+phone connected over Bluetooth	telefon disambung melalui Bluetooth
+BT app not opened: reverse camera in front	aplikasi BT tidak dibuka: kamera undur di hadapan
+BT app not opened: can't tell which app is in front	aplikasi BT tidak dibuka: tidak pasti aplikasi mana di hadapan
+BT app not opened: settings are open	aplikasi BT tidak dibuka: tetapan sedang dibuka
+opened {} to take the sound (then back to {})	{} dibuka untuk mengambil bunyi (kemudian kembali ke {})
+opened {} to take the sound	{} dibuka untuk mengambil bunyi
+didn't return: the user opened {}	tidak kembali: pengguna membuka {}
+Android Auto disconnected	Android Auto terputus
+Preparing {}…	Menyediakan {}…
+Backup	Sandaran
+Save a backup	Simpan sandaran
+Settings, maintenance, odometer and the vehicle photo in one file, on the screen or on a USB drive. Nothing is uploaded to the internet	Tetapan, penyelenggaraan, odometer dan gambar kenderaan dalam satu fail, pada skrin atau pemacu USB. Tiada apa-apa dimuat naik ke internet
+Restore a backup	Pulihkan sandaran
+Get everything back after resetting the screen, or move it to another screen	Dapatkan semula semuanya selepas menetapkan semula skrin, atau pindahkan ke skrin lain
+Automatic backup	Sandaran automatik
+Every time you change something, a backup is updated on the screen and on the connected USB drive	Setiap kali anda mengubah sesuatu, sandaran dikemas kini pada skrin dan pada pemacu USB yang disambung
+Screen storage	Storan skrin
+USB drive	Pemacu USB
+Choose another folder…	Pilih folder lain…
+Where should the backup be saved?	Di mana hendak simpan sandaran?
+Couldn't open the file picker	Tidak dapat membuka pemilih fail
+Couldn't save the backup	Tidak dapat menyimpan sandaran
+That storage didn't allow writing the file. Try another one or “Choose another folder…”.	Storan itu tidak membenarkan fail ditulis. Cuba storan lain atau «Pilih folder lain…».
+Backup saved	Sandaran disimpan
+Saved to:	Disimpan di:
+A factory reset of the screen can also erase its storage: keep another backup on a USB drive to be safe.	Tetapan semula kilang skrin juga boleh memadam storannya: simpan satu lagi sandaran pada pemacu USB supaya selamat.
+Couldn't read the file	Tidak dapat membaca fail
+Looking for backups…	Mencari sandaran…
+No backup found	Tiada sandaran dijumpai
+There are no Crux backups in the screen's storage or on connected USB drives. The file is called “Crux-backup” and ends in .json.	Tiada sandaran Crux dalam storan skrin atau pada pemacu USB yang disambung. Fail itu bernama «Crux-backup» dan berakhir dengan .json.
+automatic	automatik
+Browse for the file…	Cari fail…
+Choose the backup	Pilih sandaran
+Couldn't restore	Tidak dapat memulihkan
+This file is not a Crux backup	Fail ini bukan sandaran Crux
+Backup from	Sandaran dari
+Screen:	Skrin:
+Settings saved:	Tetapan disimpan:
+with the vehicle photo	dengan gambar kenderaan
+All current Crux settings are replaced with the ones in the backup.	Semua tetapan semasa Crux digantikan dengan tetapan daripada sandaran.
+Restore this backup?	Pulihkan sandaran ini?
+Restore	Pulihkan
+Backup restored	Sandaran dipulihkan
+This backup was made with a newer version of Crux. Update Crux and try again	Sandaran ini dibuat dengan versi Crux yang lebih baharu. Kemas kini Crux dan cuba lagi
+Couldn't save the settings	Tidak dapat menyimpan tetapan
+The backup is damaged or incomplete	Sandaran rosak atau tidak lengkap
+Open an app at startup	Buka aplikasi semasa dihidupkan
+Crux opens it for a moment when it starts (for example the radio, so it starts playing) and returns home	Crux membukanya seketika semasa bermula (contohnya radio, supaya ia mula berbunyi) dan kembali ke skrin utama
+Backup to a file (screen or USB)	Sandaran ke dalam fail (skrin atau USB)
+on Android 10+ you choose the folder with the file picker	pada Android 10+ folder dipilih dengan pemilih fail
+Portrait layout	Susun atur menegak
+Portrait screens (Tesla style)	Skrin menegak (gaya Tesla)
+in use	sedang digunakan
+this screen is landscape	skrin ini mendatar
+Full screen	Skrin penuh
+Hide the system bar	Sembunyikan bar sistem
+Also hides your screen's navigation bar (bottom or side). Swipe from the edge to see it for a moment	Turut menyembunyikan bar navigasi skrin anda (bawah atau sisi). Leret dari tepi untuk melihatnya seketika
+Speedometer correction	Pembetulan meter laju
+Adds or subtracts from the GPS speed so it matches your car's dashboard	Menambah atau menolak kelajuan GPS supaya sepadan dengan papan pemuka kereta anda
+Go to…	Pergi ke…
+Rerouting…	Mengira semula laluan…
+You have arrived at your destination	Anda telah tiba di destinasi
+Turn on Live map in Settings → Map & weather	Hidupkan Peta langsung dalam Tetapan → Peta & cuaca
+Type an address or place	Taip alamat atau tempat
+RECENTS	TERKINI
+Where to?	Ke mana?
+Search	Cari
+Searching…	Mencari…
+Couldn't search	Gagal mencari
+No results found	Tiada keputusan dijumpai
+Results	Keputusan
+Waiting for GPS signal to calculate the route	Menunggu isyarat GPS untuk mengira laluan
+Calculating route…	Mengira laluan…
+Couldn't calculate route	Gagal mengira laluan
+Change destination	Tukar destinasi
+Mute voice guidance	Senyapkan panduan suara
+Turn on voice guidance	Hidupkan panduan suara
+North up view	Paparan utara di atas
+Direction of travel view	Paparan arah perjalanan
+Open in another app	Buka dalam aplikasi lain
+Stop navigation	Hentikan navigasi
+Map navigation	Navigasi peta
+Voice on	Suara aktif
+Voice muted	Suara disenyapkan
+On Crux map	Pada peta Crux
+Opens with the map button (Waze, Maps, OsmAnd… or built-in on map)	Dibuka dengan butang peta (Waze, Maps, OsmAnd… atau terbina)
+Navigation voice	Suara navigasi
+Spoken turn-by-turn directions during the trip	Arahan suara selekoh demi selekoh semasa perjalanan
+★  On Crux map (built-in)	★  Pada peta Crux (terbina dalam)
+Coordinates	Koordinat
+No route found	Tiada laluan ditemui
+Route recalculated	Laluan dikira semula
+Start on {}	Mula di {}
+Start driving	Mula memandu
+At the roundabout, take exit {} onto {}	Di bulatan, ambil susur keluar {} ke {}
+At the roundabout, take exit {}	Di bulatan, ambil susur keluar {}
+At the roundabout, continue onto {}	Di bulatan, teruskan ke {}
+At the roundabout, take the exit	Di bulatan, ambil susur keluar
+Make a U-turn onto {}	Buat pusingan U ke {}
+Make a U-turn	Buat pusingan U
+Turn slight right onto {}	Belok sedikit ke kanan ke {}
+Turn slight right	Belok sedikit ke kanan
+Turn right onto {}	Belok kanan ke {}
+Turn right	Belok kanan
+Turn sharp right onto {}	Belok tajam ke kanan ke {}
+Turn sharp right	Belok tajam ke kanan
+Turn slight left onto {}	Belok sedikit ke kiri ke {}
+Turn slight left	Belok sedikit ke kiri
+Turn left onto {}	Belok kiri ke {}
+Turn left	Belok kiri
+Turn sharp left onto {}	Belok tajam ke kiri ke {}
+Turn sharp left	Belok tajam ke kiri
+Merge onto {}	Masuk ke {}
+Take the ramp	Ambil susur
+Continue on {}	Teruskan di {}
+Go straight	Terus ke hadapan
+In 500 meters	Dalam 500 meter
+In 150 meters	Dalam 150 meter
+In 500 feet	Dalam 500 kaki
+In a quarter mile	Dalam suku batu
+In {}	Dalam {}
+Offline · return to route	Luar talian · kembali ke laluan
+Home	Rumah
+Work	Kerja
+Tap to save current GPS	Ketik untuk simpan GPS semasa
+Go now	Pergi sekarang
+Update with current GPS	Kemas kini dengan GPS semasa
+Removed	Dibuang
+Waiting for GPS signal to save location	Menunggu isyarat GPS untuk simpan lokasi
+Saved as Home	Disimpan sebagai Rumah
+Saved as Work	Disimpan sebagai Kerja
+Fuel	Minyak
+Health	Kesihatan
+Parking	Parkir
+Food	Makanan
+FAVORITES	KEGEMARAN
+Remove from favorites	Buang dari kegemaran
+Add to favorites	Tambah ke kegemaran
+Save as Home	Simpan sebagai Rumah
+Save as Work	Simpan sebagai Kerja
+Added to favorites	Ditambah ke kegemaran
+Approximate route (local offline map)	Laluan anggaran (peta luar talian)
+Saved route (offline)	Laluan disimpan (luar talian)
+Recalculate route	Kira semula laluan
+saved route	laluan disimpan
+offline · approximate	luar talian · anggaran
+approximate	anggaran
+Internet is required for long routes or without a local map	Internet diperlukan untuk laluan jauh atau tanpa peta tempatan
+Local map	Peta tempatan
+Town	Bandar
+Neighborhood	Kejiranan
+Street	Jalan
+Gas station	Stesen minyak
+Clinic	Klinik
+Pharmacy	Farmasi
+Restaurant	Restoran
+Cafe	Kafe
+Supermarket	Pasaraya
+Airport	Lapangan terbang
+Station	Stesen
+Place	Tempat
+with traffic	dengan trafik
+Live traffic enabled	Trafik langsung diaktifkan
+Live traffic	Trafik langsung
+Shows road congestion on the map and avoids jams (uses free TomTom key)	Memaparkan kesesakan di peta dan mengelak jam (guna kunci TomTom percuma)
+Free TomTom key	Kunci TomTom percuma
+For live traffic layers and traffic-aware routes (free sign-up at developer.tomtom.com)	Untuk lapisan trafik & laluan (daftar percuma di developer.tomtom.com)
+Free TomTom API key	Kunci API TomTom percuma
+Custom traffic layer (advanced)	Lapisan trafik tersuai (lanjutan)
+Transparent traffic tile URL with {z}/{x}/{y}	URL jubin trafik telus dengan {z}/{x}/{y}
+Traffic layer URL {z}/{x}/{y} (empty = automatic)	URL lapisan trafik {z}/{x}/{y} (kosong = automatik)
+OSRM routing server (advanced)	Pelayan penghalaan OSRM (lanjutan)
+Custom OSRM-compatible URL (empty = automatic)	URL serasi OSRM tersuai (kosong = automatik)
+OSRM server URL (empty = automatic)	URL pelayan OSRM (kosong = automatik)
+TLS compatibility for routing	Keserasian TLS untuk penghalaan
+For older head units where HTTPS routing or search fails	Untuk skrin lama apabila carian atau laluan HTTPS gagal
+Showing arrival time	Memaparkan masa tiba
+Showing remaining time	Memaparkan baki masa
+Speed camera	Kamera had laju
+Navigate Home	Navigasi ke Rumah
+Navigate Work	Navigasi ke Kerja
+Volume	Kelantangan
+Set up “{}” first in Navigation	Tetapkan “{}” dahulu dalam Navigasi
+Audio unavailable	Audio tidak tersedia
+Media volume	Kelantangan media
+Muted	Disenyapkan
+Unmute	Nyahsenyap
+Mute	Senyapkan
+Trip distance	Jarak perjalanan
+Driving time	Masa memandu
+Average speed	Kelajuan purata
+Top speed	Kelajuan tertinggi
+Total distance	Jumlah jarak
+Trip computer	Komputer perjalanan
+GPS trip distance, driving time, and speeds	Jarak perjalanan GPS, masa memandu dan kelajuan
+Trip	Perjalanan
+Reset trip	Tetap semula perjalanan
+Trip reset	Perjalanan ditetapkan semula
+STOPS	HENTIAN
++ Add stop along route	+ Tambah hentian di laluan
+Stop mode active: pick a stop	Mod hentian aktif: pilih hentian
+Search stop along route	Cari hentian di laluan
+Add stop along route	Tambah hentian di laluan
+Choose final destination	Pilih destinasi akhir
+Parked car	Kereta diletakkan
+Saved at	Disimpan pada
+Add as stop	Tambah sebagai hentian
+Stop added	Hentian ditambah
+Pick a stop	Pilih hentian
+Choose route	Pilih laluan
+Route	Laluan
+Fastest	Terpantas
+incident	insiden
+incidents	insiden
+incident on route	insiden di laluan
+incidents on route	insiden di laluan
+Route incidents	Insiden laluan
+Sun	Matahari
+Auto: fixed schedule. Sun: sunrise/sunset from GPS. System: follows headlights or display theme	Auto: jadual tetap. Matahari: terbit/terbenam GPS. Sistem: ikut lampu atau tema
+Sunrise	Matahari terbit
+Sunset	Matahari terbenam
+No GPS fix yet (using fixed hours until signal)	Belum ada GPS (guna waktu tetap dahulu)
+Today's solar schedule	Jadual suria hari ini
+Map card	Kad peta
+When hidden, next turn appears in top bar and other cards expand	Apabila disembunyikan, simpang seterusnya di bar atas dan kad lain meluas
+Navigation & alerts	Navigasi & makluman
+Avoid tolls	Elak tol
+Try to avoid toll roads when routing	Cuba elak jalan bertol semasa membuat laluan
+Avoid highways	Elak lebuh raya
+Try to avoid motorways or freeways	Cuba elak lebuh raya ekspres
+Alternative routes	Laluan alternatif
+Show 2 or 3 route options before starting	Papar 2 atau 3 pilihan laluan sebelum mula
+Show estimated arrival clock time instead of remaining duration	Papar jangkaan waktu tiba berbanding baki masa
+Check closures or accidents once when routing (TomTom)	Semak penutupan atau kemalangan semasa membuat laluan (TomTom)
+Speed limit & alert	Had laju & amaran
+Show speed limit sign on the map and alert when exceeding it	Papar papan had laju pada peta dan beri amaran jika melebihi
+Overspeed threshold	Ambang lebih laju
+Margin above speed limit before triggering alert	Margin melebihi had sebelum amaran berbunyi
+Speeding alert sound	Bunyi amaran had laju
+Play a beep when exceeding the threshold	Bunyikan bip apabila melebihi had
+Offline speed camera alerts	Amaran kamera had laju luar talian
+Alert when approaching speed cameras in the local .map file	Amaran apabila menghampiri kamera dalam fail .map tempatan
+Road closed	Jalan ditutup
+Lane closed	Lorong ditutup
+Accident	Kemalangan
+Roadworks	Kerja jalan
+Stopped traffic	Trafik terhenti
+Road incident	Insiden jalan
+Speed camera ahead	Kamera had laju di hadapan
+Afnon (Islamic)	Afnon (Islamik)
+Afnon (Islamic Dashboard)	Afnon (Papan Islamik)
+Afnon (Emerald)	Afnon (Zamrud)
+Afnon Gold	Emas Afnon
+Emerald	Zamrud
+Countdown in top bar or card, calculation, Qibla, and Quran Radio	Kiraan detik di bar atau kad, kiraan, Kiblat dan Radio Al-Quran
+Top bar only	Bar atas sahaja
+Hijri date in top bar	Tarikh Hijrah di bar atas
+Hijri date adjustment	Pelarasan tarikh Hijrah
+-2 days	-2 hari
+-1 day	-1 hari
+0 (Standard)	0 (Standard)
++1 day	+1 hari
++2 days	+2 hari
+Ramadan & Jumu'ah badges	Lencana Ramadan & Jumaat
+Calculation method	Kaedah pengiraan
+100% offline astronomical calculation	Kiraan astronomi 100% luar talian
+Muslim World League (MWL)	Liga Muslim Sedunia (MWL)
+ISNA (North America)	ISNA (Amerika Utara)
+Egyptian General Authority	Pihak Berkuasa Am Mesir
+Umm al-Qura (Makkah)	Umm al-Qura (Makkah)
+Karachi (Univ. of Islamic Sciences)	Karachi (Univ. Sains Islam)
+Gulf / UAE / Qatar	Teluk / UAE / Qatar
+Tehran	Tehran
+Standard	Standard
+Tone	Nada
+Voice	Suara
+Minutes before each prayer	Minit sebelum setiap solat
+Traveler mode (Qasr > 80 km)	Mod musafir (Qasar > 80 km)
+Travel prayer (Du'a al-Safar)	Doa musafir (Du'a al-Safar)
+Prayer · GPS…	Solat · GPS…
+Waiting for GPS signal	Menunggu isyarat GPS
+N	U
+NE	TL
+E	T
+SE	TG
+S	S
+SW	BD
+W	B
+NW	BL
+Companion	Pendamping
+Faith Companion	Pendamping Ibadah
+Schedule & Compass	Jadual & Kompas
+Schedule & compass	Jadual & kompas
+Devotional Radio	Radio Rohani
+Nearest Worship	Rumah Ibadat Terdekat
+Nearest Place of Worship	Rumah Ibadat Terdekat
+Worship	Ibadat
+Crux · Auto Head Unit UI	Crux · Antara Muka Unit Kereta
+Free and open source. A new life for Android car head units.	Percuma dan sumber terbuka. Nafas baharu untuk skrin Android kereta.
+Based on StradaOS	Berdasarkan StradaOS
+Upstream project by lordnordic-debug (GPL-3.0)	Projek asal oleh lordnordic-debug (GPL-3.0)
+StradaOS by lordnordic-debug (GPL-3.0)	StradaOS oleh lordnordic-debug (GPL-3.0)
+Crux builds on StradaOS by lordnordic-debug, licensed under GNU GPL-3.0.	Crux dibina berasaskan StradaOS oleh lordnordic-debug (GNU GPL-3.0).
+Upstream	Projek asal
+Head unit Android version	Versi Android skrin
+Technical log to send to the developer (saved in English).	Log teknikal untuk dihantar kepada pembangun (disimpan dalam Bahasa Inggeris).
+Exit Crux	Keluar dari Crux
+Also notify about GitHub releases	Maklumkan juga keluaran di GitHub
+Optional: GitHub downloads do not go through store review	Pilihan: muat turun GitHub tidak melalui semakan gedung
+You installed Crux from {}. If you turn this on, Crux will check releases at github.com/{} once a day and offer to download them directly.\n\nThose downloads bypass store review and may be available earlier than the store.	Anda memasang Crux daripada {}. Jika diaktifkan, Crux akan menyemak keluaran di github.com/{} sekali sehari dan menawarkan muat turun terus.\n\nMuat turun ini melangkau semakan gedung dan mungkin tersedia lebih awal.
+Enable	Aktifkan
+Star on GitHub	Beri bintang di GitHub
+Help more drivers discover Crux	Bantu lebih ramai pemandu menemui Crux
+Star on GitHub ⭐	Beri bintang di GitHub ⭐
+Open the repository and tap Star. Thank you!	Buka repositori dan ketik Star. Terima kasih!
+Report a bug or suggest a feature	Lapor pepijat atau cadang ciri
+Open a GitHub issue (attach diagnostics)	Buka isu GitHub (lampirkan diagnostik)
+Report an issue	Lapor masalah
+Share your head unit model and Android version. You can attach the CruxDiag folder (System → Export diagnostics).	Kongsi model unit dan versi Android anda. Anda boleh lampirkan folder CruxDiag (Sistem → Eksport diagnostik).
+Asia	Asia
+empty index	indeks kosong
+offline, retrying…	luar talian, mencuba lagi…
+file is incomplete	fail tidak lengkap
+could not save file	gagal menyimpan fail
+not enough storage space	ruang storan tidak mencukupi
+download interrupted	muat turun tergendala
+Prayer/devotion schedules, sacred calendars, direction compass, travel prayer, and live radio	Jadual solat/ibadat, kalendar suci, kompas arah, doa musafir dan radio langsung
+Companion settings	Tetapan Pendamping
+Countdown placement, calculation options, compass, and radio	Kedudukan kiraan detik, pilihan kiraan, kompas dan radio
+Active tradition	Tradisi aktif
+Schedule countdown	Kiraan detik jadual
+Show in the top bar, on the home card, or both	Papar di bar atas, kad utama atau kedua-duanya
+Top bar and home card	Bar atas dan kad utama
+Home card only	Kad utama sahaja
+Travel prayer on departure	Doa musafir ketika bertolak
+Announces the travel prayer when driving faster than 15 km/h	Mengumumkan doa musafir apabila kelajuan melebihi 15 km/j
+Displays the Islamic calendar beside the date	Memaparkan kalendar Hijrah di sebelah tarikh
+Match your local lunar sighting	Selaraskan dengan cerapan anak bulan tempatan
+Shows Iftar/Suhoor during Ramadan and Friday reminder	Memaparkan Iftar/Sahur pada Ramadan dan peringatan Jumaat
+Prayer calculation & alerts	Kiraan solat & makluman
+Asr juristic school	Mazhab waktu Asar
+Alert at prayer time	Amaran pada waktu solat
+Briefly ducks music for the chime or voice	Merendahkan muzik seketika untuk nada atau suara
+Advance reminder	Peringatan awal
+Travel (Safar)	Musafir (Safar)
+Detects long routes or distance from Home	Mengesan laluan jauh atau jarak dari Rumah
+Active	Aktif
+Tools	Alatan
+Daily schedule	Jadual harian
+View times and direction to {}	Lihat waktu dan arah ke {}
+View daily schedule and sacred calendar	Lihat jadual harian dan kalendar suci
+Sacred text, translation, and voice playback	Teks suci, terjemahan dan mainan suara
+{} live devotional stations	{} stesen rohani langsung
+Offline (.map) or online search	Carian luar talian (.map) atau dalam talian
+Islam	Islam
+Christianity	Kristian
+Judaism	Yahudi
+Hinduism	Hindu
+Sikhism	Sikh
+Christian Radio	Radio Kristian
+Jewish Radio	Radio Yahudi
+Gurbani Radio	Radio Gurbani
+Prayer	Doa
+Tap for details	Ketik untuk butiran
+Waiting for GPS signal to calculate local times.	Menunggu isyarat GPS untuk mengira waktu tempatan.
+Arrow points relative to the vehicle heading	Anak panah menunjuk mengikut arah hadapan kenderaan
+Arrow points relative to North (drive to calibrate heading)	Anak panah menunjuk berbanding Utara (pandu untuk kalibrasi)
+Listen (Voice)	Dengar (Suara)
+Kaaba	Kaabah
+Church	Gereja
+Synagogue	Sinagog
+Temple	Kuil
+Gurdwara	Gurdwara
+Nearest Church	Gereja Terdekat
+Nearest Synagogue	Sinagog Terdekat
+Nearest Temple	Kuil Terdekat
+Nearest Gurdwara	Gurdwara Terdekat
+Nearest {}	{} Terdekat
+Sunday Worship	Ibadat Ahad
+Devotion · GPS…	Ibadat · GPS…
+Morning Prayer	Doa Pagi
+Midday Prayer	Doa Tengah Hari
+Evening Vespers	Doa Petang
+Night Compline	Doa Malam
+Traveler's Safe Driving Prayer	Doa Pemanduan Selamat
+Christmas Day	Hari Krismas
+Easter Sunday	Ahad Paskah
+Good Friday	Jumaat Agung
+Lent	Prapaskah
+Advent	Adven
+Mizrach (Jerusalem)	Mizrach (Baitulmuqaddis)
+Jerusalem	Baitulmuqaddis
+Wayfarer's Prayer (Tefilat HaDerech)	Doa Pengembara (Tefilat HaDerech)
+Zmanim · GPS…	Zmanim · GPS…
+Shabbat	Sabat
+Safe Journey Mantra (Shubh Yatra)	Mantra Perjalanan Selamat (Shubh Yatra)
+Panchang · GPS…	Panchang · GPS…
+Travel Prayer (Ardas Shabad)	Doa Musafir (Ardas Shabad)
+Nitnem · GPS…	Nitnem · GPS…
+Stop	Hentikan
+Safar	Safar
+Quran	Al-Quran
+Masjid	Masjid
+Nearest Masjid	Masjid Terdekat
+Iftar	Iftar
+Suhoor	Sahur
+Qasr	Qasar
+Travel (Qasr)	Musafir (Qasar)
+Prayer time	Waktu solat
+in %d min	dalam %d min
+Quran Radio	Radio Al-Quran
+Qibla	Kiblat
+Qibla direction	Arah Kiblat
+Distance to Kaaba	Jarak ke Kaabah
+Connecting…	Menyambung…
+LIVE	SIARAN LANGSUNG
+Paused	Dijeda
+2 rak'ahs (Qasr)	2 rakaat (Qasar)
+3 rak'ahs	3 rakaat
+2 rak'ahs	2 rakaat
+Ramadan	Ramadan
+Jumu'ah	Jumaat
+Day of Arafah	Hari Arafah
+White Days	Hari Putih
+Eid al-Fitr	Aidilfitri
+Eid al-Adha	Aidiladha
+Ashura	Asyura
+Tefilah	Tefilah
+Yatra	Yatra
+Bhajans	Bhajan
+Ardas	Ardas
+Gurbani	Gurbani
+Panchang	Panchang
+Nitnem	Nitnem
+Safar active (>80 km): Dhuhr + Asr and Maghrib + Isha may be combined (Jam').	Safar aktif (>80 km): Zohor + Asar dan Maghrib + Isyak boleh dijamakkan.
+Christmastide	Musim Krismas
+Epiphany	Epifani
+Palm Sunday	Ahad Palma
+Eastertide	Musim Paskah
+Pentecost	Pentakosta
+Ordinary Time	Musim Biasa
+Rosh Hashanah	Rosh Hashanah
+Yom Kippur	Yom Kippur
+Hanukkah	Hanukkah
+Passover	Paskah Yahudi
+Ekadashi	Ekadashi
+Purnima	Purnama
+Amavasya	Amavasya
+Rahu Kaal	Rahu Kaal
+Daily window	Tempoh harian
+Tithi	Tithi
+Shukla Paksha	Shukla Paksha
+Krishna Paksha	Krishna Paksha
+Vaisakhi	Vaisakhi
+Erev Shabbat	Malam Sabat
+Sukkot	Sukkot
+Purim	Purim
+Alot HaShachar	Alot HaShachar
+Netz HaHamah (Sunrise)	Netz HaHamah (Terbit)
+Sof Zman Shema	Sof Zman Shema
+Chatzot	Chatzot (Tengah hari)
+Mincha Gedolah	Mincha Gedolah
+Plag HaMincha	Plag HaMincha
+Candle Lighting	Penyalaan Lilin
+Shkiah (Sunset)	Shkiah (Terbenam)
+Havdalah (Tzeit)	Havdalah (Tzeit)
+Tzeit HaKochavim	Tzeit HaKochavim
+Brahma Muhurta	Brahma Muhurta
+Suryodaya (Sunrise)	Suryodaya (Terbit)
+Abhijit Muhurta	Abhijit Muhurta
+Sandhya (Sunset)	Sandhya (Senja)
+Amrit Vela	Amrit Vela
+Sunrise (Asa Di Var)	Terbit (Asa Di Var)
+Rehras Sahib	Rehras Sahib
+Kirtan Sohila	Kirtan Sohila
+The Lord will watch over your coming and going both now and forevermore.	Tuhan akan menjaga keluar masukmu, dari sekarang hingga selama-lamanya.
+Heavenly Father, grant me wisdom, alertness, and patience on the road. Watch over every passenger and fellow traveler, and bring us safely to our destination. Amen.	Bapa Syurgawi, kurniakanlah aku kebijaksanaan, kewaspadaan dan kesabaran di jalan raya. Lindungilah setiap penumpang dan hantarkan kami selamat ke destinasi. Amin.
+Travel prayer	Doa musafir
+Nearest	Terdekat
+Saved: Map navigation	Disimpan: Navigasi peta
+Removed from favorites	Dibuang dari kegemaran
+Show remaining time	Papar baki masa
+Show arrival time	Papar masa tiba
+Afnon: emerald night. Auto: fixed hours. Sun: sunrise/sunset from GPS. System: headlights or display	Afnon: malam zamrud. Auto: waktu tetap. Matahari: GPS. Sistem: lampu atau skrin
+Hospital	Hospital
+Hotel	Hotel
+Saved to:\n{}\n\nCopy the StradaDiag folder to a USB drive and attach it to an issue in the Crux repository on GitHub.	Disimpan di:\n{}\n\nSalin folder StradaDiag ke pemacu USB dan lampirkannya dalam «issue» repositori Crux di GitHub.
+Tell us your screen model and its Android version. You can attach the StradaDiag folder (System → Export diagnostics).	Nyatakan model skrin dan versi Android anda. Anda boleh lampirkan folder StradaDiag (Sistem → Eksport diagnostik).
+Technical log to send to the developer (it is kept in Spanish).	Log teknikal untuk dihantar kepada pembangun (disimpan dalam bahasa Sepanyol).
+Layout	Susun atur
+Screen layout	Susun atur skrin
+Automatic: based on the screen's shape. Choose Vertical if your screen is vertical and looks small in the middle	Automatik: ikut bentuk skrin. Pilih Menegak jika skrin anda menegak dan kelihatan kecil di tengah
+Horizontal	Mendatar
+Vertical	Menegak
+you can choose it in Settings → Home screen → Layout	boleh dipilih di Tetapan → Skrin utama → Susun atur
+Usable screen area:	Kawasan skrin yang boleh digunakan:
+Schedule	Jadual
+Sunrise and sunset: calculated with GPS, no internet	Matahari terbit dan terbenam: dikira dengan GPS, tanpa internet
+Fixed hours	Waktu tetap
+Sunrise and sunset	Matahari terbit dan terbenam
+dark from sunset to sunrise	gelap dari matahari terbenam hingga terbit
+Waiting for GPS location	Menunggu lokasi GPS
+Uses the fixed hours in the meantime	Sementara itu guna waktu tetap
+Order	Susunan
+Recently used	Digunakan baru-baru ini
+Recently installed	Dipasang baru-baru ini
+Manual	Manual
+App order	Susunan aplikasi
+Long-press an app and choose “Move” to change its place	Tekan lama aplikasi dan pilih «Alih» untuk menukar tempatnya
+Move	Alih
+Tap the spot where you want to put “{}”	Ketik tempat untuk meletakkan «{}»
+Idle screen	Skrin rehat
+If you don't touch the screen for a while, it turns black with the time, date and speed. One tap brings it back	Jika skrin tidak disentuh seketika, ia menjadi hitam dengan masa, tarikh dan kelajuan. Satu ketikan menutupnya
+1 minute	1 minit
+{} minutes	{} minit
+After	Selepas
+Time without touching the screen	Masa tanpa menyentuh skrin
+With the speedometer style you prefer	Dengan gaya meter kelajuan pilihan anda
+No speed	Tanpa kelajuan
+Text color	Warna teks
+White	Putih
+Soft gray	Kelabu lembut
+Amber	Ambar
+Preview now	Lihat sekarang
+Tap the screen to go back	Ketik skrin untuk kembali
+Stopover	Perhentian di laluan
+Personalization	Pemperibadian
+Change the look of the home screen with one tap. You can still fine-tune every detail in the other sections.	Tukar rupa skrin utama dengan satu ketikan. Anda masih boleh laraskan setiap butiran di bahagian lain.
+Free themes	Tema percuma
+Premium themes	Tema premium
+Coming soon	Akan datang
+Exclusive themes for those who support Crux with a donation. Every feature stays free.	Tema eksklusif untuk mereka yang menyokong Crux dengan derma. Semua fungsi kekal percuma.
+In use	Digunakan
+Theme applied:	Tema digunakan:
+Classic	Klasik
+Music on the left	Muzik di kiri
+Wide map	Peta luas
+Minimal	Minimalis
+Vehicle on the left, map in the middle and music on the right	Kenderaan di kiri, peta di tengah dan muzik di kanan
+Map on top; below, vehicle on the left and music on the right	Peta di atas; di bawah, kenderaan di kiri dan muzik di kanan
+Music on the left, map in the middle and vehicle on the right	Muzik di kiri, peta di tengah dan kenderaan di kanan
+Map on top; below, music on the left and vehicle on the right	Peta di atas; di bawah, muzik di kiri dan kenderaan di kanan
+No vehicle card: wider map, speedometer bottom left and music on the right	Tanpa kad kenderaan: peta lebih lebar, meter kelajuan di bawah kiri dan muzik di kanan
+No vehicle card: taller map with the speedometer bottom left and full-width music	Tanpa kad kenderaan: peta lebih tinggi dengan meter kelajuan di bawah kiri dan muzik selebar skrin
+Music on the left, speedometer bottom right, connection panel folded and compact bar	Muzik di kiri, meter kelajuan di bawah kanan, panel sambungan dilipat dan bar padat
+Almost full map: speedometer bottom right, connection panel folded, full-width music and compact bar	Peta hampir penuh: meter kelajuan di bawah kanan, panel sambungan dilipat, muzik selebar skrin dan bar padat
+Each theme adapts on its own to the screen orientation.	Setiap tema menyesuaikan diri dengan orientasi skrin.
+Premium theme	Tema premium
+Aurora in use	Aurora digunakan
+The theme lays out the home screen. The cards, bar and speedometer here are used again when you remove it in Personalization.	Tema ini menyusun skrin utama. Kad, bar dan meter laju di sini digunakan semula apabila anda membuangnya dalam Pemperibadian.
+Premium theme removed	Tema premium dibuang
+Premium	Premium
+Background with a soft, grainy color arc, translucent cards, a big clock with music, vehicle and weather on top, a full-width map and a pill-shaped bar. The «Map only» button enlarges the map.	Latar dengan lengkung warna lembut dan berbutir, kad lut sinar, jam besar dengan muzik, kenderaan dan cuaca di atas, peta selebar skrin dan bar berbentuk pil. Butang «Peta sahaja» membesarkan peta.
+Follows the light or dark mode from Appearance.	Mengikut mod cerah atau gelap dalam Penampilan.
+Remove the premium theme	Buang tema premium
+Apply	Guna
+Test version: can be applied without a code.	Versi ujian: boleh digunakan tanpa kod.
+Coming soon with a donation. All features stay free.	Akan datang dengan derma. Semua ciri kekal percuma.
+Cobalt	Kobalt
+Night blue in three columns: the map fades into the player with a round cover, and your vehicle shows the speedometer on top, its photo in the middle and maintenance below. The temperature sits above the map.	Biru malam dalam tiga lajur: peta pudar ke pemain dengan kulit bulat, dan kenderaan anda menunjukkan meter laju di atas, fotonya di tengah dan penyelenggaraan di bawah. Suhu di atas peta.
+Free	Percuma
+Free for everyone. Upcoming premium themes will be unlocked with a donation.	Percuma untuk semua. Tema premium seterusnya akan dibuka dengan derma.
+Screen brightness	Kecerahan skrin
+Sunrise and sunset: calculated with GPS, no internet. Brightness: for screens that dim when you turn on the lights	Matahari terbit dan terbenam: dikira dengan GPS, tanpa internet. Kecerahan: untuk skrin yang malap apabila lampu dihidupkan
+Current brightness	Kecerahan semasa
+Turn the car lights on and off to see how much it changes	Hidupkan dan matikan lampu kereta untuk melihat berapa banyak ia berubah
+Dark when brightness is below	Gelap apabila kecerahan di bawah
+Pick a level between your daytime and nighttime brightness	Pilih tahap antara kecerahan siang dan malam
+This screen doesn't report its brightness	Skrin ini tidak melaporkan kecerahannya
+Gulf countries	Negara Teluk
+Northern Ireland	Ireland Utara
+Canary Islands	Kepulauan Canary
+Time in Crux: {}	Masa dalam Crux: {}
+Last time from Bluetooth: {}	Masa terakhir melalui Bluetooth: {}
+Charcoal background (pearl in light mode) with a diagonal beam of light. On the left, the speedometer and a top-down car that turns its headlights on at night; in the center, the map blended into the background; on the right, the hourly weather and your upcoming maintenance, with the player and the app bar below.	Latar arang (atau mutiara dalam mod cerah) dengan alur cahaya pepenjuru. Di kiri, meter laju dan kereta dilihat dari atas yang menyalakan lampu hadapan pada waktu malam; di tengah, peta yang menyatu dengan latar; di kanan, cuaca setiap jam dan penyelenggaraan anda yang akan datang, dengan pemain dan bar aplikasi di bawah.
+Car color	Warna kereta
+The car in the Faro theme, seen from above. You can also change it by long-pressing the car.	Kereta dalam tema Faro, dilihat dari atas. Boleh juga ditukar dengan tekan lama pada kereta.
+Map intensity	Keamatan peta
+How visible the map is over the background. Auto makes it stronger on the simple screens of car radios and softer on high-end screens. Turn it up if it's hard to see in the sun.	Sejauh mana peta kelihatan di atas latar. Auto menjadikannya lebih jelas pada skrin ringkas radio kereta dan lebih lembut pada skrin mewah. Naikkan jika sukar dilihat di bawah cahaya matahari.
+Black	Hitam
+No maintenance scheduled	Tiada penyelenggaraan dijadualkan
+Tap to add one	Ketik untuk menambah
+Navigate	Navigasi
+Music playing	Muzik dimainkan
+Tap to see the song	Ketik untuk melihat lagu
+See the song from your apps	Lihat lagu dari aplikasi anda
+To show the song, artist and cover from Spotify, YouTube Music and other apps, Crux needs “Notification access”. It only uses it to read what's playing: nothing is stored or sent.	Untuk menunjukkan lagu, artis dan kulit album daripada Spotify, YouTube Music dan aplikasi lain, Crux memerlukan «Akses pemberitahuan». Ia hanya digunakan untuk membaca apa yang dimainkan: tiada apa yang disimpan atau dihantar.
+Don't show again	Jangan tunjukkan lagi
+This screen doesn't have the “Notification access” setting. You can turn it on once from a computer with ADB:	Skrin ini tiada tetapan «Akses pemberitahuan». Anda boleh mengaktifkannya sekali sahaja dari komputer dengan ADB:
+Spotify, YouTube Music and other apps on the screen (notification access)	Spotify, YouTube Music dan aplikasi lain pada skrin (akses pemberitahuan)
+Delay before switching to dark	Tunda sebelum bertukar ke gelap
+How long the change (lights on, low brightness…) must last before going dark	Berapa lama perubahan (lampu hidup, kecerahan rendah…) mesti kekal sebelum menjadi gelap
+Delay before switching to light	Tunda sebelum bertukar ke cerah
+Useful if, when you turn off the car at night, the lights go off and the screen suddenly turns light	Berguna jika lampu terpadam ketika kereta dimatikan pada waktu malam dan skrin tiba-tiba menjadi cerah
+No delay	Tiada tunda
+Head unit brand	Jenama skrin
+Generic	Generik
+Detected:	Dikesan:
+No brand with its own features was detected	Tiada jenama dengan fungsi tersendiri dikesan
+Car data	Data kereta
+Current reading	Bacaan semasa
+com.syu.ms service:	Perkhidmatan com.syu.ms:
+no CAN box	tiada kotak CAN
+Waiting for data	Menunggu data
+Car lights	Lampu kereta
+No data	Tiada data
+not connected	tidak disambung
+connecting	menyambung
+connected	disambung
+disconnected	terputus
+com.syu.ms not found	com.syu.ms tidak ditemui
+com.syu.ms didn't respond	com.syu.ms tidak bertindak balas
+com.syu.ms restarted	com.syu.ms dimulakan semula
+Theme by the lights, battery and outside temperature	Tema ikut lampu, bateri dan suhu luar
+FYT head units (com.syu.ms)	Skrin FYT (com.syu.ms)
+lights detected	lampu dikesan
+Auto: by schedule. System: follows the car's lights (FYT head unit)	Auto: ikut jadual. Sistem: ikut lampu kereta (skrin FYT)
+Delay theme changes	Tunda pertukaran tema
+Avoids sudden changes, e.g. when turning off the car at night	Elak perubahan mendadak, cth. ketika mematikan kereta pada waktu malam
+To follow them, choose Appearance → Theme → Mode → System	Untuk mengikutinya, pilih Penampilan → Tema → Mod → Sistem
+Choose which car data appears at the top, next to Wi-Fi	Pilih data kereta yang dipaparkan di atas, di sebelah Wi-Fi
+Battery voltage	Voltan bateri
+Measured by the head unit; doesn't need the CAN box	Diukur oleh skrin; tidak perlu kotak CAN
+Outside temperature	Suhu luar
+From the car's sensor; needs the CAN box	Daripada sensor kereta; perlu kotak CAN
+FYT screen detected: choose it in Your vehicle → Head unit	skrin FYT dikesan: pilihnya dalam Kenderaan anda → Unit utama
+this screen doesn't report the lights	skrin ini tidak melaporkan lampu
+OBD-II scanner	Pengimbas OBD-II
+Turn on the engine monitor in “OBD-II scanner”	Hidupkan monitor enjin dalam «Pengimbas OBD-II»
+Engine monitor	Monitor enjin
+It's off: turn it on to connect the scanner	Ia dimatikan: hidupkan untuk menyambung pengimbas
+Status	Status
+Open the vehicle panel	Buka panel kenderaan
+Gauges, alerts and codes on top of your theme	Meter, amaran dan kod di atas tema anda
+Diagnostics	Diagnostik
+What Crux watches and when it speaks up	Apa yang Crux pantau dan bila ia beri amaran suara
+All normal	Semua normal
+What they mean and what to do; clear them with the engine off	Maksudnya dan apa perlu dibuat; padam dengan enjin dimatikan
+Every value your car provides, with charts	Setiap data yang diberi kereta anda, dengan graf
+More	Lagi
+Optional: explains codes for your specific car	Pilihan: terangkan kod untuk kereta anda
+Engine, protocol, panel and full scan	Enjin, protokol, panel dan imbasan penuh
+Paired Bluetooth, Wi-Fi (IP and port) or a simulated car for testing	Bluetooth berpasangan, Wi-Fi (IP dan port) atau kereta simulasi untuk mencuba
+Pair the scanner without leaving Crux (PIN 1234 or 0000)	Pasangkan pengimbas tanpa keluar dari Crux (PIN 1234 atau 0000)
+Reconnect	Sambung semula
+Connect when Crux starts	Sambung apabila Crux bermula
+Alerts work even while you're in another app (with a persistent notification)	Amaran berfungsi walaupun dalam aplikasi lain (dengan pemberitahuan tetap)
+How to connect the scanner	Cara menyambung pengimbas
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. Bluetooth: pair it with PIN 1234 or 0000. Wi-Fi: connect the head unit to the scanner's network and enter its IP and port (almost always 192.168.0.10:35000).\n3. Choose it above in “Scanner”.	1. Pasang pengimbas ELM327 pada soket OBD (di bawah stereng) dan hidupkan suis.\n2. Bluetooth: pasangkan dengan PIN 1234 atau 0000. Wi-Fi: sambungkan unit utama ke rangkaian pengimbas dan tulis IP dan port (hampir selalu 192.168.0.10:35000).\n3. Pilih di atas dalam «Pengimbas».
+What the scanner replied (to report a problem)	Apa yang dijawab oleh pengimbas (untuk melaporkan masalah)
+All normal for now	Semua normal buat masa ini
+Alert	Amaran
+Warning	Notis
+Notices	Notis
+Speaks even while you're in Waze or playing music	Bercakap walaupun dalam Waze atau dengan muzik
+Open the panel on a serious alert	Buka panel apabila ada amaran serius
+For example, the engine very hot or the battery not charging	Contohnya, enjin sangat panas atau bateri tidak mengecas
+More than 4 °C per minute with the engine warm	Lebih 4 °C seminit dengan enjin panas
+When each value alerts	Bila setiap data memberi amaran
+Codes stored in the car	Kod yang disimpan dalam kereta
+The car has no stored codes	Kereta tiada kod yang disimpan
+Checked when connecting and every 30 seconds	Diperiksa semasa menyambung dan setiap 30 saat
+Check engine light on	Lampu enjin menyala
+The engine computer confirmed a fault	Komputer enjin mengesahkan kerosakan
+With the engine off and the ignition on. Write the codes down first: it can't be undone	Dengan enjin dimatikan dan suis dihidupkan. Catat kod dahulu: tidak boleh dibatalkan
+Connect the scanner to see the data	Sambungkan pengimbas untuk melihat data
+Charts	Graf
+Up to 3 values at a time, from 1 to 30 minutes	Sehingga 3 data serentak, dari 1 hingga 30 minit
+Your own: each request is billed by your provider	Milik anda: setiap pertanyaan dicaj oleh pembekal anda
+Privacy	Privasi
+What is sent	Apa yang dihantar
+Only the code, the vehicle you enter and the engine data at that moment; never your location. Answers are saved on the head unit	Hanya kod, kenderaan yang anda tulis dan data enjin pada masa itu; tidak pernah lokasi anda. Jawapan disimpan dalam unit utama
+Your vehicle (for the AI)	Kenderaan anda (untuk AI)
+Make, model, year, engine and transmission	Jenama, model, tahun, enjin dan transmisi
+Uniquely identifies your car. Off by default	Mengenal pasti kereta anda secara unik. Dimatikan secara lalai
+Test	Cuba
+Asks about a sample code	Bertanya tentang kod contoh
+Engine	Enjin
+To calculate fuel consumption on engines without a MAF sensor	Untuk mengira penggunaan bahan api bagi enjin tanpa sensor MAF
+Automatic almost always; force one if the scanner doesn't detect it	Hampir selalu automatik; paksa satu jika pengimbas tidak mengesannya
+Vehicle panel	Panel kenderaan
+Panel side	Sisi panel
+Edge tab	Tab di tepi
+Tap or swipe the tab to open the panel. Without it, open it with a bar button	Ketik atau leret tab untuk membuka panel. Tanpanya, buka dengan butang bar
+Report of every standard value and the manufacturer's own. Read-only	Laporan setiap data standard dan data jenama. Baca sahaja
+View the last report	Lihat laporan terakhir
+With an ELM327 scanner over Wi-Fi or Bluetooth: temperature, battery, voice alerts and trouble codes	Dengan pengimbas ELM327 melalui Wi-Fi atau Bluetooth: suhu, bateri, amaran suara dan kod kerosakan
+Also with the edge tab or a bar button	Juga dengan tab di tepi atau butang bar
+Vehicle (OBD-II)	Kenderaan (OBD-II)
+Not chosen	Belum dipilih
+Alert above	Amaran melebihi
+Alert below	Amaran di bawah
+Alert above ±	Amaran melebihi ±
+No	Tidak
+For an AI to explain the codes, enter your API key (Claude, Groq, Gemini or another) in Settings → Your vehicle → OBD-II scanner → Artificial intelligence. Explanations are saved on the device and then work offline.	Supaya AI menerangkan kod, masukkan kunci API anda (Claude, Groq, Gemini atau lain) dalam Tetapan → Kenderaan anda → Pengimbas OBD-II → Kecerdasan buatan. Penerangan disimpan dalam peranti dan kemudian berfungsi tanpa internet.
+The check engine light turns off and the data the garage uses for diagnosis is erased; emission monitors are reset too. It can't be undone and, if the fault persists, the code will come back. Write the codes down first.	Lampu enjin padam dan data yang digunakan bengkel untuk diagnosis dipadam; monitor emisi juga ditetapkan semula. Tidak boleh dibatalkan dan, jika kerosakan berterusan, kod akan muncul semula. Catat kod dahulu.
+E.g.: Kia Picanto 2019 1.2 petrol manual	Cth.: Kia Picanto 2019 1.2 petrol manual
+Not set	Belum ditetapkan
+Scanning… progress shows in the scanner status	Mengimbas… kemajuan dipaparkan dalam status pengimbas
+There's no report yet	Belum ada laporan
+No active monitor	Tiada monitor aktif
+No stored codes	Tiada kod disimpan
+Checked when connecting	Diperiksa semasa menyambung
+See all	Lihat semua
+1 active	1 aktif
+{} active	{} aktif
+Vehicle	Kenderaan
+Vehicle monitor	Monitor kenderaan
+Battery	Bateri
+Engine load	Beban enjin
+Throttle	Pendikit
+Intake air	Udara masuk
+Short fuel trim	Pembetulan campuran pendek
+Long fuel trim	Pembetulan campuran panjang
+Air flow	Aliran udara
+Manifold pressure	Tekanan manifold
+Engine fuel rate	Penggunaan enjin
+Fuel rate	Penggunaan sejam
+Engine oil	Minyak enjin
+Engine data	Data enjin
+Engine displacement	Isipadu enjin
+Engine displacement (liters)	Isipadu enjin (liter)
+Protocol	Protokol
+CAN 11-bit · 500 kbps	CAN 11 bit · 500 kbps
+CAN 29-bit · 500 kbps	CAN 29 bit · 500 kbps
+CAN 11-bit · 250 kbps	CAN 11 bit · 250 kbps
+CAN 29-bit · 250 kbps	CAN 29 bit · 250 kbps
+Enter a number between 0.5 and 8	Tulis nombor antara 0.5 dan 8
+Connecting to the scanner…	Menyambung ke pengimbas…
+Connected	Disambung
+Waiting for the car (ignition off?)	Menunggu kereta (suis dimatikan?)
+Scanner connected. Watching the engine.	Pengimbas disambung. Memantau enjin.
+Lost connection to the scanner.	Sambungan ke pengimbas terputus.
+Codes cleared.	Kod dipadam.
+The car didn't accept clearing the codes.	Kereta tidak menerima pemadaman kod.
+The scanner can't talk to the car. Is the ignition on?	Pengimbas tidak dapat berkomunikasi dengan kereta. Adakah suis dihidupkan?
+The scanner isn't responding	Pengimbas tidak bertindak balas
+The scanner closed the connection	Pengimbas menutup sambungan
+Bluetooth is off	Bluetooth dimatikan
+This device has no Bluetooth	Peranti ini tiada Bluetooth
+Couldn't connect	Tidak dapat menyambung
+Engine overheating: {}	Enjin terlalu panas: {}
+Coolant high: {}	Penyejuk tinggi: {}
+Coolant rising fast: {} °C	Penyejuk naik dengan cepat: {} °C
+Voltage high: {}	Voltan tinggi: {}
+Voltage low: {}	Voltan rendah: {}
+RPM very high: {}	RPM sangat tinggi: {}
+Engine working very hard: {}	Enjin bekerja sangat kuat: {}
+Intake air very hot: {}	Udara masuk sangat panas: {}
+Low fuel: {}	Bahan api rendah: {}
+Engine oil very hot: {}	Minyak enjin sangat panas: {}
+Trouble code {}	Kod kerosakan {}
+Pending code {}	Kod tertangguh {}
+check the details on the screen	semak butiran pada skrin
+Stop somewhere safe and turn off the engine. Don't open the radiator cap while hot. Let it cool, then check the coolant level, the radiator fan and the belt.	Berhenti di tempat selamat dan matikan enjin. Jangan buka penutup radiator semasa panas. Biarkan sejuk, kemudian periksa paras penyejuk, kipas radiator dan tali sawat.
+Ease off: use a lower gear, turn off the A/C and, if it keeps rising, set the heater to maximum and find a place to stop.	Kurangkan beban: guna gear lebih rendah, matikan penghawa dingin dan, jika terus naik, pasang pemanas maksimum dan cari tempat berhenti.
+Ease off: use a lower gear, turn off the A/C and check that the radiator fan turns on.	Kurangkan beban: guna gear lebih rendah, matikan penghawa dingin dan pastikan kipas radiator hidup.
+The alternator is overcharging and may damage the battery. Have it checked soon.	Alternator mengecas berlebihan dan boleh merosakkan bateri. Periksa segera.
+The alternator isn't charging properly: turn off what you don't need (A/C, extra lights) and get to a garage before the battery runs flat. Check the belt.	Alternator tidak mengecas dengan baik: matikan yang tidak perlu (penghawa dingin, lampu tambahan) dan pergi ke bengkel sebelum bateri habis. Periksa tali sawat.
+Slow down or use a higher gear. On descents, engine-brake without entering the red zone.	Perlahankan atau guna gear lebih tinggi. Semasa menurun, guna brek enjin tanpa masuk zon merah.
+The engine has been at full load for a while. On long climbs use a lower gear and let the engine and transmission rest.	Enjin berada pada beban penuh untuk seketika. Di cerun panjang guna gear lebih rendah dan rehatkan enjin dan transmisi.
+The air entering the engine is very hot, so it loses power. If you're stopped, move so air can flow.	Udara yang masuk ke enjin sangat panas, jadi kuasa berkurang. Jika berhenti, alihkan supaya udara boleh mengalir.
+Refuel at the next station. In the mountains there may be none further on.	Isi minyak di stesen seterusnya. Di kawasan bukit mungkin tiada lagi stesen.
+The engine is getting less fuel than it needs: it could be a vacuum leak, the fuel filter or the MAF sensor. It may lose power on climbs.	Enjin menerima kurang bahan api daripada yang perlu: mungkin kebocoran vakum, penapis bahan api atau sensor MAF. Kuasa boleh berkurang semasa mendaki.
+The engine is getting more fuel than it needs: check the air filter, the MAF sensor or a leaking injector.	Enjin menerima lebih bahan api daripada yang perlu: periksa penapis udara, sensor MAF atau penyuntik yang bocor.
+Ease off and check the oil level when you can stop.	Kurangkan beban dan periksa paras minyak apabila dapat berhenti.
+code	kod
+codes	kod
+Body (airbag, seat belts, lights, locks…)	Badan (beg udara, tali pinggang, lampu, kunci…)
+Chassis (ABS brakes, steering, suspension, 4x4)	Casis (brek ABS, stereng, suspensi, 4x4)
+Communication between the car's computers	Komunikasi antara komputer kereta
+Engine: air and fuel mixture	Enjin: campuran udara dan bahan api
+Engine: ignition and misfires	Enjin: pencucuhan dan salah cucuh
+Emission control	Kawalan emisi
+Speed, idle and auxiliary inputs	Kelajuan, melahu dan input tambahan
+Engine computer and its outputs	Komputer enjin dan outputnya
+Transmission	Transmisi
+Engine or transmission (hybrid or other)	Enjin atau transmisi (hibrid atau lain)
+manufacturer-specific code	kod khusus pengeluar
+The API key isn't valid	Kunci API tidak sah
+The AI is busy or out of credit. Try again later.	AI sibuk atau tiada kredit. Cuba lagi nanti.
+The AI declined to answer	AI enggan menjawab
+The AI returned an empty answer	AI memberi jawapan kosong
+Check engine	Lampu enjin
+Connect	Sambung
+Simulated car	Kereta simulasi
+Live	Langsung
+Alerts	Amaran
+Trouble codes	Kod kerosakan
+Pending	Tertangguh
+Serious	Serius
+Minor	Ringan
+Check	Semak
+Clear codes	Padam kod
+What to do	Apa perlu dibuat
+AI explanation	Penerangan AI
+This code isn't in the offline table: it's usually a manufacturer-specific code. The AI can explain it.	Kod ini tiada dalam jadual luar talian: biasanya kod khusus pengeluar. AI boleh menerangkannya.
+Note: airbag, ABS and body codes usually can't be read with generic OBD-II; if it shows here, the car reports it to the engine computer.	Nota: kod beg udara, ABS dan badan biasanya tidak boleh dibaca dengan OBD-II generik; jika muncul di sini, kereta melaporkannya kepada komputer enjin.
+Ask the AI again	Tanya AI sekali lagi
+Explain with AI	Terangkan dengan AI
+Asking the AI…	Bertanya kepada AI…
+Couldn't reach the AI	Tidak dapat menghubungi AI
+Turn off the engine and leave only the ignition on to clear the codes.	Matikan enjin dan biarkan suis sahaja dihidupkan untuk memadam kod.
+Clear the trouble codes?	Padam kod kerosakan?
+Scanner	Pengimbas
+Artificial intelligence	Kecerdasan buatan
+Not set up	Belum disediakan
+Voice alerts	Amaran suara
+Yes	Ya
+Connection log	Log sambungan
+Vehicle settings	Tetapan kenderaan
+Your vehicle: make, model, year, engine and transmission	Kenderaan anda: jenama, model, tahun, enjin dan transmisi
+Wi-Fi scanner (enter IP and port)	Pengimbas Wi-Fi (tulis IP dan port)
+Simulated car (for testing)	Kereta simulasi (untuk mencuba)
+No paired Bluetooth scanners: pair it in the head unit's settings	Tiada pengimbas Bluetooth berpasangan: pasangkan dalam tetapan unit utama
+Choose your scanner	Pilih pengimbas anda
+Wi-Fi scanner IP and port	IP dan port pengimbas Wi-Fi
+Enter IP:port, for example 192.168.0.10:35000	Tulis IP:port, contohnya 192.168.0.10:35000
+Provider	Pembekal
+Model	Model
+API address	Alamat API
+Delete the API key	Padam kunci API
+Warning above	Notis melebihi
+Warning below	Notis di bawah
+Warning above ±	Notis melebihi ±
+Other OpenAI-compatible	Lain yang serasi dengan OpenAI
+choose…	pilih…
+Test the AI	Cuba AI
+Enter the API key first	Tulis kunci API dahulu
+Fetching the provider's models…	Mencari model pembekal…
+recommended	disyorkan
+Type another…	Tulis yang lain…
+Asking about sample code P0711…	Bertanya tentang kod contoh P0711…
+The AI works · sample P0711	AI berfungsi · contoh P0711
+Back	Kembali
+Choose the AI model in the settings	Pilih model AI dalam tetapan
+Enter the API address in the settings	Tulis alamat API dalam tetapan
+Scanning	Mengimbas
+Scan finished.	Imbasan selesai.
+The scan was interrupted	Imbasan terganggu
+Scan everything the car provides	Imbas semua yang diberi kereta
+Connect the scanner with the ignition on (ideally with the engine running) and try again.	Sambungkan pengimbas dengan suis dihidupkan (lebih baik enjin hidup) dan cuba lagi.
+Asks the car for every standard value and for the manufacturer's own engine and transmission data. Takes up to 2 minutes and alerts pause meanwhile, so do it while stopped. It only reads; it changes nothing in the car.	Bertanya kereta setiap data standard dan data jenama untuk enjin dan transmisi. Mengambil masa sehingga 2 minit dan amaran dijeda: lakukan semasa berhenti. Hanya membaca, tidak mengubah apa-apa pada kereta.
+Scan	Imbas
+What your car provides	Apa yang diberi kereta anda
+Fuel consumption	Penggunaan bahan api
+calculated	dikira
+Dashboard	Papan pemuka
+All data	Semua data
+Live data	Data langsung
+Emission monitors	Monitor emisi
+✓ ready · ✗ test not finished yet (normal after clearing codes or disconnecting the battery).	✓ sedia · ✗ ujian belum selesai (normal selepas memadam kod atau mencabut bateri).
+Catalyst	Pemangkin
+Ask the AI	Tanya AI
+Adjust this alert	Laraskan amaran ini
+Alerts to watch	Amaran untuk dipantau
+Fast coolant rise	Penyejuk naik dengan cepat
+New trouble codes (voice alert)	Kod kerosakan baharu (amaran suara)
+warning	notis
+alert	amaran
+low	rendah
+Watch	Pantau
+Factory values	Nilai kilang
+Enter a number	Tulis nombor
+Engine data when the fault was recorded	Data enjin semasa kerosakan direkodkan
+Search for nearby Bluetooth scanners	Cari pengimbas Bluetooth berdekatan
+Paired	Berpasangan
+paired	berpasangan
+Couldn't pair. Try PIN 1234 or 0000.	Tidak dapat dipasangkan. Cuba PIN 1234 atau 0000.
+Without location permission Android won't allow searching for Bluetooth devices	Tanpa kebenaran lokasi Android tidak membenarkan carian peranti Bluetooth
+No devices found. Is the scanner plugged in and the ignition on?	Tiada peranti ditemui. Adakah pengimbas dipasang dan suis dihidupkan?
+Searching… (plug in the scanner and turn the ignition on)	Mencari… (pasang pengimbas dan hidupkan suis)
+Pairing… if asked for a PIN, enter 1234 or 0000	Memasangkan… jika diminta PIN, tulis 1234 atau 0000
+Pair it in the head unit's Bluetooth settings	Pasangkan dalam tetapan Bluetooth unit utama
+Scanners are usually called OBDII, OBD2, V-LINK or Vgate.	Pengimbas biasanya bernama OBDII, OBD2, V-LINK atau Vgate.
+Search again	Cari semula
+Live charts	Graf langsung
+Slide your finger over a chart to see the value at each moment. Tap the items above to compare up to 3.	Leret jari pada graf untuk melihat nilai setiap saat. Ketik data di atas untuk membandingkan sehingga 3.
+min	min
+max	maks
+avg	purata
+now	sekarang
+ago	lalu
+Waiting for data…	Menunggu data…
+Monitor off · tap to connect	Monitor mati · ketik untuk menyambung
+monitor off	monitor mati
+Monitor off	Monitor mati
+limit	had
+width	lebar
+APPS	APL
+normal	normal
+Ignition timing	Pemasaan pencucuhan
+O2 sensor bank 1	Sensor O2 bank 1
+O2 sensor bank 1 sensor 2	Sensor O2 bank 1 sensor 2
+Run time	Masa berjalan
+Distance with check engine light	Jarak dengan lampu enjin
+Commanded EGR	EGR diperintah
+Warm-ups since codes cleared	Pemanasan sejak kod dipadam
+Distance since codes cleared	Jarak sejak kod dipadam
+Barometric pressure	Tekanan barometrik
+Catalyst bank 1	Pemangkin bank 1
+Catalyst bank 1 sensor 2	Pemangkin bank 1 sensor 2
+Absolute load	Beban mutlak
+Commanded equivalence ratio	Nisbah kesetaraan diperintah
+Relative throttle	Pendikit relatif
+Throttle B	Pendikit B
+Pedal D	Pedal D
+Pedal E	Pedal E
+Commanded throttle	Pendikit diperintah
+Time with check engine light	Masa dengan lampu enjin
+Time since codes cleared	Masa sejak kod dipadam
+O2 trim bank 1	Pembetulan O2 bank 1
+O2 trim bank 1 sensor 2	Pembetulan O2 bank 1 sensor 2
+API key	Kunci API
+Send the VIN to the AI	Hantar VIN kepada AI
+RPM	RPM
+Lean mixture ({}): {}	Campuran cair ({}): {}
+Rich mixture ({}): {}	Campuran pekat ({}): {}
+Intake camshaft more advanced than expected (CVVT phaser).	Aci sesondol masukan lebih awal daripada dijangka (pengubah CVVT).
+Check the oil level and condition: the phaser works on oil pressure. If the oil is fine, check the OCV solenoid valve.	Periksa paras dan keadaan minyak: pengubah bekerja dengan tekanan minyak. Jika minyak elok, periksa injap solenoid OCV.
+Intake camshaft more retarded than expected (CVVT phaser).	Aci sesondol masukan lebih lewat daripada dijangka (pengubah CVVT).
+Check the oil level and condition. If it persists, check the OCV valve and the timing chain.	Periksa paras dan keadaan minyak. Jika berterusan, periksa injap OCV dan rantai pemasaan.
+Exhaust camshaft more advanced than expected.	Aci sesondol ekzos lebih awal daripada dijangka.
+Check the oil level and condition. If it persists, check the exhaust OCV valve.	Periksa paras dan keadaan minyak. Jika berterusan, periksa injap OCV ekzos.
+Crankshaft and camshaft positions don't match.	Kedudukan aci engkol dan aci sesondol tidak sepadan.
+The timing chain may be stretched or have jumped a tooth. Avoid pushing the engine and take it to a shop soon.	Rantai pemasaan mungkin regang atau terlompat gigi. Jangan paksa enjin dan bawa ke bengkel segera.
+The mass air flow sensor (MAF) reads out of range.	Sensor aliran udara (MAF) menunjukkan bacaan luar jangkaan.
+Check the air filter and look for loose hoses after the sensor. Clean the MAF with a dedicated cleaner.	Periksa penapis udara dan pastikan tiada hos tertanggal selepas sensor. Bersihkan MAF dengan pencuci khas.
+Mass air flow sensor (MAF) signal low.	Isyarat sensor aliran udara (MAF) rendah.
+Check the MAF connector and wiring.	Periksa penyambung dan pendawaian MAF.
+Mass air flow sensor (MAF) signal high.	Isyarat sensor aliran udara (MAF) tinggi.
+The manifold pressure sensor (MAP) reads out of range.	Sensor tekanan manifold (MAP) menunjukkan bacaan luar jangkaan.
+Check the vacuum hoses and the MAP sensor connector.	Periksa hos vakum dan penyambung sensor MAP.
+The intake air temperature sensor reads out of range.	Sensor suhu udara masukan menunjukkan bacaan luar jangkaan.
+Check the sensor connector. It rarely leaves you stranded.	Periksa penyambung sensor. Jarang menyebabkan kereta tersadai.
+Intake air temperature sensor signal low.	Isyarat sensor suhu udara masukan rendah.
+Check the sensor connector and wiring.	Periksa penyambung dan pendawaian sensor.
+Intake air temperature sensor signal high.	Isyarat sensor suhu udara masukan tinggi.
+The coolant temperature sensor reads out of range.	Sensor suhu penyejuk menunjukkan bacaan luar jangkaan.
+Don't trust the temperature gauge until it's checked. Make sure the radiator fan turns on.	Jangan percaya penunjuk suhu sehingga diperiksa. Pastikan kipas radiator berpusing.
+Coolant temperature sensor signal low.	Isyarat sensor suhu penyejuk rendah.
+Without this reading the engine can overheat without warning. Check the coolant level and the sensor connector.	Tanpa bacaan ini enjin boleh terlampau panas tanpa amaran. Periksa paras penyejuk dan penyambung sensor.
+Coolant temperature sensor signal high.	Isyarat sensor suhu penyejuk tinggi.
+The throttle position sensor reads out of range.	Sensor kedudukan pendikit menunjukkan bacaan luar jangkaan.
+The engine may go into limp mode (low power). Check the throttle body and its connector.	Enjin mungkin masuk mod kecemasan (kuasa rendah). Periksa badan pendikit dan penyambungnya.
+Throttle position sensor signal low.	Isyarat sensor kedudukan pendikit rendah.
+It may go into limp mode. Check the throttle body connector.	Mungkin masuk mod kecemasan. Periksa penyambung badan pendikit.
+Throttle position sensor signal high.	Isyarat sensor kedudukan pendikit tinggi.
+The engine takes too long to warm up for fuel control.	Enjin terlalu lama mencapai suhu untuk kawalan campuran.
+Usually a thermostat stuck open or the temperature sensor. Have it checked at a shop.	Biasanya termostat terbuka atau sensor suhu. Periksa di bengkel.
+The coolant doesn't reach thermostat temperature.	Penyejuk tidak mencapai suhu termostat.
+Almost always a thermostat stuck open. It uses more fuel and heats the cabin poorly; replace it when you can.	Hampir selalu termostat tersekat terbuka. Lebih banyak minyak digunakan dan kabin kurang panas; tukar apabila boleh.
+Front oxygen sensor circuit fault (bank 1).	Kerosakan litar sensor oksigen hadapan (bank 1).
+Check the sensor connector. Fuel use will be a bit higher.	Periksa penyambung sensor. Penggunaan minyak akan bertambah sedikit.
+The front oxygen sensor responds slowly.	Sensor oksigen hadapan bertindak balas perlahan.
+The sensor is worn out. Replace it when you can.	Sensor sudah lama. Tukar apabila boleh.
+Front oxygen sensor heater fault.	Kerosakan pemanas sensor oksigen hadapan.
+Check the fuse and the sensor connector. You can keep driving.	Periksa fius dan penyambung sensor. Boleh teruskan perjalanan.
+Rear oxygen sensor heater fault.	Kerosakan pemanas sensor oksigen belakang.
+Lean mixture: more air is getting in or less fuel is arriving than it should.	Campuran cair: lebih banyak udara masuk atau kurang bahan api sampai daripada sepatutnya.
+Look for vacuum leaks (hoses, intake gasket), check the MAF, fuel pressure and filter. It may lose power on long climbs.	Cari kebocoran vakum (hos, gasket masukan), periksa MAF, tekanan bahan api dan penapis. Kuasa boleh berkurang semasa mendaki jauh.
+Rich mixture: more fuel is arriving than it should.	Campuran pekat: lebih banyak bahan api sampai daripada sepatutnya.
+Check the air filter, the MAF, leaking injectors and the pressure regulator.	Periksa penapis udara, MAF, penyuntik yang menitis dan pengatur tekanan.
+Engine temperature too high.	Suhu enjin terlalu tinggi.
+Stop in a safe place and turn off the engine. Don't open the radiator cap while hot. Check the coolant, fan and belt.	Berhenti di tempat selamat dan matikan enjin. Jangan buka penutup radiator semasa panas. Periksa penyejuk, kipas dan tali sawat.
+Fuel pump relay circuit fault.	Kerosakan litar geganti pam bahan api.
+The engine may stall without warning. Check the pump relay and fuse.	Enjin boleh mati tanpa amaran. Periksa geganti dan fius pam.
+Cylinder {} injector fault.	Kerosakan penyuntik silinder {}.
+Cylinder {} may misfire. Check the injector connector.	Silinder {} mungkin tidak menyala. Periksa penyambung penyuntik.
+Misfires in several cylinders.	Salah nyala pada beberapa silinder.
+If the engine light is flashing, slow down and don't push the engine: the catalytic converter can be damaged. Check spark plugs, coils, fuel and vacuum leaks.	Jika lampu enjin berkelip, perlahankan dan jangan paksa enjin: penukar bermangkin boleh rosak. Periksa palam pencucuh, gegelung, bahan api dan kebocoran vakum.
+Misfire in cylinder {}.	Salah nyala pada silinder {}.
+If the light is flashing, don't push the engine. Swap the cylinder {} coil with another to see if the misfire moves; check the spark plug.	Jika lampu berkelip, jangan paksa enjin. Tukar gegelung silinder {} dengan yang lain untuk melihat sama ada kerosakan berpindah; periksa palam pencucuh.
+Knock sensor circuit fault.	Kerosakan litar sensor ketukan.
+The engine protects itself by retarding ignition: it will have less power. Use the recommended fuel and check the sensor connector.	Enjin melindungi diri dengan melewatkan pencucuhan: kuasanya berkurang. Gunakan bahan api yang disyorkan dan periksa penyambung sensor.
+Crankshaft position sensor fault.	Kerosakan sensor kedudukan aci engkol.
+The engine may stall or not restart. Avoid isolated places and check the sensor and its connector.	Enjin boleh mati atau tidak hidup semula. Elakkan tempat terpencil dan periksa sensor serta penyambungnya.
+The crankshaft position sensor reads out of range.	Sensor kedudukan aci engkol menunjukkan bacaan luar jangkaan.
+The engine may stall or not restart. Check the sensor and its connector.	Enjin boleh mati atau tidak hidup semula. Periksa sensor dan penyambungnya.
+Camshaft position sensor fault.	Kerosakan sensor kedudukan aci sesondol.
+It may be hard to start or may stall. Check the sensor and its connector.	Mungkin sukar dihidupkan atau mati. Periksa sensor dan penyambungnya.
+The camshaft sensor reads out of range.	Sensor aci sesondol menunjukkan bacaan luar jangkaan.
+Check the sensor, its connector and the timing.	Periksa sensor, penyambungnya dan pemasaan.
+Cylinder {} ignition coil circuit fault.	Kerosakan litar gegelung silinder {}.
+Cylinder {} may misfire. Check the coil and its connector.	Silinder {} mungkin tidak menyala. Periksa gegelung dan penyambungnya.
+The catalytic converter (bank 1) no longer cleans the exhaust as it should.	Penukar bermangkin (bank 1) tidak lagi membersihkan gas seperti sepatutnya.
+You can keep driving. Before replacing it, rule out misfires, exhaust leaks and oxygen sensors.	Boleh terus memandu. Sebelum menukarnya, pastikan bukan salah nyala, kebocoran ekzos atau sensor oksigen.
+Incorrect flow in the fuel vapor system (EVAP).	Aliran salah dalam sistem wap bahan api (EVAP).
+It doesn't affect how the car drives. Check the purge valve.	Tidak menjejaskan pemanduan. Periksa injap pembersihan.
+Small leak in the fuel vapor system (EVAP).	Kebocoran kecil dalam sistem wap bahan api (EVAP).
+Make sure the fuel cap closes properly. It doesn't affect how the car drives.	Pastikan penutup tangki ditutup dengan betul. Tidak menjejaskan pemanduan.
+Large leak in the fuel vapor system (EVAP).	Kebocoran besar dalam sistem wap bahan api (EVAP).
+Make sure the fuel cap is on and properly closed.	Pastikan penutup tangki dipasang dan ditutup dengan betul.
+Very small leak in the fuel vapor system (EVAP).	Kebocoran sangat kecil dalam sistem wap bahan api (EVAP).
+Check the fuel cap. It doesn't affect how the car drives.	Periksa penutup tangki. Tidak menjejaskan pemanduan.
+Vehicle speed sensor fault.	Kerosakan sensor kelajuan kenderaan.
+The automatic transmission may shift badly and the speedometer may fail. Check the sensor and its connector.	Transmisi automatik mungkin bertukar gear dengan teruk dan meter kelajuan gagal. Periksa sensor dan penyambungnya.
+Idle control fault.	Kerosakan kawalan melahu.
+The engine may idle high or stall at idle. Clean the throttle body.	Enjin mungkin melahu tinggi atau mati semasa melahu. Bersihkan badan pendikit.
+Idle lower than expected.	Melahu lebih rendah daripada dijangka.
+Clean the throttle body and check for vacuum leaks.	Bersihkan badan pendikit dan cari kebocoran vakum.
+Idle higher than expected.	Melahu lebih tinggi daripada dijangka.
+Usually a vacuum leak or a dirty throttle body.	Biasanya kebocoran vakum atau badan pendikit yang kotor.
+System voltage low.	Voltan sistem rendah.
+The alternator may not be charging. Check the belt, the battery terminals and the alternator before a long trip.	Alternator mungkin tidak mengecas. Periksa tali sawat, terminal bateri dan alternator sebelum perjalanan jauh.
+System voltage high.	Voltan sistem tinggi.
+The alternator regulator may be failing and could damage the battery. Have it checked soon.	Pengatur alternator mungkin rosak dan boleh merosakkan bateri. Periksa segera.
+Engine computer internal communication fault.	Kerosakan komunikasi dalaman komputer enjin.
+Check the computer grounds and connectors.	Periksa sambungan bumi dan penyambung komputer.
+Engine computer memory fault.	Kerosakan memori komputer enjin.
+Take it to a shop.	Bawa ke bengkel.
+The automatic transmission logged a fault (read the transmission computer).	Transmisi automatik merekod kerosakan (baca komputer transmisi).
+There is another code stored in the transmission computer. If it stays in one gear (limp mode), drive gently to a shop.	Ada kod lain disimpan dalam komputer transmisi. Jika transmisi kekal pada satu gear (mod kecemasan), pandu perlahan ke bengkel.
+Gear selector position sensor fault.	Kerosakan sensor kedudukan tuil gear.
+It may not start in P or N or may show the wrong gear. Check the range switch.	Mungkin tidak hidup dalam P atau N atau menunjukkan gear yang salah. Periksa suis julat.
+Automatic transmission fluid temperature sensor circuit fault.	Kerosakan litar sensor suhu minyak transmisi automatik.
+Shifts may be harsh. Check the transmission fluid level and color and the sensor connector. Avoid towing or long steep climbs that strain the transmission.	Transmisi mungkin bertukar gear secara kasar. Periksa paras dan warna minyak transmisi serta penyambung sensor. Elakkan menunda atau mendaki cerun panjang dengan memaksa transmisi.
+The automatic transmission fluid temperature sensor reads out of range.	Sensor suhu minyak transmisi automatik menunjukkan bacaan luar jangkaan.
+Shifts may be harsh or it may go into limp mode. Check the transmission fluid level and color (dark or a burnt smell is a bad sign) and the sensor connector. On long climbs use a low gear and let the transmission rest.	Transmisi mungkin bertukar gear secara kasar atau masuk mod kecemasan. Periksa paras dan warna minyak transmisi (gelap atau berbau hangus ialah tanda buruk) dan penyambung sensor. Semasa mendaki jauh gunakan gear rendah dan biarkan transmisi berehat.
+Automatic transmission fluid temperature sensor signal low.	Isyarat sensor suhu minyak transmisi automatik rendah.
+Check the sensor connector and wiring. Shifts may be harsh.	Periksa penyambung dan pendawaian sensor. Transmisi mungkin bertukar gear secara kasar.
+Automatic transmission fluid temperature sensor signal high.	Isyarat sensor suhu minyak transmisi automatik tinggi.
+Transmission input speed sensor fault.	Kerosakan sensor kelajuan masukan transmisi.
+Shifts may be harsh or it may go into limp mode. Check the sensor and its connector.	Transmisi mungkin bertukar gear secara kasar atau masuk mod kecemasan. Periksa sensor dan penyambungnya.
+Transmission output speed sensor fault.	Kerosakan sensor kelajuan keluaran transmisi.
+Shifts may be harsh and the speedometer may fail. Check the sensor and its connector.	Transmisi mungkin bertukar gear secara kasar dan meter kelajuan gagal. Periksa sensor dan penyambungnya.
+Incorrect gear ratio (the transmission is slipping).	Nisbah gear tidak betul (transmisi tergelincir).
+Check the transmission fluid level right away. Drive gently: pushing it further can damage it.	Periksa paras minyak transmisi dengan segera. Pandu perlahan: terus memaksanya boleh merosakkannya.
+Incorrect ratio in 1st gear: the transmission slips in first.	Nisbah salah pada gear 1: transmisi tergelincir pada gear pertama.
+Check the transmission fluid level. Drive gently to a shop.	Periksa paras minyak transmisi. Pandu perlahan ke bengkel.
+Incorrect ratio in 2nd gear: the transmission slips in second.	Nisbah salah pada gear 2: transmisi tergelincir pada gear kedua.
+Incorrect ratio in 3rd gear: the transmission slips in third.	Nisbah salah pada gear 3: transmisi tergelincir pada gear ketiga.
+Incorrect ratio in 4th gear: the transmission slips in fourth.	Nisbah salah pada gear 4: transmisi tergelincir pada gear keempat.
+Torque converter clutch circuit fault.	Kerosakan litar klac penukar tork.
+It will use more fuel and the transmission will run hotter. Check the transmission fluid.	Penggunaan bahan api bertambah dan transmisi lebih panas. Periksa minyak transmisi.
+The torque converter clutch doesn't engage or slips.	Klac penukar tork tidak mengunci atau tergelincir.
+The transmission runs hotter: avoid long demanding climbs and check the transmission fluid.	Transmisi lebih panas: elakkan pendakian panjang yang berat dan periksa minyak transmisi.
+Torque converter clutch electrical fault.	Kerosakan elektrik klac penukar tork.
+Check the transmission connector. It will use more fuel.	Periksa penyambung transmisi. Penggunaan bahan api bertambah.
+Shift solenoid {} fault.	Kerosakan solenoid tukar gear {}.
+The transmission may stay in one gear. Drive gently to a shop.	Transmisi mungkin kekal pada satu gear. Pandu perlahan ke bengkel.
+The rear oxygen sensor sees a lean mixture after the catalytic converter.	Sensor oksigen belakang mengesan campuran cair selepas penukar bermangkin.
+Check for exhaust leaks before the sensor.	Cari kebocoran ekzos sebelum sensor.
+The rear oxygen sensor sees a rich mixture after the catalytic converter.	Sensor oksigen belakang mengesan campuran pekat selepas penukar bermangkin.
+Check the oxygen sensors and the catalytic converter.	Periksa sensor oksigen dan penukar bermangkin.
+Lean mixture at idle.	Campuran cair semasa melahu.
+Usually a vacuum leak. Check the hoses and the PCV valve.	Biasanya kebocoran vakum. Periksa hos dan injap PCV.
+Rich mixture at idle.	Campuran pekat semasa melahu.
+Check the injectors and the EVAP purge valve.	Periksa penyuntik dan injap pembersihan EVAP.
+Misfire	Salah nyala
+Fuel system	Sistem bahan api
+Components	Komponen
+Heated catalyst	Pemangkin berpemanas
+Fuel vapor (EVAP)	Wap bahan api (EVAP)
+Secondary air	Udara sekunder
+Oxygen sensors	Sensor oksigen
+Oxygen sensor heater	Pemanas sensor oksigen
+Exhaust gas recirculation (EGR)	Edaran semula gas ekzos (EGR)
+Scanning: {}	Mengimbas: {}
+Standard data (mode 01)…	Data standard (mod 01)…
+Vehicle information (mode 09)…	Maklumat kenderaan (mod 09)…
+Mode 01 · PID {}	Mod 01 · PID {}
+Not connected	Tiada sambungan
+Interrupted	Terganggu
+Invalid address: {}	Alamat tidak sah: {}
+Apps	Apl
+Scanner guide	Panduan pengimbas
+Guide	Panduan
+What to buy, how to connect it and what everything means · works offline	Apa yang perlu dibeli, cara menyambung dan maksud setiap perkara · tanpa internet
+Unlock	Buka kunci
+Unlocks with a donation. Every Crux feature stays free.	Dibuka dengan derma. Semua fungsi Crux kekal percuma.
+Unlocked on this screen. Thanks for your donation!	Dibuka pada skrin ini. Terima kasih atas derma anda!
+Test: apply without a code again	Ujian: guna semula tanpa kod
+Test: unlock like the regular version	Ujian: buka kunci seperti versi biasa
+1. Donate 5 USD on Ko-fi: scan the code with your phone or go to {}.	1. Derma 5 USD di Ko-fi: imbas kod dengan telefon anda atau pergi ke {}.
+2. In the donation message, write this screen's ID:	2. Dalam mesej derma, tulis ID skrin ini:
+3. We'll send you a code STRD-XXXX-XXXX, usually the same day. Enter it under “I have a code”.	3. Kami hantar kod STRD-XXXX-XXXX, biasanya pada hari yang sama. Masukkannya dalam “Saya ada kod”.
+The theme stays on this screen. If you change head units or reset it, write to us with the new ID and we'll send you another code at no cost.	Tema kekal pada skrin ini. Jika anda tukar radio atau set semula, hubungi kami dengan ID baharu dan kami hantar kod lain tanpa bayaran.
+Unlock {}	Buka kunci {}
+I have a code	Saya ada kod
+File via USB	Fail melalui USB
+This screen's ID: {}. You only need internet this once.	ID skrin ini: {}. Anda perlukan internet kali ini sahaja.
+Enter your code	Masukkan kod anda
+The code has 8 letters or numbers after STRD, for example STRD-7KQ2-M9XA.	Kod mempunyai 8 huruf atau nombor selepas STRD, contohnya STRD-7KQ2-M9XA.
+Checking the code…	Menyemak kod…
+No internet. Connect for a moment (for example, using your phone as a hotspot) and try again, or ask for the license file and copy it via USB.	Tiada internet. Sambung sebentar (contohnya guna telefon sebagai hotspot) dan cuba lagi, atau minta fail lesen dan salin melalui USB.
+We couldn't find that code for this screen. Check that it's typed correctly and that the ID you sent is {}.	Kami tidak jumpa kod itu untuk skrin ini. Semak sama ada ditaip betul dan ID yang anda hantar ialah {}.
+Couldn't unlock	Tidak dapat membuka kunci
+Try again	Cuba lagi
+Looking for the license on the screen and on USB drives…	Mencari lesen pada skrin dan pemacu USB…
+License not found	Lesen tidak dijumpai
+Copy the file we sent you (stradaos-licencia.txt) to the root of a USB drive, plug it in and try again. It has to be for the ID {}.	Salin fail yang kami hantar (stradaos-licencia.txt) ke akar pemacu USB, sambungkannya dan cuba lagi. Ia mesti untuk ID {}.
+Done!	Siap!
+{} is now unlocked on this screen. Thanks for supporting Crux.	{} kini dibuka pada skrin ini. Terima kasih kerana menyokong Crux.
+Apply now	Guna sekarang
+1. Donate on Ko-fi, 5 USD for one theme or 8 USD for two: scan the code with your phone or go to {}.	1. Derma di Ko-fi 5 USD untuk satu tema atau 8 USD untuk dua: imbas kod dengan telefon anda atau pergi ke {}.
+2. In the donation message, write this screen's ID and which themes you want:	2. Dalam mesej derma, tulis ID skrin ini dan tema yang anda mahu:
+Unlocks with a 5 USD donation, or 8 USD for two themes. Every Crux feature stays free.	Dibuka dengan derma 5 USD, atau 8 USD untuk dua tema. Semua fungsi Crux kekal percuma.
+Use the scanner's speed	Guna kelajuan pengimbas
+With the scanner connected, the home screen shows the car's speed instead of GPS speed: more accurate, no lag	Dengan pengimbas disambung, skrin utama menunjukkan kelajuan kereta dan bukan kelajuan GPS: lebih tepat, tanpa lengah
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. Bluetooth: pair it with PIN 1234 or 0000. Wi-Fi: connect the head unit to the scanner's network and enter its IP and port (almost always 192.168.0.10:35000). USB cable: plug it into the screen and accept the permission Android asks for.\n3. Choose it above in “Scanner”.	1. Pasang pengimbas ELM327 pada soket OBD (di bawah stereng) dan hidupkan suis.\n2. Bluetooth: pasangkan dengan PIN 1234 atau 0000. Wi-Fi: sambungkan unit utama ke rangkaian pengimbas dan tulis IP dan port (hampir selalu 192.168.0.10:35000). Kabel USB: sambungkan ke skrin dan terima kebenaran yang diminta Android.\n3. Pilih di atas dalam «Pengimbas».
+USB cable scanner	Pengimbas kabel USB
+ELM327 USB cable (CH340, FTDI, PL2303 or CP2102 chips)	Kabel ELM327 USB (cip CH340, FTDI, PL2303 atau CP2102)
+Paired Bluetooth, Wi-Fi (IP and port), USB cable or a simulated car for testing	Bluetooth berpasangan, Wi-Fi (IP dan port), kabel USB atau kereta simulasi untuk mencuba
+I can't see any USB scanner connected. Plug the ELM327 USB cable into the screen (with an OTG adapter if needed), plug it into the OBD port with the ignition on and try again. Cables with a CH340, FTDI, PL2303 or CP2102 chip work.	Saya tidak nampak sebarang pengimbas USB disambung. Sambungkan kabel ELM327 USB ke skrin (dengan penyesuai OTG jika perlu), pasangkan pada penyambung OBD dengan suis kunci dihidupkan dan cuba lagi. Kabel dengan cip CH340, FTDI, PL2303 atau CP2102 boleh digunakan.
+I can't see the scanner's USB cable: check that it's plugged in	Saya tidak nampak kabel USB pengimbas: pastikan ia disambung
+Permission to use the USB cable is missing: accept it on the screen	Kebenaran untuk menggunakan kabel USB belum diberi: terima pada skrin
+The USB cable doesn't respond like an ELM327 scanner	Kabel USB tidak membalas seperti pengimbas ELM327
+This USB cable doesn't look like a scanner	Kabel USB ini tidak kelihatan seperti pengimbas
+Android didn't allow opening the USB cable	Android tidak membenarkan kabel USB dibuka
+This device has no USB for accessories	Peranti ini tiada USB untuk aksesori
+Couldn't set up the USB cable	Tidak dapat menyediakan kabel USB
+The USB cable has no data channel	Kabel USB tiada saluran data
+Another app is using the USB cable	Aplikasi lain sedang menggunakan kabel USB
+The USB cable didn't accept the speed	Kabel USB tidak menerima kelajuan itu
+The USB cable was disconnected	Kabel USB telah terputus
+Data panel	Panel data
+Panel data	Data panel
+Maximum 6 values	Maksimum 6 data
+Up to 6 scanner values, for example RPM, speed, coolant and fuel consumption	Sehingga 6 data pengimbas, contohnya RPM, kelajuan, penyejuk dan penggunaan bahan api
+Connect your OBD-II scanner	Sambungkan pengimbas OBD-II anda
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. If it's Bluetooth, pair it first in the head unit's Bluetooth settings (PIN 1234 or 0000).\n3. Tap ⚙ to choose it, then Connect.\n\nCrux watches temperature, voltage, fuel mixture and trouble codes, and warns you by voice even while you use another app.	1. Pasang pengimbas ELM327 pada soket OBD (di bawah stereng) dan hidupkan suis kunci.\n2. Jika Bluetooth, pasangkannya dahulu dalam tetapan Bluetooth peranti (PIN 1234 atau 0000).\n3. Ketik ⚙ untuk memilihnya, kemudian Sambung.\n\nCrux memantau suhu, voltan, campuran bahan api dan kod kerosakan, dan memberi amaran suara walaupun anda dalam aplikasi lain.
+Choose scanner	Pilih pengimbas
+Try with a simulated car	Cuba dengan kereta simulasi
+All normal for now.	Semua normal setakat ini.
+Monitor not running.	Tiada monitor aktif.
+The car has no stored codes.	Kereta tiada kod yang disimpan.
+Checked on connect and every 30 seconds.	Disemak semasa menyambung dan setiap 30 saat.
+Tap to see what to do	Ketik untuk lihat apa perlu dibuat
+To have an AI explain the codes, add your API key (Claude, Groq, Gemini or another) in ⚙ → Artificial intelligence. Explanations are saved on the device and then work offline.	Untuk AI menerangkan kod, masukkan kunci API anda (Claude, Groq, Gemini atau lain) di ⚙ → Kecerdasan buatan. Penerangan disimpan dalam peranti dan selepas itu berfungsi tanpa internet.
+The check-engine light turns off and the data the garage uses for diagnosis is erased. If the fault persists, the code will come back. Write the codes down first.	Lampu enjin padam dan data yang digunakan bengkel untuk diagnosis dipadam. Jika kerosakan berterusan, kod akan muncul semula. Catat kod-kod itu dahulu.
+My vehicle (for the AI)	Kenderaan saya (untuk AI)
+Start the monitor when Crux starts	Hidupkan monitor apabila Crux bermula
+E.g.: Kia Sorento 2010 2.4 petrol 4x4 automatic	Cth.: Kia Sorento 2010 2.4 petrol 4x4 automatik
+The AI only receives the code, the vehicle you entered and the engine data; never your location. Each request is billed by your provider to your API key.	AI hanya menerima kod, kenderaan yang anda tulis dan data enjin; tidak sekali-kali lokasi anda. Setiap pertanyaan dicaj oleh pembekal anda melalui kunci API anda.
+alert above	amaran atas
+alert below	amaran bawah
+alert above ±	amaran atas ±
+With the engine running it should be 13.5 to 14.8 V. With the engine off, 12.4 to 12.8 V is normal.	Semasa enjin hidup ia patut antara 13,5 dan 14,8 V. Semasa enjin mati, 12,4 hingga 12,8 V adalah normal.
+Normal when running: 85 to 98 °C. It also warns if it rises more than 4 °C per minute above 95 °C.	Normal semasa berjalan: 85 hingga 98 °C. Juga memberi amaran jika naik lebih 4 °C seminit melebihi 95 °C.
+How much the computer corrects the mixture. Positive = short of fuel (air leak); negative = too much fuel.	Berapa banyak komputer membetulkan campuran. Positif = kurang bahan api (kebocoran udara); negatif = terlebih.
+Information only: this value doesn't trigger alerts.	Maklumat sahaja: data ini tidak mencetuskan amaran.
+VEHICLE	KENDERAAN
+What each card shows	Apa yang ditunjukkan setiap kad
+Music, the vehicle monitor (temperature, voltage, RPM and alerts) or a live chart	Muzik, monitor kenderaan (suhu, voltan, RPM dan amaran) atau graf langsung
+Live chart	Graf langsung
+Player card chart	Graf kad pemain
+Scanner value to chart (last 5 minutes)	Data pengimbas untuk graf (5 minit terakhir)
+Center card	Kad tengah
+The map, the vehicle monitor or a live chart. Without the map, Android Auto and CarPlay open from the button bar	Peta, monitor kenderaan atau graf langsung. Tanpa peta, Android Auto dan CarPlay dibuka dari bar butang
+Center card chart	Graf kad tengah
+Speed (GPS)	Kelajuan (GPS)
+Speed box	Kotak kelajuan
+GPS speed or, in large type, another scanner value (for example coolant temperature)	Kelajuan GPS atau, dalam saiz besar, data pengimbas lain (contohnya suhu penyejuk)
+This card	Kad ini
+Change this card…	Tukar kad ini…
+Which value to chart?	Data apa untuk graf?
+Change what it shows…	Tukar apa yang ditunjukkan…
+◀  Move left	◀  Alih ke kiri
+Move right  ▶	Alih ke kanan  ▶
+Card width…	Lebar kad…
+Card width	Lebar kad
+Back to the default order and size	Kembali ke susunan dan saiz asal
+It's already on the left	Sudah di sebelah kiri
+It's already on the right	Sudah di sebelah kanan
+Wide	Lebar
+Extra wide	Sangat lebar
+✋  Adjust by touch (move and resize)	✋  Laraskan dengan jari (alih dan ubah saiz)
+Drag the handle between two cards to resize · drag a card to move it	Seret pemegang di antara dua kad untuk mengubah lebar · seret kad untuk mengalihkannya
+adjusts itself	laras sendiri
+TRIP	PERJALANAN
+ALTITUDE	ALTITUD
+grade —	kecerunan —
+Long-press to reset the trip or change the widgets	Tekan lama untuk set semula perjalanan atau menukar widget
+Remove this shortcut	Buang pintasan ini
+Shortcut {}	Pintasan {}
+Altitude, grade and heading	Altitud, kecerunan dan arah
+Trip (km, time, consumption)	Perjalanan (km, masa, penggunaan)
+Vehicle value…	Data kenderaan…
+Shortcuts (3 apps)	Pintasan (3 aplikasi)
+Vehicle value	Data kenderaan
+Widget	Widget
+Remove the strip	Buang jalur
+Widget strip	Jalur widget
+Which value to show?	Data apa untuk ditunjukkan?
+Remove the widget strip below	Buang jalur widget di bawah
+Widget strip below (altitude, trip, apps…)	Jalur widget di bawah (altitud, perjalanan, aplikasi…)
+Drag the handles to resize · drag a card to move it · tap a widget to change it	Seret pemegang untuk mengubah saiz · seret kad untuk mengalihkannya · ketik widget untuk menukarnya
+Add widget strip	Tambah jalur widget
+Add a widget	Tambah widget
+Adjust sizes by touch	Laraskan saiz dengan jari
+Remove this widget	Buang widget ini
+Shortcuts (apps)	Pintasan (aplikasi)
+MUSIC	MUZIK
+Music (song and controls)	Muzik (lagu dan kawalan)
+Drag the handles to resize · drag a card to move it · tap a widget to change it · ✕ hides a card	Seret pemegang untuk mengubah saiz · seret kad untuk mengalihkannya · ketik widget untuk menukarnya · ✕ menyembunyikan kad
+Hide the vehicle card	Sembunyikan kad kenderaan
+Hide the music card	Sembunyikan kad muzik
+Show the vehicle card	Tunjukkan kad kenderaan
+Show the music card	Tunjukkan kad muzik
+The AI receives only the code, the vehicle you typed and the engine data; never your location. The VIN is sent only if you enable it here. Each query is charged by your provider with your API key.	AI hanya menerima kod, kenderaan yang anda tulis dan data enjin; tidak sekali-kali lokasi anda. VIN hanya dihantar jika anda mengaktifkannya di sini. Setiap pertanyaan dicaj oleh pembekal anda melalui kunci API anda.
+Android Auto / CarPlay apps with a notification: {} · media: {}	Aplikasi Android Auto / CarPlay dengan pemberitahuan: {} · multimedia: {}
+▶ with nothing playing opens your music app: {}	▶ tanpa apa-apa dimainkan membuka aplikasi muzik anda: {}
+no (Android Auto / CarPlay connected)	tidak (Android Auto / CarPlay disambung)
+Music from any app (Android 5+): {}	Muzik dari mana-mana aplikasi (Android 5+): {}
+not available on this Android	tidak tersedia pada Android ini
+notification access {} · reader connected {}	akses pemberitahuan {} · pembaca disambung {}
+YES	YA
+NO	TIDAK
+Music audio in the system: {}	Bunyi muzik dalam sistem: {}
+Media sessions: {}	Sesi multimedia: {}
+none (no app publishes what's playing)	tiada (tiada aplikasi menyiarkan apa yang dimainkan)
+the reader didn't start	pembaca tidak bermula
+no access ({})	tiada akses ({})
+HCN screen (sourceinfo service): {}	Skrin HCN (perkhidmatan sourceinfo): {}
+not applicable (this screen isn't HCN)	tidak berkenaan (skrin ini bukan HCN)
+not tested	belum diuji
+connected, polled every 2 s (no events)	disambung, disemak setiap 2 s (tanpa notis)
+connected, with service events	disambung, dengan notis perkhidmatan
+System Bluetooth (AVRCP): {}	Bluetooth sistem (AVRCP): {}
+no events	tiada notis
+{} events, the last one {} s ago: {}	{} notis, yang terakhir {} s lalu: {}
+Live traffic: {}	Trafik langsung: {}
+active	aktif
+inactive	tidak aktif
+unit source: {}	sumber peranti: {}
+last reading: {}	bacaan terakhir: {}
+events received: {}	notis diterima: {}
+file tags: {}	tag fail: {}
+{} s, {} s ago	{} s, {} s lalu
+simulated (test hook)	simulasi (cangkuk ujian)
+read: «{}» — {} · {}/{} s · {}	dibaca: «{}» — {} · {}/{} s · {}
+«{}» — {} · {} · {} s	«{}» — {} · {} · {} s
+playing	sedang dimainkan
+paused	dijeda
+state ?	keadaan ?
+Magnetic gray	Kelabu magnetik
+Pearl white	Putih mutiara
+Deep black	Hitam pekat
+Platinum gray	Kelabu platinum
+Graphite	Grafit
+Racing red	Merah lumba
+Arctic blue	Biru artik
+Modern beige	Kuning air moden
+Next service	Penyelenggaraan seterusnya
+The Carbono theme car, seen from above. You can also change it with a long press on the car.	Kereta tema Carbono, dilihat dari atas. Juga boleh ditukar dengan tekan lama pada kereta.
+Clean cards on a textured carbon background with a soft light from below (or pearl gray in light mode). Your vehicle up large with the speedometer and the two nearest services, the map with the player and weather floating on top, and a pill-shaped app bar.	Kad yang kemas di atas latar karbon bertekstur dengan cahaya lembut dari bawah (atau kelabu mutiara dalam mod cerah). Kenderaan anda dalam saiz besar dengan meter laju dan dua penyelenggaraan terdekat, peta dengan pemain muzik dan cuaca terapung di atasnya, dan bar aplikasi berbentuk pil.
+RPM next to the speedometer	RPM di sebelah meter laju
+A small tachometer beside it, with the RPM from the OBD scanner (only while it's connected)	Meter RPM kecil di sebelahnya, dengan RPM daripada pengimbas OBD (hanya semasa disambungkan)
+Car mileage (OBD scanner)	Perbatuan kereta (pengimbas OBD)
+The car's odometer is {} and the oil change is due (every {}).	Odometer kereta ialah {} dan sudah tiba masa tukar minyak (setiap {}).
+In the center card	Dalam kad tengah
+Map and video: swipe the card to go from the map to the videos on the memory and USB drives	Peta dan video: leret kad untuk beralih dari peta ke video dalam memori dan pemacu USB
+Map and video	Peta dan video
+Video folder	Folder video
+Tap to choose. If you don't choose one, it searches the whole memory and the USB drives	Ketik untuk memilih. Jika tidak dipilih, ia mencari dalam seluruh memori dan pemacu USB
+All	Semua
+Video while moving	Video semasa bergerak
+Above 5 km/h. The law forbids watching video while driving	Melebihi 5 km/j. Undang-undang melarang menonton video semasa memandu
+Always cover	Sentiasa tutup
+Without storage permission videos can't be searched	Tanpa kebenaran storan, video tidak boleh dicari
+Searching for videos…	Mencari video…
+videos	video
+Can't play here	Tidak boleh dimainkan di sini
+open it in full screen	buka dalam skrin penuh
+Searching for videos in the memory and USB drives…	Mencari video dalam memori dan pemacu USB…
+No videos. Copy videos (MP4 or MKV) to the memory or a USB drive, or choose the folder in Settings → Map & weather.	Tiada video. Salin video (MP4 atau MKV) ke memori atau pemacu USB, atau pilih folder dalam Tetapan → Peta & cuaca.
+Watch in full screen	Tonton dalam skrin penuh
+No video app for full screen	Tiada aplikasi video untuk skrin penuh
+Do you want to keep watching the video?	Mahu terus menonton video?
+Picture paused while driving · audio keeps playing	Gambar dijeda semasa memandu · audio diteruskan
+Only shown when the car is stopped	Hanya dipaparkan ketika kereta berhenti
+Without GPS or scanner, it's unknown whether the car is moving	Tanpa GPS atau pengimbas, tidak diketahui sama ada kereta sedang bergerak
+Choose video	Pilih video
+Careful while driving	Berhati-hati semasa memandu
+Keep your eyes on the road. Watching video while driving is dangerous and illegal in many countries. If you continue, you do so at your own risk.	Pastikan mata anda di jalan. Menonton video semasa memandu adalah berbahaya dan dilarang di banyak negara. Jika anda teruskan, ia atas tanggungjawab anda sendiri.
+Keep watching	Terus menonton
+Storage	Storan
+No videos in this folder	Tiada video dalam folder ini
+No videos	Tiada video
+Playing	Sedang dimainkan
+Thumbnail in progress: opening anyway	Lakaran kecil sedang dibuat: dibuka juga
+Open	Buka
+retry	cuba semula
+Ready	Sedia
+First frame	Bingkai pertama
+no picture	tiada gambar
+The screen can't show the picture of this video	Skrin tidak dapat memaparkan gambar video ini
+Press and hold the full-screen button to open it in VLC or another app	Tekan lama butang skrin penuh untuk membukanya dalam VLC atau apl lain
+None of the videos in the list could be opened	Tiada video dalam senarai yang dapat dibuka
+no video	tiada video
+Video diagnostics	Diagnostik video
+Format of each video and what the screen can decode	Format setiap video dan apa yang skrin boleh nyahkod
+Video decoders	Penyahkod video
+Latest videos	Video terkini
+No video has been opened yet	Belum ada video yang dibuka
+Saved to StradaDiag/video.txt	Disimpan dalam StradaDiag/video.txt
+read with the video stopped	dibaca semasa video dihentikan
+the screen has no decoder for	skrin tiada penyahkod
+asks for more than the screen can decode	memerlukan lebih daripada yang skrin boleh nyahkod
+Not compatible with this screen	Tidak serasi dengan skrin ini
+Convert it to H.264 at 720p or 1080p landscape, 30 frames per second	Tukar kepada H.264 720p atau 1080p mendatar, 30 bingkai sesaat
+No thumbnail	Tiada lakaran kecil
+Read several values per request	Baca beberapa data setiap permintaan
+Your scanner doesn't support it: Crux reads one value at a time. Turn it on to try again	Pengimbas anda tidak menyokongnya: Crux membaca satu data pada satu masa. Hidupkan untuk mencuba semula
+Faster. Turn it off if your scanner keeps disconnecting	Lebih pantas. Matikan jika pengimbas anda kerap terputus
+Thumbnail taken from the video	Lakaran kecil diambil daripada video
+Huge	Sangat besar sekali
+«Extra large» and «Huge» also make the names bigger	«Sangat besar» dan «Sangat besar sekali» juga membesarkan nama
+Find album art online	Cari kulit album di internet
+If a song arrives without album art (e.g. over Bluetooth), it is looked up on MusicBrainz and Cover Art Archive and, if not found, on iTunes or Deezer. Only the title and artist are sent	Jika lagu tiba tanpa kulit album (cth. melalui Bluetooth), ia dicari di MusicBrainz dan Cover Art Archive, dan jika tiada, di iTunes atau Deezer. Hanya tajuk dan artis dihantar
+Delete saved album art	Padam kulit album tersimpan
+Covers downloaded from the internet and saved on this unit	Yang dimuat turun dari internet dan disimpan dalam peranti
+Album art deleted	Kulit album dipadam
+Testing…	Menguji…
+Test the album art search	Uji carian kulit album
+Tests each server with the song that's playing and shows the exact error	Menguji setiap pelayan dengan lagu yang sedang dimainkan dan menunjukkan ralat yang tepat
+Album art test	Ujian kulit album
+Saved to StradaDiag/caratulas.txt	Disimpan dalam StradaDiag/caratulas.txt
+Navigate here	Navigasi ke sini
+Car position	Kedudukan kereta
+Bottom: while navigating, see more of the road ahead (with the map in direction of travel)	Bawah: semasa navigasi, lihat lebih banyak jalan di hadapan (dengan peta ikut arah anda)
+Center	Tengah
+Bottom	Bawah
+Welcome at startup	Sambutan semasa dihidupkan
+A light glides behind the logo and the name, everything lights up and it greets you (about 7 seconds). Tap it to skip	Cahaya melintas di belakang logo dan nama, semuanya menyala dan anda disapa (kira-kira 7 saat). Ketik untuk langkau
+Voice greeting	Sapaan suara
+Uses the screen's voice, no internet needed. If there's no voice for your language, only the text appears	Menggunakan suara skrin, tanpa internet. Jika tiada suara untuk bahasa anda, hanya teks dipaparkan
+Watch the welcome	Lihat sambutan
+To be greeted by name, enter it in Your vehicle → Your name	Untuk disapa dengan nama, tulis nama anda di Kenderaan anda → Nama anda
+No voice was found on this screen	Tiada suara ditemui pada skrin ini
+There's no voice for this language on this screen: only the text is shown	Tiada suara untuk bahasa ini pada skrin ini: hanya teks dipaparkan
+Export the factory Bluetooth app	Eksport aplikasi Bluetooth kilang
+If Bluetooth music doesn't show on the home screen: save that app to a .zip file (on the screen or a USB drive) so you can send it and Crux can learn to read it. No ADB needed	Jika muzik Bluetooth tidak muncul di skrin utama: simpan aplikasi itu dalam fail .zip (pada skrin atau pemacu USB) untuk dihantar supaya Crux belajar membacanya. Tanpa ADB
+Export Bluetooth app	Eksport aplikasi Bluetooth
+No factory Bluetooth apps were found	Tiada aplikasi Bluetooth kilang ditemui
+All factory Bluetooth and music apps (recommended)	Semua aplikasi Bluetooth dan muzik kilang (disyorkan)
+detected	dikesan
+Which app should be exported?	Aplikasi mana hendak dieksport?
+Where should the file be saved?	Di mana hendak simpan fail?
+Couldn't export	Tidak dapat mengeksport
+Couldn't save the file	Tidak dapat menyimpan fail
+Attach that .zip file to your GitHub report (or to the message where you were asked for it). If it's larger than 25 MB, upload it to Google Drive and share the link.	Lampirkan fail .zip itu pada laporan GitHub anda (atau pada mesej yang memintanya). Jika melebihi 25 MB, muat naik ke Google Drive dan kongsi pautannya.
+Export ready	Eksport sedia
+Clean cards in three columns with your accent color: a tall player with big cover art (it slides away to one side and the map grows), the map with your city, a large clock, the weather for the coming days and your next maintenance with three app shortcuts. The app bar goes at the bottom or on one side.	Kad ringkas dalam tiga lajur dengan warna aksen anda: pemain muzik tinggi dengan kulit album besar (boleh disorok ke tepi dan peta membesar), peta dengan nama bandar, jam besar, cuaca beberapa hari akan datang dan penyelenggaraan seterusnya dengan tiga pintasan aplikasi. Bar aplikasi di bawah atau di tepi.
+Shortcut	Pintasan
+Change app	Tukar aplikasi
+Remove shortcut	Buang pintasan
+Couldn't open the app. Long-press it to choose another one.	Aplikasi tidak dapat dibuka. Tekan lama untuk memilih yang lain.
+It's hidden in App bar → Bar layout. On the sides, the cards reach all the way down.	Ia disembunyikan dalam Bar aplikasi → Reka letak bar. Di tepi, kad memanjang hingga ke bawah.
+On the sides, the cards reach all the way down.	Di tepi, kad memanjang hingga ke bawah.
+A pill-shaped dashboard with your accent color: the sporty speedometer and the map in circles with the logo in the middle, plus the time, weather and date on its tab. Swipe the pill to enlarge the map or watch a video. Below, the player with round cover art and your upcoming maintenance (swap their sides). The app bar goes on one side or at the bottom.	Papan pemuka berbentuk pil dengan warna aksen anda: meter laju sukan dan peta dalam bulatan dengan logo di tengah, serta masa, cuaca dan tarikh pada tabnya. Leret pil untuk membesarkan peta atau menonton video. Di bawah, pemain dengan kulit album bulat dan penyelenggaraan anda yang akan datang (tukar sisinya). Bar aplikasi boleh di sisi atau di bawah.
+Upcoming maintenance	Penyelenggaraan akan datang
+Maintenance goes on the other side.	Penyelenggaraan di sebelah yang satu lagi.
+On one side or along the bottom.	Di sisi atau di paling bawah.
+It's hidden in App bar → Bar layout.	Ia disembunyikan dalam Bar aplikasi → Reka letak bar.
+Edit icon	Edit ikon
+Same for both themes	Sama untuk kedua-dua tema
+One for each theme	Satu untuk setiap tema
+Tap an icon to change it. A square PNG with a transparent background works best	Ketik ikon untuk menukarnya. Paling baik imej PNG segi empat sama dengan latar belakang lutsinar
+Icon for both themes	Ikon untuk kedua-dua tema
+Icon for the light theme	Ikon untuk tema cerah
+Icon for the dark theme	Ikon untuk tema gelap
+Original icon	Ikon asal
+Choose the image	Pilih imej
+Looking for images…	Mencari imej…
+Opening the image…	Membuka imej…
+No images found (.png/.jpg). Copy them to the USB drive or to Download.	Tiada imej dijumpai (.png/.jpg). Salin ke pemacu USB atau ke Download.
+Couldn't save the icon	Tidak dapat menyimpan ikon
+Map mode	Mod peta
+Separate from the interface theme. Auto: by schedule. System: follows the screen's dark mode	Berasingan daripada tema antara muka. Auto: ikut jadual. Sistem: ikut mod gelap skrin
+Same as the interface	Sama seperti antara muka
+Dark map from	Peta gelap dari
+Light map from	Peta cerah dari
+Your dashboard's unit, for oil and maintenance (e.g. an imported car that shows miles)	Unit papan pemuka anda, untuk minyak dan penyelenggaraan (cth. kereta import yang menunjukkan batu)
+Same as speed	Sama seperti kelajuan
+Play when opened	Main apabila dibuka
+Asks the app to start playing. Almost all music apps accept it; some factory radios don't	Meminta aplikasi mula memainkan muzik. Hampir semua aplikasi muzik menerimanya; sesetengah radio kilang tidak
+You didn't choose an image: the icon stays as it was. Tap Light or Dark to choose one	Anda tidak memilih sebarang imej: ikon kekal seperti asal. Ketik Cerah atau Gelap untuk memilih satu
+Beware of scams	Awas penipuan
+Crux is free and not for sale. stradaos.com and similar sites are not ours: don't pay or download anything there. The only official sources are:	Crux adalah percuma dan tidak dijual. stradaos.com dan laman yang serupa bukan milik kami: jangan bayar atau muat turun apa-apa dari sana. Satu-satunya sumber rasmi ialah:
+If there is ever a new website, we'll announce it here and wherever we've always promoted Crux.	Jika ada laman web baharu suatu hari nanti, kami akan umumkan di sini dan di tempat kami selalu mempromosikan Crux.
+Official download	Muat turun rasmi
+Crux is free. Only download it from GitHub or from our website	Crux adalah percuma. Muat turun hanya dari GitHub atau dari laman web kami
+Crux is free and not for sale. The only official sources are GitHub (github.com/lordnordic-debug/Crux) and our website:	Crux adalah percuma dan tidak dijual. Satu-satunya sumber rasmi ialah GitHub (github.com/lordnordic-debug/Crux) dan laman web kami:
+In {} the player sits on the map	Dalam {} pemain muzik terletak di atas peta
+In {} the cards have a fixed place	Dalam {} kad mempunyai tempat tetap
+{} always shows your vehicle	{} sentiasa menunjukkan kenderaan anda
+{} has no vehicle card	{} tiada kad kenderaan
+{} has its own speedometer	{} mempunyai meter kelajuan sendiri
+In {} you navigate with “Go to…” on the map	Dalam {} navigasi dibuat dengan «Pergi ke…» pada peta
+The {} bar has no room for names	Bar {} tiada ruang untuk nama
+{} has its own maintenance card	{} mempunyai kad penyelenggaraan sendiri
+Theme in use: {}	Tema digunakan: {}
+Dimmed options don't change anything with this theme. They work again if you change themes.	Pilihan yang dimalapkan tidak mengubah apa-apa dengan tema ini. Ia berfungsi semula jika anda menukar tema.
+Change theme	Tukar tema
+With a premium theme, the bar is either shown or hidden. Its side is below if the theme allows it	Dengan tema premium, bar sama ada dipaparkan atau disembunyikan. Sisinya di bawah jika tema membenarkan
+Shown	Dipaparkan
+Bar position	Sisi bar
+On the driver's side (right-hand drive: Right)	Di sisi pemandu (pemanduan kanan: Kanan)
+In {}, Extra large and Huge look like Large	Dalam {}, Sangat besar dan Gergasi kelihatan seperti Besar
+Map buttons	Butang peta
+{} settings	Tetapan {}
+Display	Paparan
+Your car	Kereta anda
+Aurora and Cobalto are free. The others are unlocked with a donation of 5 USD, or 8 USD for two themes. All Crux features remain free.	Aurora dan Cobalto percuma. Yang lain dibuka dengan derma 5 USD, atau 8 USD untuk dua tema. Semua ciri Crux kekal percuma.
+Aurora and Cobalto are free. The others are unlocked with a donation. All Crux features remain free.	Aurora dan Cobalto percuma. Yang lain dibuka dengan derma. Semua ciri Crux kekal percuma.
+Remove	Buang
+Map view	Paparan peta
+3D: the map tilts so you see more road ahead (best with «Direction of travel»). If the screen gets slow, go back to 2D	3D: peta condong dan anda nampak lebih banyak jalan di hadapan (terbaik dengan «Ikut arah anda»). Jika skrin jadi perlahan, kembali ke 2D
+Street name	Nama jalan
+Below the car, like in Waze. With the offline map it comes from the .map file; otherwise it is looked up online	Di bawah kereta, seperti dalam Waze. Dengan peta luar talian ia datang dari fail .map; jika tidak, ia ditanya melalui internet
+3D (tilted) map and street name	Peta 3D (condong) dan nama jalan
+street name from the offline map	nama jalan daripada peta luar talian
+street name online (Photon)	nama jalan melalui internet (Photon)
+Phone screen	Skrin telefon
+Enlarge	Besarkan
+Phone screen settings	Tetapan skrin telefon
+Off in Settings → Connection	Dimatikan dalam Tetapan → Sambungan
+Looking for phones on the network…	Mencari telefon dalam rangkaian…
+This screen: %s	Skrin ini: %s
+See and use your phone here: maps, music or any app you like	Lihat dan guna telefon anda di sini: peta, muzik atau apa-apa aplikasi
+No network: connect the screen to Wi-Fi	Tiada rangkaian: sambungkan skrin ke Wi-Fi
+iPhone: not for now. With iPhone use CarPlay (adapter); with Android you can also use Android Auto.	iPhone: belum lagi. Dengan iPhone guna CarPlay (penyesuai); dengan Android anda juga boleh guna Android Auto.
+Install Crux Link	Pasang Crux Link
+On your Android phone (5 or newer): scan the code or go to the Crux website.	Pada telefon Android anda (5 atau lebih baharu): imbas kod atau layari laman Crux.
+Connect both to the same network	Sambungkan kedua-duanya ke rangkaian yang sama
+Easiest: the screen connects to the phone's hotspot.	Paling mudah: skrin disambungkan ke titik panas (hotspot) telefon.
+Tap “Cast” on the phone	Ketik «Pancar» pada telefon
+Android asks for permission every time. Sound keeps going through the car's Bluetooth.	Android meminta kebenaran setiap kali. Bunyi tetap melalui Bluetooth kereta.
+Different Crux Link version: update both apps	Versi Crux Link berbeza: kemas kini kedua-dua aplikasi
+That app is not the official Crux Link	Aplikasi itu bukan Crux Link rasmi
+See your Android phone here with the Crux Link app, over Wi-Fi	Lihat telefon Android anda di sini dengan aplikasi Crux Link, melalui Wi-Fi
+Open the phone panel	Buka panel telefon
+Also with the edge tab or a “Phone” button on the bar	Juga dengan tab di tepi atau butang «Telefon» pada bar
+On the side opposite the vehicle panel	Di sisi bertentangan panel kenderaan
+This screen's address	Alamat skrin ini
+In case the phone doesn't find it by itself: type it in Crux Link	Jika telefon tidak menemuinya sendiri: taipkan dalam Crux Link
+No network	Tiada rangkaian
+Download Crux Link	Muat turun Crux Link
+The free app for your phone (Android 5 or newer)	Aplikasi percuma untuk telefon (Android 5 atau lebih baharu)
+Install Crux Link on your Android phone to see its screen here.	Pasang Crux Link pada telefon Android anda untuk melihat skrinnya di sini.
+Phone connected: open it with the edge tab	Telefon disambungkan: buka dengan tab di tepi
+Turn on “Phone screen” to use Crux Link	Hidupkan «Skrin telefon» untuk menggunakan Crux Link
+Cards next to the phone	Kad di sebelah telefon
+Weather, speed and shortcuts next to the video	Cuaca, kelajuan dan pintasan di sebelah video
+Switch sound to Bluetooth	Tukar bunyi ke Bluetooth
+When the phone connects, briefly opens “Bluetooth Audio” so the sound plays through the car	Apabila telefon bersambung, buka «Audio Bluetooth» sebentar supaya bunyi keluar melalui kereta
+While driving, use the phone screen only for maps, music and calls. Don't watch videos or play games: it's dangerous and illegal in many countries.	Semasa memandu, gunakan skrin telefon hanya untuk peta, muzik dan panggilan. Jangan tonton video atau bermain permainan: ia berbahaya dan dilarang di banyak negara.
+Recents	Terkini
+Update Crux Link to control your phone from here	Kemas kini Crux Link untuk mengawal telefon dari sini
+Your phone needs Android 7 or newer to be controlled from here	Telefon anda perlu Android 7 atau lebih baharu untuk dikawal dari sini
+To control your phone from here, turn on touch control in Crux Link	Untuk mengawal telefon dari sini, hidupkan kawalan sentuh dalam Crux Link
+Rotate phone	Putar telefon
+To rotate your phone from here, allow “Display over other apps” in Crux Link	Untuk memutar telefon dari sini, benarkan «Papar di atas apl lain» dalam Crux Link
+Phone in landscape: apps that only work in portrait may look odd	Telefon dalam landskap: apl yang hanya berfungsi dalam potret mungkin kelihatan pelik
+Phone back to normal	Telefon seperti tadi
+No phone	Tiada telefon
+Mirage Glass wallpaper	Kertas dinding Mirage Glass
+It shows behind the glass. Pick one of ours or your own image.	Ia kelihatan di sebalik kaca. Pilih yang disertakan atau imej anda sendiri.
+Liquid	Cecair
+Boreal	Boreal
+Ocean	Lautan
+Dunes	Bukit pasir
+Neon	Neon
+Forest	Hutan
+Your image	Imej anda
+Storage or USB	Memori atau USB
+Choose image…	Pilih imej…
+Glass	Kaca
+Soft	Lembut
+Strong	Kuat
+Darken the wallpaper	Gelapkan latar
+A little	Sedikit
+Wallpaper	Kertas dinding
+Behind the glass. Also by long-pressing an empty spot on the home screen	Di sebalik kaca. Juga dengan menekan lama ruang kosong di skrin utama
+Phone window	Tetingkap telefon
+With no phone connected it shows the live map	Tanpa telefon disambung ia menunjukkan peta langsung
+In {} the window shows the map or your phone	Dalam {} tetingkap menunjukkan peta atau telefon anda
+Glass cards over the wallpaper you choose (9 included or your own image). The Crux Link phone window sits on one side and, with no phone, shows the live map. The time, the weather, the speedometer in its three styles and the player with the album art behind the glass. Long-press an empty spot of the wallpaper to change it.	Kad kaca di atas kertas dinding pilihan anda (9 disertakan atau imej anda sendiri). Tetingkap telefon Crux Link berada di satu sisi dan, tanpa telefon, menunjukkan peta langsung. Masa, cuaca, meter kelajuan dalam tiga gaya dan pemain dengan kulit album di sebalik kaca. Tekan lama ruang kosong pada kertas dinding untuk menukarnya.
+Aurora and Cobalto are free. The others are a one-time purchase on Google Play. All Crux features stay free.	Aurora dan Cobalto percuma. Yang lain dibeli sekali sahaja di Google Play. Semua ciri Crux kekal percuma.
+Crux is free. Download it only from Google Play, GitHub or our website	Crux adalah percuma. Muat turun hanya dari Google Play, GitHub atau laman web kami
+The only official sources of Crux are Google Play, GitHub (github.com/lordnordic-debug/Crux) and our website. This is Crux on Google Play:	Sumber rasmi Crux hanyalah Google Play, GitHub (github.com/lordnordic-debug/Crux) dan laman web kami. Ini Crux di Google Play:
+If you enjoy Crux, give it a star on GitHub.	Jika anda suka Crux, beri bintang di GitHub.
+To install it, open “{}” with the screen's file manager.	Untuk memasangnya, buka «{}» dengan pengurus fail skrin.
+Add folder…	Tambah folder…
+Choose your videos folder (in the memory or on a USB drive) in Settings → Map & weather → Video folder.	Pilih folder video anda (dalam memori atau pada USB) di Tetapan → Peta & cuaca → Folder video.
+Tap to choose your videos folder (in the memory or on a USB drive)	Ketik untuk memilih folder video anda (dalam memori atau pada USB)
+Couldn't open the folder	Tidak dapat membuka folder
+Restore Google Play purchases	Pulihkan pembelian Google Play
+Your payment is pending. When Google confirms it, the theme unlocks by itself.	Pembayaran anda belum selesai. Apabila Google mengesahkannya, tema dibuka sendiri.
+Check now	Semak sekarang
+Connecting to Google Play…	Menyambung ke Google Play…
+Buy {} once with Google Play. It's yours forever on every screen and phone with your Google account.	Beli {} sekali sahaja dengan Google Play. Ia milik anda selamanya di semua skrin dan telefon dengan akaun Google anda.
+All Crux features are still free.	Semua ciri Crux kekal percuma.
+Buy · {}	Beli · {}
+Buy	Beli
+Restore purchases	Pulihkan pembelian
+Payment pending	Pembayaran belum selesai
+{} is yours. Thanks for supporting Crux.	{} milik anda. Terima kasih kerana menyokong Crux.
+Looking for your purchases on Google Play…	Mencari pembelian anda di Google Play…
+We didn't find any themes bought with this Google account.	Tiada tema yang dibeli dengan akaun Google ini.
+Done: you have 1 theme purchased.	Selesai: anda ada 1 tema yang dibeli.
+Done: you have {} themes purchased.	Selesai: anda ada {} tema yang dibeli.
+This theme isn't on sale on Google Play yet. Try again later.	Tema ini belum dijual di Google Play. Cuba lagi nanti.
+No connection to Google Play. Check the internet and try again.	Tiada sambungan ke Google Play. Semak internet dan cuba lagi.
+Google Play isn't available on this device or account. Open Play Store, sign in and try again.	Google Play tidak tersedia pada peranti atau akaun ini. Buka Play Store, log masuk dan cuba lagi.
+Google Play couldn't complete the purchase. Try again; you weren't charged.	Google Play tidak dapat melengkapkan pembelian. Cuba lagi; anda tidak dicaj.
+ADAS Vision	Visi ADAS
+ADAS (Driver Assistance)	ADAS (Bantuan Pemandu)
+Enable ADAS	Aktifkan ADAS
+Forward collision, lane departure, pedestrian & traffic alerts	Amaran perlanggaran hadapan, keluar lorong, pejalan kaki & trafik
+Open ADAS Vision	Buka Visi ADAS
+Fullscreen camera, 3D road & reality modes	Kamera skrin penuh, jalan 3D & mod realiti
+ADAS settings	Tetapan ADAS
+Mode, camera source, calibration, alerts & neural pack	Mod, sumber kamera, penentukuran, amaran & pek neural
+3D Road	Jalan 3D
+Reality	Realiti
+ADAS Â· Assist Only	ADAS Â· Bantuan Sahaja
+BRAKE!	BREK!
+Brake! Vehicle ahead	Brek! Kenderaan di hadapan
+Pedestrian ahead	Pejalan kaki di hadapan
+Lead vehicle moving	Kenderaan hadapan bergerak
+Horizon	Ufuk
+Hood	Bonet
+Horizon updated	Ufuk dikemas kini
+Horizon drift Â· Tap to calibrate	Anjakan ufuk Â· Ketik untuk tentukur
+Drag horizon, hood & center to align	Seret ufuk, bonet & tengah untuk selaraskan
+Camera Source	Sumber Kamera
+Camera source	Sumber kamera
+Default mode	Mod lalai
+Open ADAS Fullscreen	Buka ADAS Skrin Penuh
+Calibrate horizon & hood	Tentukur ufuk & bonet
+ADAS on home map card	ADAS pada kad peta utama
+Forward collision warning	Amaran perlanggaran hadapan
+Lane departure warning	Amaran keluar lorong
+Pedestrian & cyclist alert	Amaran pejalan kaki & penunggang
+Lead vehicle departure	Pergerakan kenderaan hadapan
+Tier 2 Neural Pack	Pek Neural Tahap 2
+Neural model pack	Pek model neural
+Companion engine	Enjin pendamping
+Offline map & GPS needed for 3D buildings	Peta luar talian & GPS diperlukan untuk bangunan 3D
+ADAS paused: head unit hot	ADAS dijeda: unit panas
+ADAS alerts muted	Amaran ADAS disenyapkan
+ADAS alerts active	Amaran ADAS aktif
+ADAS is a driving aid only. Camera vision may miss vehicles, lanes, or pedestrians in poor weather, glare, or night conditions. Always keep your eyes on the road and stay in full control of your vehicle.	ADAS ialah bantuan pemanduan sahaja. Kamera mungkin terlepas kenderaan, lorong atau pejalan kaki dalam cuaca buruk, silau atau waktu malam. Sentiasa fokus pada jalan dan kawal kenderaan sepenuhnya.
+I Understand	Saya Faham
+Demo Simulation	Simulasi Demo
+USB UVC	USB UVC
+System Camera	Kamera Sistem
+USB camera unplugged	Kamera USB dicabut
+Companion app not installed	Apl pendamping tidak dipasang
+Requires Android 5.0+	Perlukan Android 5.0+
+Not downloaded	Belum dimuat turun
+Enable Tier 2 neural detector	Aktifkan pengesan neural Tahap 2

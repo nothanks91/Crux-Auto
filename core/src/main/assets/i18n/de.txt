@@ -1,0 +1,2363 @@
+﻿# Crux · de translation. Format: english<TAB>translation. See I18n.java.
+Radio	Radio
+Camera	Kamera
+Files	Dateien
+Settings	Einstellungen
+Music	Musik
+Navigation	Navigation
+Browser	Browser
+Web browser	Webbrowser
+Head unit	Autoradio
+First choose the Bluetooth music app	Wähle zuerst die Bluetooth-Musik-App
+Bluetooth music	Bluetooth-Musik
+Couldn't open the app	App konnte nicht geöffnet werden
+My app	Meine App
+My vehicle	Mein Fahrzeug
+Tap to add a photo of your vehicle	Tippen, um ein Foto deines Fahrzeugs hinzuzufügen
+Speed	Geschwindigkeit
+Map diagnostics	Kartendiagnose
+Searching for GPS…	GPS wird gesucht…
+Searching GPS	GPS-Suche
+Live · offline	Live · offline
+Last position · offline	Letzte Position · offline
+Live map	Live-Karte
+Last known position	Letzte bekannte Position
+Nothing playing	Keine Wiedergabe
+Radio, Bluetooth or USB	Radio, Bluetooth oder USB
+Internet on the screen	Internet auf dem Bildschirm
+Couldn't open “{}”. Long-press it to choose another app.	„{}“ konnte nicht geöffnet werden. Gedrückt halten, um eine andere App zu wählen.
+Button {} · {}	Taste {} · {}
+Change app or function	App oder Funktion ändern
+Rename	Umbenennen
+Reset ({})	Zurücksetzen ({})
+Button reset	Taste zurückgesetzt
+Close	Schließen
+Close  ✕	Schließen  ✕
+★  Crux functions (Music, Navigation, Android Auto…)	★  Crux-Funktionen (Musik, Navigation, Android Auto…)
+What does button {} open?	Was öffnet Taste {}?
+Button {} function	Funktion von Taste {}
+Button {} name (empty = the app's name)	Name von Taste {} (leer = Name der App)
+Save	Speichern
+Cancel	Abbrechen
+Saved: {}	Gespeichert: {}
+Choose your music app	Wähle deine Musik-App
+Choose your navigation app	Wähle deine Navigations-App
+Automatic · {}	Automatisch · {}
+{}\n    → {}	{}\n    → {}
+Good morning	Guten Morgen
+Good afternoon	Guten Tag
+Good evening	Guten Abend
+Player diagnostics	Player-Diagnose
+Accessibility	Bedienungshilfen
+Turn on “Android Auto album art” (Crux)	Aktiviere „Android-Auto-Albumcover“ (Crux)
+Couldn't open Accessibility	Bedienungshilfen konnten nicht geöffnet werden
+Turn on “AA current track” in Open Headunit	Aktiviere „AA aktueller Titel“ in Open Headunit
+“No installed apps work with this USB accessory”	„Keine installierten Apps funktionieren mit diesem USB-Zubehör“
+That message is caused by a factory mirroring app (EasyConnection/CarbitLink) that grabs the USB before the app you chose.\n\n1. Unplug the phone.\n2. Settings → Apps → EasyConnection → “Clear data”.\n3. Turn the car off and on.\n4. In Open Headunit → USB, if your phone shows as “Ignored”, tap it to allow it.	Diese Meldung verursacht eine werkseitige Spiegel-App (EasyConnection/CarbitLink), die den USB-Anschluss vor der gewählten App belegt.\n\n1. Trenne das Handy.\n2. Einstellungen → Apps → EasyConnection → „Daten löschen“.\n3. Schalte das Auto aus und wieder ein.\n4. Wenn dein Handy in Open Headunit → USB als „Ignoriert“ erscheint, tippe darauf, um es zuzulassen.
+Open EasyConnection	EasyConnection öffnen
+No mirroring apps installed	Keine Spiegel-Apps installiert
+Exporting… this can take a minute	Export läuft… das kann eine Minute dauern
+Diagnostics ready	Diagnose fertig
+Saved to:\n{}\n\nCopy the CruxDiag folder to a USB drive and attach it to an issue in the Crux repository on GitHub.	Gespeichert unter:\n{}\n\nKopiere den Ordner CruxDiag auf einen USB-Stick und hänge ihn an ein „Issue“ im Crux-Repository auf GitHub an.
+12 hours	12 Stunden
+24 hours	24 Stunden
+Automatic	Automatisch
+Auto	Auto
+12 hours (a.m./p.m.)	12 Stunden (a.m./p.m.)
+Time format	Uhrzeitformat
+Applies when Crux restarts	Wird beim Neustart von Crux übernommen
+Red	Rot
+Orange	Orange
+Yellow	Gelb
+Green	Grün
+Teal	Türkis
+Blue	Blau
+Purple	Lila
+Pink	Rosa
+Silver	Silber
+Welcome to Crux	Willkommen bei Crux
+Let's set up the launcher your way: your name, your vehicle, the color and the photo. It takes less than a minute and you can change it later with the gear ⚙.	Richten wir den Launcher nach deinem Geschmack ein: dein Name, dein Fahrzeug, die Farbe und das Foto. Das dauert weniger als eine Minute und lässt sich später über das Zahnrad ⚙ ändern.
+Start	Los geht's
+What's your name?	Wie heißt du?
+Vehicle name (e.g. Mazda 2, Spark GT)	Fahrzeugname (z. B. VW Golf, Opel Corsa)
+Short tag (trim or plate). Leave it empty if you don't want one	Kurzes Etikett (Ausstattung oder Kennzeichen). Leer lassen, wenn du keins willst
+Later	Später
+Not found	Nicht gefunden
+Which app does each button open?	Welche App öffnet jede Taste?
+Looks good	Passt so
+Next	Weiter
+Accent color	Akzentfarbe
+Choose another photo	Anderes Foto wählen
+Remove the photo	Foto entfernen
+Choose photo	Foto wählen
+Vehicle photo	Fahrzeugfoto
+Where should we get the photo from?	Woher nehmen wir das Foto?
+Tip: use a side or front photo of the car on a plain background (white, gray or sky). The background is removed automatically.	Tipp: Nimm ein Foto des Autos von der Seite oder von vorn vor einfarbigem Hintergrund (weiß, grau oder Himmel). Der Hintergrund wird automatisch entfernt.
+Storage / USB	Speicher / USB
+Gallery	Galerie
+Choose the photo	Wähle das Foto
+Looking for photos…	Fotos werden gesucht…
+No photos found (.jpg/.png). Copy them to the USB drive or to Download.	Keine Fotos gefunden (.jpg/.png). Kopiere sie auf den USB-Stick oder nach Download.
+Removing the background…	Hintergrund wird entfernt…
+Couldn't open the image	Bild konnte nicht geöffnet werden
+Couldn't open the image: {}	Bild konnte nicht geöffnet werden: {}
+The photo already has a transparent background	Das Foto hat bereits einen transparenten Hintergrund
+No plain background detected (it will be used as is)	Kein einfarbiger Hintergrund erkannt (wird unverändert verwendet)
+Preview · level {} of 4	Vorschau · Stufe {} von 4
+Preview · level {} of 4 (also removes the floor reflection)	Vorschau · Stufe {} von 4 (entfernt auch die Bodenspiegelung)
+Use this one	Dieses verwenden
+Photo saved	Foto gespeichert
+Couldn't save the photo	Foto konnte nicht gespeichert werden
+Remove more background	Mehr Hintergrund entfernen
+Removing more background…	Weiterer Hintergrund wird entfernt…
+Not a valid image	Kein gültiges Bild
+Chosen app	Gewählte App
+CarPlay needs an Apple authentication chip inside the head unit, so it can't be enabled with an app alone.\n\n• If your screen has built-in CarPlay, long-press this button and choose its app (ZLink, CarLink, TLink…).\n• If not, you can use a USB CarPlay adapter for Android screens (Carlinkit/AutoKit style): install its app and this button will open it.	CarPlay braucht einen Apple-Authentifizierungschip im Autoradio, daher lässt es sich nicht allein mit einer App aktivieren.\n\n• Wenn dein Bildschirm CarPlay eingebaut hat, halte diese Taste gedrückt und wähle seine App (ZLink, CarLink, TLink…).\n• Sonst kannst du einen USB-CarPlay-Adapter für Android-Bildschirme verwenden (Typ Carlinkit/AutoKit): Installiere seine App und diese Taste öffnet sie.
+Got it	Verstanden
+Choose app	App wählen
+Back to home	Zurück zum Start
+Your vehicle	Dein Fahrzeug
+Appearance	Darstellung
+Connection	Verbindung
+Shortcuts & apps	Verknüpfungen & Apps
+Map & weather	Karte & Wetter
+System	System
+About	Info
+Details	Daten
+Your name	Dein Name
+Shown in the home screen greeting	Erscheint in der Begrüßung auf dem Startbildschirm
+Vehicle name	Fahrzeugname
+Tag	Etikett
+Trim or plate. Leave it empty to hide it	Ausstattung oder Kennzeichen. Leer lassen, um es auszublenden
+Tag (empty to hide it)	Etikett (leer zum Ausblenden)
+Photo	Foto
+It's cropped and its background removed automatically	Wird automatisch zugeschnitten und freigestellt
+Set	Eingerichtet
+No photo	Kein Foto
+Language	Sprache
+Automatic: the system's language	Automatisch: Systemsprache
+Theme	Design
+Mode	Modus
+Automatic: light from 6 a.m. to 6 p.m.	Automatisch: hell von 6 bis 18 Uhr
+Dark	Dunkel
+Light	Hell
+Color	Farbe
+Buttons, player ring, route and tags	Tasten, Player-Ring, Route und Etiketten
+Clock	Uhr
+Phone	Handy
+How to connect the phone	So verbindest du das Handy
+The app that opens when connecting via USB	Die App, die sich beim Verbinden per USB öffnet
+Ask	Fragen
+Android Auto app	Android-Auto-App
+Orange button on the center card	Orange Taste der mittleren Karte
+CarPlay app	CarPlay-App
+Needs a screen with CarPlay or an adapter	Braucht einen Bildschirm mit CarPlay oder einen Adapter
+None	Keiner
+Help	Hilfe
+The phone says “No installed apps work…”	Das Handy meldet „Keine installierten Apps funktionieren…“
+How to stop EasyConnection from grabbing the USB	So verhinderst du, dass EasyConnection den USB-Anschluss belegt
+Bottom bar (long-press them on the home screen to change them)	Untere Leiste (auf dem Startbildschirm gedrückt halten, um sie zu ändern)
+App: {}	App: {}
+Function: {}	Funktion: {}
+Preferred apps	Bevorzugte Apps
+Opens when you tap the player	Öffnet sich beim Tippen auf den Player
+Tap to choose	Tippen zum Wählen
+Opens with the map button	Öffnet sich mit der Kartentaste
+App for each function	App für jede Funktion
+The app that plays Bluetooth audio (used to switch the sound)	Die App, die Bluetooth-Audio abspielt (zum Umschalten des Tons)
+Review all buttons	Alle Tasten prüfen
+Quick list of what each one opens, like in the setup wizard	Kurze Liste, was jede öffnet, wie im Einrichtungsassistenten
+Reset	Zurückgesetzt
+Reset shortcuts	Verknüpfungen zurücksetzen
+The bar goes back to default and factory apps are searched again	Die Leiste wird wie gewohnt und die Werks-Apps werden erneut gesucht
+Shortcuts reset	Verknüpfungen zurückgesetzt
+Weather	Wetter
+Show the weather	Wetter anzeigen
+At the top, next to the greeting (needs internet)	Oben, neben der Begrüßung (braucht Internet)
+Unit	Einheit
+City	Stadt
+Empty = automatic via GPS	Leer = automatisch per GPS
+{} (GPS)	{} (GPS)
+City (empty = automatic via GPS)	Stadt (leer = automatisch per GPS)
+Preferred navigation app	Bevorzugte Navigations-App
+Opens with the map button (Waze, Maps, OsmAnd…)	Öffnet sich mit der Kartentaste (Waze, Maps, OsmAnd…)
+Map	Karte
+Map brightness	Kartenhelligkeit
+Dark mode only	Nur im Dunkelmodus
+Low	Niedrig
+Medium	Mittel
+High	Hoch
+Sources tried and errors	Getestete Quellen und Fehler
+Map unavailable	Karte nicht verfügbar
+Map source (advanced)	Kartenquelle (erweitert)
+Custom URL with {z}/{x}/{y}	Eigene URL mit {z}/{x}/{y}
+Custom	Benutzerdefiniert
+Tile URL {z}/{x}/{y} (empty = automatic)	Kachel-URL {z}/{x}/{y} (leer = automatisch)
+© OpenStreetMap contributors	© OpenStreetMap-Mitwirkende
+Music app	Musik-App
+Preferred music app	Bevorzugte Musik-App
+Opens when you tap the player on the home screen	Öffnet sich beim Tippen auf den Player des Startbildschirms
+Now playing	Aktueller Titel
+Android Auto album art	Android-Auto-Albumcover
+Reads the Open Headunit notification (accessibility)	Liest die Benachrichtigung von Open Headunit (Bedienungshilfen)
+On	An
+Off	Aus
+Music from any app	Musik aus jeder App
+Android 5+: notification access	Android 5+: Benachrichtigungszugriff
+Couldn't open the setting	Einstellung konnte nicht geöffnet werden
+Active source, notification reader and Bluetooth	Aktive Quelle, Benachrichtigungsleser und Bluetooth
+Bluetooth audio	Bluetooth-Audio
+Back to Bluetooth when Android Auto disconnects	Zurück zu Bluetooth, wenn Android Auto getrennt wird
+When the cable is unplugged, briefly opens the Bluetooth music app so the sound keeps playing over Bluetooth	Wenn das Kabel abgezogen wird, öffnet sich kurz die Bluetooth-Musik-App, damit der Ton über Bluetooth weiterläuft
+Listen to Bluetooth	Bluetooth hören
+On this screen, tap ▶ on the home screen: Crux switches the sound to Bluetooth (for example, coming from the radio)	Tippe auf diesem Bildschirm auf dem Startbildschirm auf ▶: Crux schaltet den Ton auf Bluetooth um (z. B. wenn du vom Radio kommst)
+Switch to Bluetooth when you press play on the phone (beta)	Zu Bluetooth wechseln, wenn du am Handy auf Play drückst (Test)
+Briefly opens “Bluetooth audio” and comes back. Some screens don't detect play from the phone	Öffnet kurz „Bluetooth-Audio“ und kehrt zurück. Manche Bildschirme erkennen Play am Handy nicht
+Try now	Jetzt testen
+Briefly opens “Bluetooth audio” and returns home	Öffnet kurz „Bluetooth-Audio“ und kehrt zum Startbildschirm zurück
+Open the Bluetooth music app when the phone connects	Bluetooth-Musik-App öffnen, wenn sich das Handy verbindet
+For screens that only play Bluetooth with their app open: opens it for a moment and returns home	Für Bildschirme, die Bluetooth nur mit geöffneter eigener App abspielen: öffnet sie kurz und kehrt zum Startbildschirm zurück
+Bluetooth music app	Bluetooth-Musik-App
+The one that plays Bluetooth on this screen	Die App, die auf diesem Bildschirm Bluetooth abspielt
+Time before returning home	Zeit bis zur Rückkehr zum Startbildschirm
+Raise it if the audio cuts out when returning	Erhöhen, wenn der Ton beim Zurückkehren abbricht
+Opens the Bluetooth music app and returns home	Öffnet die Bluetooth-Musik-App und kehrt zum Startbildschirm zurück
+Advanced	Erweitert
+Extra music broadcasts	Zusätzliche Musik-Broadcasts
+Broadcast names from other head units	Broadcast-Namen anderer Autoradios
+Extra broadcast actions (comma separated)	Zusätzliche Broadcast-Aktionen (durch Komma getrennt)
+Head unit settings	Einstellungen des Autoradios
+The screen's settings (the brand's own, if any)	Die Einstellungen des Bildschirms (die des Herstellers, falls vorhanden)
+Setup wizard	Einrichtungsassistent
+Name, vehicle, color and photo	Name, Fahrzeug, Farbe und Foto
+Compatibility	Kompatibilität
+What works on this screen	Was auf diesem Bildschirm funktioniert
+Each feature, the Android version it needs and its status here	Jede Funktion, ab welcher Android-Version sie geht und ihr Status hier
+Support	Support
+Export diagnostics	Diagnose exportieren
+Saves information about the audio apps to internal storage	Speichert Informationen über die Audio-Apps im internen Speicher
+This screen:	Dieser Bildschirm:
+Note: the screen says Android {}, but inside it's {}.	Achtung: Der Bildschirm zeigt Android {}, intern ist es aber {}.
+Requires:	Benötigt:
+Here:	Hier:
+Home, map, weather, speedometer	Start, Karte, Wetter, Tacho
+Track and album art over Bluetooth	Titel und Albumcover über Bluetooth
+factory Bluetooth app detected	werkseitige Bluetooth-App erkannt
+depends on the brand	hängt vom Hersteller ab
+Home ▶ button switches the sound to Bluetooth	Die ▶-Taste auf dem Startbildschirm schaltet den Ton auf Bluetooth
+Clinkway / Autochips screens	Clinkway- / Autochips-Bildschirme
+works even coming from the radio	funktioniert auch, wenn du vom Radio kommst
+on other brands: “Open the Bluetooth music app when the phone connects”	bei anderen Marken: „Bluetooth-Musik-App öffnen, wenn sich das Handy verbindet“
+on	an
+off; some screens don't detect play from the phone	aus; manche Bildschirme erkennen Play am Handy nicht
+Android Auto album art (Open Headunit)	Android-Auto-Albumcover (Open Headunit)
+Android 4.1+ · accessibility	Android 4.1+ · Bedienungshilfen
+accessibility not turned on yet	Bedienungshilfen noch nicht aktiviert
+Music from any app (Spotify, YouTube…)	Musik aus jeder App (Spotify, YouTube…)
+notification access not granted yet	Benachrichtigungszugriff noch nicht erteilt
+not available on {}	nicht verfügbar unter {}
+Android Auto with Open Headunit	Android Auto mit Open Headunit
+Android 4.1+ · USB cable	Android 4.1+ · USB-Kabel
+Open Headunit installed	Open Headunit installiert
+Open Headunit not installed yet	Open Headunit noch nicht installiert
+Screen's own Android Auto / CarPlay	Eigenes Android Auto / CarPlay des Bildschirms
+If the screen has it	Falls der Bildschirm es hat
+not detected	nicht erkannt
+Screen with CarPlay or USB adapter	Bildschirm mit CarPlay oder USB-Adapter
+Map with secure internet (TLS 1.2)	Karte mit sicherem Internet (TLS 1.2)
+Android 4.1+ (Crux enables it)	Android 4.1+ (Crux aktiviert es)
+on Android 4.x only some map servers respond	unter Android 4.x antworten nur einige Kartenserver
+Install updates from the app	Updates aus der App installieren
+asks for “Install unknown apps” permission	fragt nach der Berechtigung „Unbekannte Apps installieren“
+No crashes logged	Keine Abstürze protokolliert
+Crash log	Absturzprotokoll
+Clear	Klar
+Log cleared	Protokoll gelöscht
+Free and open source. A new life for Android car screens.	Kostenlos und Open Source. Ein neues Leben für Android-Autobildschirme.
+Version	Version
+Screen's Android	Android des Bildschirms
+Actual: {} · see what works here	Tatsächlich: {} · sehen, was hier funktioniert
+Unexpected crashes or freezes of Crux on this screen	Unerwartete Abstürze oder Hänger von Crux auf diesem Gerät
+No crashes	Keine Abstürze
+View	Ansehen
+Updates	Updates
+Installed from {}	Installiert über {}
+Updates arrive through that app	Updates kommen über diese App
+Also notify about versions on GitHub	Auch über Versionen auf GitHub informieren
+Check for updates automatically	Automatisch nach Updates suchen
+Optional: GitHub downloads don't go through the store's review	Optional: Downloads von GitHub durchlaufen nicht die Prüfung des Stores
+When Crux opens with internet, once a day	Beim Öffnen von Crux mit Internet, einmal täglich
+Updates from GitHub	Updates von GitHub
+You installed Crux from {}. If you turn this on, Crux will check the versions published at github.com/{} once a day and offer to download them from there.\n\nThose downloads don't go through the store's review. GitHub may have a version a little before the store.	Du hast Crux über {} installiert. Wenn du das aktivierst, prüft Crux einmal am Tag die auf github.com/{} veröffentlichten Versionen und bietet dir an, sie von dort herunterzuladen.\n\nDiese Downloads durchlaufen nicht die Prüfung des Stores. GitHub hat eine Version eventuell etwas früher als der Store.
+Turn on	Aktivieren
+Update channel	Update-Kanal
+Check for updates	Nach Updates suchen
+Not checked yet	Noch nicht geprüft
+Last checked: {}	Zuletzt geprüft: {}
+Community	Community
+Star it on GitHub	Auf GitHub einen Stern geben
+Helps more people find Crux	Hilft mehr Leuten, Crux zu finden
+Give it a star ⭐	Einen Stern geben ⭐
+Open the repository and tap “Star”. Thanks!	Öffne das Repository und tippe auf „Star“. Danke!
+Donate	Spenden
+If Crux brought your screen back to life, buy me a coffee	Wenn Crux deinem Bildschirm neues Leben gegeben hat, spendier mir einen Kaffee
+Support the project ☕	Unterstütze das Projekt ☕
+Crux is free. Donations help maintain it and test it on more screens.	Crux ist kostenlos. Spenden helfen, es zu pflegen und auf mehr Bildschirmen zu testen.
+Report a problem or suggest something	Problem melden oder etwas vorschlagen
+Create an issue on GitHub (attach the diagnostics)	Erstelle ein „Issue“ auf GitHub (hänge die Diagnose an)
+Report a problem	Problem melden
+Tell us your screen model and its Android version. You can attach the CruxDiag folder (System → Export diagnostics).	Nenne dein Bildschirmmodell und seine Android-Version. Du kannst den Ordner CruxDiag anhängen (System → Diagnose exportieren).
+Source code	Quellcode
+GPL-3.0 license	GPL-3.0-Lizenz
+Credits & licenses	Danksagungen & Lizenzen
+License	Lizenz
+Maps	Karten
+© OpenStreetMap contributors, OpenTopoMap, Esri	© OpenStreetMap-Mitwirkende, OpenTopoMap, Esri
+Open Headunit (GPL-3.0) · Android Auto is a Google trademark	Open Headunit (GPL-3.0) · Android Auto ist eine Marke von Google
+QR codes	QR-Codes
+Icons	Symbole
+Root certificates	Stammzertifikate
+Checking for updates…	Suche nach Updates…
+Couldn't check	Prüfung nicht möglich
+This screen couldn't connect to GitHub ({}). You can check the versions from your phone:	Dieser Bildschirm konnte keine Verbindung zu GitHub herstellen ({}). Du kannst die Versionen auf deinem Handy prüfen:
+You have the latest version ({})	Du hast die neueste Version ({})
+Sources checked:\n{}	Abgefragte Quellen:\n{}
+incompatible encryption	inkompatible Verschlüsselung
+no internet	kein Internet
+no internet / DNS	kein Internet / DNS
+timed out	Zeitüberschreitung
+network error	Netzwerkfehler
+your app store	dein App-Store
+You have {} · new: {}	Du hast {} · neu: {}
+Improvements and fixes.	Verbesserungen und Fehlerbehebungen.
+New Crux version	Neue Crux-Version
+You have {} · on GitHub: {}\nUpdate from {} when it arrives. Downloading from GitHub skips the store's review.	Du hast {} · auf GitHub: {}\nAktualisiere über {}, sobald sie dort ist. Der Download von GitHub umgeht die Prüfung des Stores.
+View on GitHub	Auf GitHub ansehen
+Download from GitHub:	Download von GitHub:
+Download and install	Herunterladen und installieren
+Download the new version from:	Lade die neue Version herunter von:
+Skip this version	Diese Version überspringen
+Downloading Crux {}…	Crux {} wird heruntergeladen…
+Download it from your phone	Lade sie auf dem Handy herunter
+This screen couldn't download the file. Scan the code, download the APK and copy it via USB.	Dieser Bildschirm konnte die Datei nicht herunterladen. Scanne den Code, lade die APK herunter und kopiere sie per USB.
+Enjoying Crux?	Gefällt dir Crux?
+If you like using Crux, give it a star on GitHub. And if it brought your screen back to life, consider buying me a coffee ☕	Wenn du Crux gern nutzt, gib ihm einen Stern auf GitHub. Und wenn es deinem Bildschirm neues Leben gegeben hat, spendier mir doch einen Kaffee ☕
+Give a star	Stern geben
+Crux is free. Donations help maintain it.	Crux ist kostenlos. Spenden helfen, es zu pflegen.
+Scan it with your phone's camera or go to:	Scanne ihn mit der Handykamera oder öffne:
+Open here	Hier öffnen
+No browser available	Kein Browser verfügbar
+Open Headunit · USB	Open Headunit · USB
+Tap to install	Zum Installieren tippen
+Screen or adapter	Bildschirm oder Adapter
+Choose your screen's settings app	Wähle die Einstellungs-App deines Bildschirms
+Couldn't open settings	Einstellungen konnten nicht geöffnet werden
+Couldn't find the {} app. Choose it from the list.	Die App für {} wurde nicht gefunden. Wähle sie aus der Liste.
+↺  Automatic (default)	↺  Automatisch (Standard)
+Which app opens “{}”?	Welche App öffnet „{}“?
+This screen doesn't have built-in Android Auto.\n\nInstall the free app “Open Headunit” (github.com/andreknieriem/headunit-revived): copy its APK to the USB drive or to Download and tap the button again. Then connect the phone with a USB cable.	Dieser Bildschirm hat kein eingebautes Android Auto.\n\nInstalliere die kostenlose App „Open Headunit“ (github.com/andreknieriem/headunit-revived): Kopiere ihre APK auf den USB-Stick oder nach Download und tippe erneut auf die Taste. Verbinde dann das Handy per USB-Kabel.
+Android Auto via USB cable (needs the Android Auto app on the phone)	Android Auto per USB-Kabel (braucht die Android-Auto-App auf dem Handy)
+Screen mirroring (needs the CarbitLink app on the phone)	Bildschirmspiegelung (braucht die CarbitLink-App auf dem Handy)
+Android Auto / CarPlay built into the screen	Im Bildschirm eingebautes Android Auto / CarPlay
+Another app…	Andere App…
+How do you want to connect your phone?	Wie möchtest du dein Handy verbinden?
+Connection: {}. Change it by long-pressing the button.	Verbindung: {}. Zum Ändern die Taste gedrückt halten.
+the browser	den Browser
+“{}” needs a newer Android than this screen has. Opening the factory browser.	„{}“ braucht ein neueres Android als das dieses Bildschirms. Ich öffne den Werksbrowser.
+No browser found. Long-press it to choose one.	Kein Browser gefunden. Gedrückt halten, um einen zu wählen.
+Allow “Install unknown apps” for Crux and tap again.	Erlaube „Unbekannte Apps installieren“ für Crux und tippe erneut.
+Turn on “Unknown sources” and tap again.	Aktiviere „Unbekannte Herkunft“ und tippe erneut.
+Couldn't prepare {}	{} konnte nicht vorbereitet werden
+Couldn't open the installer for {}	Installationsprogramm für {} konnte nicht geöffnet werden
+Apps  ·  Android {} (API {})	Apps  ·  Android {} (API {})
+Partly cloudy	Teilweise bewölkt
+Cloudy	Bewölkt
+Fog	Nebel
+Drizzle	Nieselregen
+Rain	Regen
+Snow	Schnee
+Storm	Gewitter
+Live map off	Live-Karte aus
+Performance	Leistung
+Turn it off if the screen is slow: a decorative map stays and the speedometer keeps working	Schalte sie aus, wenn der Bildschirm langsam ist: Eine Deko-Karte bleibt und der Tacho funktioniert weiter
+Crux isn't your home screen yet	Crux ist noch nicht dein Startbildschirm
+That's why the factory menu shows up when you start the car or tap Home.\n\nTap “Set now”, choose Crux and then “Always”.	Deshalb erscheint beim Starten des Autos oder beim Tippen auf Home das Werksmenü.\n\nTippe auf „Jetzt festlegen“, wähle Crux und dann „Immer“.
+Set now	Jetzt festlegen
+Not now	Nicht jetzt
+Don't ask again	Nicht mehr fragen
+Choose Crux and tap “Always”	Wähle Crux und tippe auf „Immer“
+Done: Crux is your home screen	Fertig: Crux ist dein Startbildschirm
+Set Crux manually	Crux manuell festlegen
+Some screens don't show the list to choose from. Try this:\n\n1. Tap the screen's Home button (the house). If it asks which app to use, choose Crux → Always.\n2. If it doesn't ask: in the screen's settings look for Apps → Default apps → Home app and choose Crux.\n3. On Android 10 or newer, don't choose it from the screen's factory mode (“Launcher”, “Interface” or “UI”): on some brands that leaves other apps unable to open. On Android 4 to 9 you can use that option.\n\nIf your screen always goes back to its factory menu when it starts, turn on “Open Crux at startup” in Settings → System.	Manche Bildschirme zeigen keine Auswahlliste. Versuch es so:\n\n1. Tippe auf die Home-Taste (das Häuschen) des Bildschirms. Wenn gefragt wird, welche App verwendet werden soll, wähle Crux → Immer.\n2. Wenn nicht gefragt wird: Suche in den Einstellungen des Bildschirms Apps → Standard-Apps → Startbildschirm-App und wähle Crux.\n3. Ab Android 10 nicht über den Werksmodus des Bildschirms wählen („Launcher“, „Oberfläche“ oder „UI“): bei manchen Marken lassen sich dann andere Apps nicht mehr öffnen. Unter Android 4 bis 9 kannst du diese Option nutzen.\n\nWenn dein Bildschirm beim Einschalten immer ins Werksmenü zurückkehrt, aktiviere „Crux beim Einschalten öffnen“ unter Einstellungen → System.
+Home screen	Startbildschirm
+The one that shows at startup and when you tap Home	Der, der beim Einschalten und beim Tippen auf Home erscheint
+Crux ✓	Crux ✓
+Another · tap to change	Anderer · tippen zum Ändern
+Open Crux at startup	Crux beim Einschalten öffnen
+For screens that always start on their factory menu (Android 4 to 9)	Für Bildschirme, die immer im Werksmenü starten (Android 4 bis 9)
+Bluetooth music cuts out or doesn't show?	Bluetooth-Musik bricht ab oder wird nicht angezeigt?
+What to do in each case	Was in jedem Fall zu tun ist
+• It cuts out when you leave the Bluetooth app: leave with the Home button (the house), not Back. Back closes the factory app, and the music with it.\n\n• It doesn't play until you open the Bluetooth app: turn on “Open the Bluetooth music app when the phone connects” (right here). It opens the app for a moment and returns home.\n\n• The song doesn't show on the home screen (Android 5 or newer): turn on “Music from any app” above and give Crux notification access.\n\n• Check in Settings → Shortcuts & apps that “Bluetooth music” is your screen's Bluetooth app.	• Sie bricht ab, wenn du die Bluetooth-App verlässt: Verlasse sie mit der Home-Taste (das Häuschen), nicht mit Zurück. Zurück schließt die Werks-App und damit die Musik.\n\n• Sie spielt erst, wenn du die Bluetooth-App öffnest: Aktiviere „Bluetooth-Musik-App öffnen, wenn sich das Handy verbindet“ (gleich hier). Die App öffnet sich kurz und es geht zurück zum Startbildschirm.\n\n• Der Titel erscheint nicht auf dem Startbildschirm (Android 5 oder neuer): Aktiviere oben „Musik aus jeder App“ und gib Crux Benachrichtigungszugriff.\n\n• Prüfe unter Einstellungen → Verknüpfungen & Apps, dass „Bluetooth-Musik“ die Bluetooth-App deines Bildschirms ist.
+No permission	Keine Berechtigung
+GPS off	GPS aus
+Units	Einheiten
+Automatic: mph in the US and UK	Automatisch: mph in den USA und im Vereinigten Königreich
+Permissions → Location → Allow	Berechtigungen → Standort → Zulassen
+Turn on location for Crux in the screen's settings	Aktiviere den Standort für Crux in den Einstellungen des Bildschirms
+Turn on location (GPS)	Standort (GPS) aktivieren
+Turn on location (GPS) in the screen's settings	Aktiviere den Standort (GPS) in den Einstellungen des Bildschirms
+No location permission · tap here	Keine Standortberechtigung · hier tippen
+Location off · tap here	Standort aus · hier tippen
+No GPS signal · tap here	Kein GPS-Signal · hier tippen
+Test version	Testversion
+Simulate screen	Bildschirm simulieren
+To try other sizes on a tablet or phone	Um andere Größen auf einem Tablet oder Handy zu testen
+Real	Tatsächlich
+Oil	Öl
+Set up	Einrichten
+Change it!	Wechseln!
+Estimated odometer	Geschätzter Kilometerstand
+Next change	Nächster Wechsel
+{} to go	Noch {}
+It's due!	Jetzt fällig!
+Oil change	Ölwechsel
+I've done the oil change	Ölwechsel ist erledigt
+Correct the current odometer	Aktuellen Kilometerstand korrigieren
+Change how often it's done	Intervall ändern
+Turn off the reminder	Erinnerung ausschalten
+Oil change reminder	Ölwechsel-Erinnerung
+Crux can't read the car's dashboard odometer. Enter it once and Crux will add the distance you drive using GPS, to remind you when the change is due.\n\nNow and then you can correct it with the real dashboard reading.	Crux kann den Kilometerstand des Autos nicht auslesen. Gib ihn einmal ein, und Crux addiert die per GPS gemessene Strecke, um dich an den Wechsel zu erinnern.\n\nAb und zu kannst du ihn mit dem echten Tacho-Wert korrigieren.
+Odometer at the last oil change ({})	Bei wie viel {} war der letzte Ölwechsel?
+Current dashboard odometer	Aktueller Kilometerstand laut Tacho
+How many {} between oil changes?	Alle wie viel {} wechselst du das Öl?
+Enter a valid number	Gib eine gültige Zahl ein
+Dashboard odometer at the change	Kilometerstand beim Wechsel
+Time for an oil change	Zeit für einen Ölwechsel
+The estimated odometer is ≈ {} and the oil change is due (every {}).	Der geschätzte Kilometerstand ist ≈ {}, der Ölwechsel ist fällig (alle {}).
+Have you done it?	Schon erledigt?
+Done	Erledigt
+Not yet	Noch nicht
+Shown next to the speed; alerts you when it's due	Neben der Geschwindigkeit; meldet sich, wenn es Zeit ist
+Current odometer	Aktueller Kilometerstand
+Estimated with GPS. Correct it with the dashboard reading anytime	Per GPS geschätzt. Jederzeit mit dem Tacho-Wert korrigierbar
+How often	Intervall
+Map orientation	Kartenausrichtung
+Map points	Karte zeigt
+Direction of travel: turns with the car while you drive	Fahrtrichtung: dreht sich beim Fahren mit dem Auto
+North up	Norden oben
+Direction of travel	Fahrtrichtung
+Last change	Letzter Wechsel
+Correct the last change	Letzten Wechsel korrigieren
+Does your dashboard show kilometers or miles?	Zeigt dein Tacho Kilometer oder Meilen?
+Kilometers (km)	Kilometer (km)
+Miles (mi)	Meilen (mi)
+Check the last change	Letzten Wechsel prüfen
+The last change ({}) is higher than the current odometer ({}). Did you type it in a different unit?	Der letzte Wechsel ({}) liegt über dem aktuellen Kilometerstand ({}). Hast du ihn in einer anderen Einheit eingegeben?
+Correct	Korrigieren
+Save anyway	Trotzdem speichern
+Dashboard odometer when it was done	Kilometerstand beim Wechsel
+Hidden: {}	Ausgeblendet: {}
+Hide from the drawer	In der App-Liste ausblenden
+App info	App-Info
+Hidden. To show it again: Settings → Shortcuts & apps → Hidden apps	Ausgeblendet. Wieder anzeigen: Einstellungen → Verknüpfungen & Apps → Ausgeblendete Apps
+App drawer	App-Liste
+Hidden apps	Ausgeblendete Apps
+Not shown in the drawer, but still installed and available for the buttons	Nicht in der App-Liste, aber weiter installiert und für die Tasten wählbar
+Search apps	App suchen
+Apps hidden from the drawer	In der App-Liste ausgeblendet
+All apps are shown	Alle Apps werden angezeigt
+Hidden apps: {}	Ausgeblendete Apps: {}
+Uninstall	Deinstallieren
+Leave Crux	Crux verlassen
+Open the factory launcher	Werks-Launcher öffnen
+Leaves Crux without uninstalling it	Verlässt Crux, ohne es zu deinstallieren
+Disable Crux	Crux deaktivieren
+If the screen got stuck on Crux: it turns itself off, with no Android pop-ups	Falls der Bildschirm in Crux feststeckt: schaltet sich selbst ab, ohne Android-Fenster
+Uninstall Crux	Crux deinstallieren
+Android asks for confirmation	Android fragt nach einer Bestätigung
+I couldn't find another home screen on this device	Kein anderer Startbildschirm auf diesem Gerät gefunden
+Which one is the factory launcher?	Welcher ist der Werks-Launcher?
+Couldn't open it	Konnte nicht geöffnet werden
+I couldn't find another home screen: Crux can't be disabled on this device	Kein anderer Startbildschirm gefunden: Crux kann auf diesem Gerät nicht deaktiviert werden
+Disable Crux?	Crux deaktivieren?
+Crux stops being the home screen, no longer opens at startup and the factory launcher comes back. It doesn't need Android confirmations, so it works even if the screen got stuck.\n\nTo use it again later: uninstall it from the screen's settings and install it again.	Crux ist dann nicht mehr der Startbildschirm, öffnet sich nicht mehr beim Einschalten und der Werks-Launcher kehrt zurück. Es braucht keine Android-Bestätigungen und funktioniert daher auch, wenn der Bildschirm feststeckt.\n\nUm es später wieder zu nutzen: in den Einstellungen des Bildschirms deinstallieren und neu installieren.
+Disable	Deaktivieren
+Home layout	Startbildschirm-Layout
+Music player	Musikplayer
+Put it on the driver's side to keep it within reach	Auf die Fahrerseite, damit er griffbereit ist
+Right	Rechts
+Left	Links
+Vehicle card	Fahrzeugkarte
+If you hide it, the speed moves to the top and the map and player get more room	Wenn du sie ausblendest, wandert die Geschwindigkeit nach oben und Karte und Player bekommen mehr Platz
+Button bar	Tastenleiste
+Side: the buttons go to the side and everything looks bigger on short screens like 1280×480	Seitlich: die Tasten wandern zur Seite und alles wirkt auf niedrigen Bildschirmen wie 1280×480 größer
+Normal	Normal
+Compact	Kompakt
+Side	Seitlich
+Oil: set up	Öl: einrichten
+Change the oil!	Ölwechsel fällig!
+Oil: {}	Öl: {}
+Offline map	Offline-Karte
+Map file	Kartendatei
+A .map file (e.g. colombia.map) in the screen's storage or on a USB drive: the map works without internet	Eine .map-Datei (z. B. colombia.map) im Speicher des Bildschirms oder auf einem USB-Stick: die Karte funktioniert ohne Internet
+Error	Fehler
+Couldn't open: {}	Konnte nicht geöffnet werden: {}
+Tap to stop using it	Tippen, um sie nicht mehr zu verwenden
+Offline map removed	Offline-Karte entfernt
+Where do I get the map?	Woher bekomme ich die Karte?
+Free OpenStreetMap maps by country	Kostenlose OpenStreetMap-Karten nach Land
+Looking for maps…	Karten werden gesucht…
+No map found	Keine Karte gefunden
+There are no .map files in the screen's storage or on connected USB drives. Tap “How to get it” to see where to download one.	Weder im Speicher des Bildschirms noch auf angeschlossenen USB-Sticks gibt es .map-Dateien. Tippe auf „So bekommst du sie“, um zu sehen, wo du eine herunterladen kannst.
+How to get it	So bekommst du sie
+Choose the map	Karte auswählen
+This file can't be used	Diese Datei kann nicht verwendet werden
+It must be a mapsforge map (.map), copied completely.	Es muss eine vollständig kopierte mapsforge-Karte (.map) sein.
+Offline map ready: {}	Offline-Karte bereit: {}
+Without storage permission, maps can't be searched	Ohne Speicherberechtigung können keine Karten gesucht werden
+Last position · offline map	Letzte Position · Offline-Karte
+file not found	Datei nicht gefunden
+no permission to read the file	keine Berechtigung, die Datei zu lesen
+not a mapsforge map (.map)	keine mapsforge-Karte (.map)
+the file is incomplete (was it copied completely?)	die Datei ist unvollständig (wurde sie ganz kopiert?)
+1. On a computer or phone, download your country's map (mapsforge format, free):\ndownload.mapsforge.org/maps/v5\n\nColombia:\ndownload.mapsforge.org/maps/v5/south-america/colombia.map\n\n2. Copy it to a USB drive or to the screen's Download folder.\n\n3. In Settings → Map & weather → Offline map, tap “Map file” and choose it.\n\nThe map is used on the home screen even with internet. To update it, download a new one and replace the file.	1. Lade am Computer oder Handy die Karte deines Landes herunter (mapsforge-Format, kostenlos):\ndownload.mapsforge.org/maps/v5\n\nKolumbien:\ndownload.mapsforge.org/maps/v5/south-america/colombia.map\n\n2. Kopiere sie auf einen USB-Stick oder in den Ordner Download des Bildschirms.\n\n3. Tippe unter Einstellungen → Karte & Wetter → Offline-Karte auf „Kartendatei“ und wähle sie aus.\n\nDie Karte wird auf dem Startbildschirm auch mit Internet verwendet. Zum Aktualisieren eine neue herunterladen und die Datei ersetzen.
+Tap to stop using or delete it	Tippen, um sie nicht mehr zu verwenden oder zu löschen
+Download a map	Karte herunterladen
+Choose your country: it downloads free from OpenStreetMap (mapsforge) and works without internet	Wähle dein Land: kostenloser Download von OpenStreetMap (mapsforge), funktioniert ohne Internet
+Loading the list of maps…	Kartenliste wird geladen…
+Couldn't load the list of maps	Kartenliste konnte nicht geladen werden
+Check your internet connection and try again.	Prüfe die Internetverbindung und versuche es erneut.
+by region	nach Regionen
+Choose the continent	Kontinent auswählen
+Size	Größe
+Saved to	Gespeichert in
+Free space	Freier Speicher
+storage	Speicher
+Uses data: best on WiFi or a generous plan. You can keep using the screen; if the signal drops or you turn it off, the download resumes later.	Verbraucht Daten: am besten mit WLAN oder großem Tarif. Du kannst den Bildschirm weiter benutzen; bricht das Signal ab oder schaltest du ihn aus, wird der Download später fortgesetzt.
+There isn't enough free storage.	Nicht genug freier Speicher.
+Download	Herunterladen
+Downloading the map… you can keep using the screen	Karte wird heruntergeladen… du kannst den Bildschirm weiter benutzen
+Download in progress	Download läuft
+Download paused	Download pausiert
+Pause	Pausieren
+Resume	Fortsetzen
+Cancel download	Download abbrechen
+Download canceled	Download abgebrochen
+Crux downloaded this map. You can stop using it or delete it to free up space.	Diese Karte hat Crux heruntergeladen. Du kannst sie nicht mehr verwenden oder löschen, um Speicher freizugeben.
+You can stop using this map (the file isn't deleted).	Du kannst diese Karte nicht mehr verwenden (die Datei wird nicht gelöscht).
+Stop using it	Nicht mehr verwenden
+Delete the file	Datei löschen
+Map deleted	Karte gelöscht
+Map downloaded and ready: {}	Karte heruntergeladen und bereit: {}
+Downloading	Lade herunter:
+Africa	Afrika
+Australia & Oceania	Australien & Ozeanien
+Central America & Caribbean	Mittelamerika & Karibik
+Europe	Europa
+North America	Nordamerika
+Russia	Russland
+South America	Südamerika
+no connection, retrying…	keine Verbindung, neuer Versuch…
+the file is incomplete	die Datei ist unvollständig
+couldn't save the file	Datei konnte nicht gespeichert werden
+not enough space	nicht genug Speicher
+the download was interrupted	der Download wurde unterbrochen
+No GPS signal · offline map	Kein GPS-Signal · Offline-Karte
+No GPS signal or internet	Weder GPS-Signal noch Internet
+No GPS signal · last position	Kein GPS-Signal · letzte Position
+Auto: by schedule. System: follows the screen's dark mode (some switch it when you turn on the headlights)	Auto: nach Uhrzeit. System: folgt dem Dunkelmodus des Bildschirms (manche schalten ihn mit dem Licht um)
+Dark from	Dunkel ab
+Light from	Hell ab
+Wi-Fi and Bluetooth icons	WLAN- und Bluetooth-Symbole
+At the top, next to the weather. Tap to turn on or off; press and hold to open its settings	Oben, neben dem Wetter. Tippen zum Ein- oder Ausschalten; gedrückt halten öffnet die Einstellungen
+Turn off Wi-Fi?	WLAN ausschalten?
+The screen will lose internet (live map, weather and updates).	Der Bildschirm hat dann kein Internet (Live-Karte, Wetter und Updates).
+Turn off	Ausschalten
+This screen doesn't let other apps change Wi-Fi: opening its settings	Dieser Bildschirm lässt andere Apps das WLAN nicht ändern: Einstellungen werden geöffnet
+Turning on Wi-Fi…	WLAN wird eingeschaltet…
+Wi-Fi off	WLAN aus
+Turn off Bluetooth?	Bluetooth ausschalten?
+Your phone will disconnect (music and calls).	Das Handy wird getrennt (Musik und Anrufe).
+This screen doesn't let other apps change Bluetooth: opening its settings	Dieser Bildschirm lässt andere Apps Bluetooth nicht ändern: Einstellungen werden geöffnet
+Turning on Bluetooth…	Bluetooth wird eingeschaltet…
+Bluetooth off	Bluetooth aus
+Side bar position	Seite der Seitenleiste
+Automatic: on the player's side	Automatisch: auf der Seite des Players
+Button names	Namen der Tasten
+Under each icon in the bar	Unter jedem Symbol der Leiste
+Location permission: {}	Standortberechtigung: {}
+NO (tap the map label)	NEIN (tippe auf das Kartenschild)
+yes	ja
+Head unit GPS: {} · network location: {}	GPS des Geräts: {} · Netzwerkortung: {}
+not found	nicht gefunden
+off	aus
+Last signal: {}	Letztes Signal: {}
+none since Crux opened	keins seit dem Start von Crux
+{} s ago	vor {} s
+{} min ago	vor {} min
+Searching for {} min	Suche seit {} min
+Position: {}	Position: {}
+no GPS	kein GPS
+Zoom: {}	Zoom: {}
+Offline map: {}	Offline-Karte: {}
+none	keine
+error: {}	Fehler: {}
+{} · in use	{} · in Verwendung
+{} · outside the file's area	{} · außerhalb des Dateibereichs
+Tiles drawn from the file: {} · {} ms each	Aus der Datei gezeichnete Kacheln: {} · je {} ms
+Provider: {}	Anbieter: {}
+{} · no source answered ({} rounds)	{} · keine Quelle antwortete ({} Runden)
+Tiles downloaded: {} · cached: {}	Heruntergeladene Kacheln: {} · im Cache: {}
+Errors in a row: {}	Fehler in Folge: {}
+Last error: {}	Letzter Fehler: {}
+Sources tried:	Getestete Quellen:
+• {}: {}	• {}: {}
+not tried	nicht getestet
+certificate	Zertifikat
+OSM Germany	OSM Deutschland
+OSM France	OSM Frankreich
+OSM Humanitarian	OSM Humanitär
+Esri dark gray	Esri dunkelgrau
+not started	nicht gestartet
+TLS ready ({}), {} roots	TLS bereit ({}), {} Wurzeln
+TLS ready ({}), {} roots, {} skipped	TLS bereit ({}), {} Wurzeln, {} übersprungen
+TLS not available: {}	TLS nicht verfügbar: {}
+Wi-Fi and Bluetooth icons at the top	WLAN- und Bluetooth-Symbole oben
+Bluetooth: phone status from the factory app; tap to open it	Bluetooth: Handystatus aus der Werks-App; tippen öffnet sie
+Theme that follows the system dark mode	Design nach dem Dunkelmodus des Systems
+Screens that switch it (e.g. with the headlights)	Bildschirme, die ihn umschalten (z. B. mit dem Licht)
+the system is in dark mode	das System ist im Dunkelmodus
+the system is in light mode	das System ist im Hellmodus
+Loading…	Wird geladen…
+Waiting for location…	Warte auf Standort…
+High {} · Low {}	Max {} · Min {}
+Feels like {}	Gefühlt {}
+Humidity {}	Feuchtigkeit {}
+Wind {}	Wind {}
+NEXT HOURS	NÄCHSTE STUNDEN
+NEXT DAYS	NÄCHSTE TAGE
+Now	Jetzt
+Today	Heute
+Weather is off in Settings → Map & weather	Das Wetter ist aus unter Einstellungen → Karte und Wetter
+Waiting for location to get the weather…	Warte auf Standort für das Wetter…
+Loading the weather…	Wetter wird geladen…
+Speed and service	Geschwindigkeit und Service
+On the vehicle card (or at the top if you hide it). Turn it off if your car or screen has no GPS: the photo takes that space	Auf der Fahrzeugkarte (oder oben, wenn du sie ausblendest). Schalte es aus, wenn Auto oder Bildschirm kein GPS hat: das Foto nimmt den Platz ein
+Oil on the home screen	Öl auf dem Startbildschirm
+Next to the speed. Even if you hide it, the oil change alert still shows up	Neben der Geschwindigkeit. Auch ausgeblendet erscheint der Ölwechsel-Hinweis weiterhin
+Player card	Player-Karte
+If you hide it, the map gets more space	Wenn du sie ausblendest, bekommt die Karte mehr Platz
+Connection buttons	Verbindungstasten
+With one or none, the weather fills the free space on the map	Mit einer oder keiner zeigt das Wetter den freien Platz auf der Karte
+Android Auto and CarPlay	Android Auto und CarPlay
+Android Auto only	Nur Android Auto
+CarPlay only	Nur CarPlay
+Navigation button	Navigationstaste
+The round map button that opens your navigation app	Die runde Kartentaste, die deine Navigations-App öffnet
+Large	Groß
+Extra large	Sehr groß
+Hidden	Ausgeblendet
+Navigation button side	Seite der Navigationstaste
+Automatic: on the player's side (the driver's side)	Automatisch: auf der Seite des Players (Fahrerseite)
+Use the original photo, without cropping or removing the background	Originalfoto verwenden, ohne Zuschneiden und ohne Hintergrund zu entfernen
+The background is removed automatically, or you can use it as is	Der Hintergrund wird automatisch entfernt, oder du nutzt es so, wie es ist
+Rain {}	Regen {}
+Opening the photo…	Foto wird geöffnet…
+Preview	Vorschau
+Background removed · level {} of 4	Ohne Hintergrund · Stufe {} von 4
+Background removed · level {} of 4 (also removes the floor reflection)	Ohne Hintergrund · Stufe {} von 4 (entfernt auch die Bodenspiegelung)
+Use the original photo, with background	Originalfoto mit Hintergrund verwenden
+Remove background	Hintergrund entfernen
+No plain background found: the photo is used as is	Kein einfarbiger Hintergrund gefunden: das Foto wird so verwendet
+Used as is; you can remove the background if you want	Wird so verwendet; auf Wunsch kannst du den Hintergrund entfernen
+Number of buttons	Anzahl der Tasten
+"Apps" always stays last	„Apps“ bleibt immer am Ende
+Icon size	Symbolgröße
+Small	Klein
+Bar icons	Leistensymbole
+Apps: the icon of the app each button opens (radio, camera…)	Apps: das Symbol der App, die jede Taste öffnet (Radio, Kamera…)
+Icon pack	Symbolpaket
+Install one (Nova or ADW packs work) and pick it here	Installiere eines (Nova- oder ADW-Pakete gehen) und wähle es hier
+Changes the icons of the bar and the app drawer	Ändert die Symbole der Leiste und der App-Übersicht
+None (default icons)	Keines (Standardsymbole)
+No icon packs installed	Keine Symbolpakete installiert
+That pack has no icon list (appfilter)	Dieses Paket hat keine Symbolliste (appfilter)
+Pack ready: {} icons	Paket bereit: {} Symbole
+Side: buttons go on the side and everything looks bigger on short screens like 1280×480. Hidden: the Apps button goes at the top	Seitlich: die Tasten kommen an die Seite und alles wirkt auf flachen Bildschirmen wie 1280×480 größer. Ausgeblendet: die Apps-Taste kommt nach oben
+Text size	Schriftgröße
+To read better from afar or fit more	Besser aus der Entfernung lesbar oder mehr Platz
+Speedometer	Tachometer
+On the vehicle card. Uses the accent color	Auf der Fahrzeugkarte. Nutzt die Akzentfarbe
+Digital	Digital
+Analog	Analog
+Mixed	Gemischt
+Speedometer on the map	Tachometer auf der Karte
+Round, in a corner of the map (instead of the speed at the top)	Rund, in einer Ecke der Karte (statt der Geschwindigkeit oben)
+Maintenance	Wartung
+Other maintenance	Weitere Wartung
+Add maintenance	Wartung hinzufügen
+Filters, spark plugs, brakes, belt, insurance… Reminds you by distance, by time or whichever comes first	Filter, Zündkerzen, Bremsen, Riemen, Versicherung… Erinnert nach Kilometern, nach Zeit oder was zuerst eintritt
+Air filter	Luftfilter
+Spark plugs	Zündkerzen
+Brake pads	Bremsbeläge
+Brake fluid	Bremsflüssigkeit
+Coolant	Kühlmittel
+Timing belt	Zahnriemen
+Tire rotation	Reifenwechsel (Rotation)
+Alignment and balancing	Achsvermessung und Auswuchten
+Battery check	Batterieprüfung
+Mandatory insurance	Pflichtversicherung
+Vehicle inspection	Hauptuntersuchung (TÜV)
+Other (type the name)	Andere (Namen eingeben)
+Maintenance name	Name der Wartung
+By distance	Nach Kilometern
+By time	Nach Zeit
+Whichever comes first	Was zuerst eintritt
+Every how many months?	Alle wie viele Monate?
+Every how many {}?	Alle wie viele {}?
+At how many {} was the last time?	Bei wie vielen {} war es zuletzt?
+When was the last time?	Wann war es zuletzt?
+Dashboard odometer	Kilometerstand am Tacho
+Crux can't read the car's odometer. Type it once and Crux adds what you drive using GPS.	Crux kann den Kilometerstand nicht auslesen. Gib ihn einmal ein und Crux addiert die gefahrene Strecke per GPS.
+Type it	Eingeben
+Last time	Zuletzt
+Change how often	Intervall ändern
+Fix the last time	Letztes Mal korrigieren
+Delete "{}"?	„{}“ löschen?
+Dashboard odometer when done	Kilometerstand bei Erledigung
+Time for: {}	Zeit für: {}
+Due: {}!	Fällig: {}!
+Every {}	Alle {}
+every {} month	alle {} Monat
+every {} months	alle {} Monate
+How often?	Wie oft?
+Days	Tage
+Weeks	Wochen
+Months	Monate
+every day	jeden Tag
+every week	jede Woche
+every month	jeden Monat
+every {} days	alle {} Tage
+every {} weeks	alle {} Wochen
+(whichever first)	(was zuerst eintritt)
+{} months	{} Monate
+{} day	{} Tag
+{} days	{} Tage
+App bar	App-Leiste
+Cards	Karten
+Top bar	Obere Leiste
+Bar layout	Leistenlayout
+Buttons (press and hold them on the home screen to change them)	Tasten (auf dem Startbildschirm gedrückt halten, um sie zu ändern)
+Text	Text
+Odometer	Kilometerstand
+Type it once and Crux adds what you drive using GPS	Einmal eingeben, Crux addiert die Strecke per GPS
+Reminds you when the change is due	Erinnert, wenn der Wechsel fällig ist
+On the home screen	Auf dem Startbildschirm
+Maintenance on the home screen	Wartung auf dem Startbildschirm
+Next to the speed you see the closest one (oil or another). Alerts still show up even if you hide it	Neben der Geschwindigkeit steht die nächste Wartung (Öl oder andere). Hinweise kommen trotzdem
+Shown next to the speed: turn on "Speed and service" in Home screen	Erscheint neben der Geschwindigkeit: „Geschwindigkeit und Service“ unter Startbildschirm einschalten
+Oil, filters, insurance and more	Öl, Filter, Versicherung und mehr
+They now have their own section	Jetzt in einem eigenen Bereich
+At startup	Beim Einschalten
+Default launcher	Standard-Launcher
+Speedometer corner	Ecke des Tachometers
+Automatic: top, opposite the navigation button	Automatisch: oben, gegenüber der Navigationstaste
+Top left	Oben links
+Top right	Oben rechts
+Bottom left	Unten links
+Bottom right	Unten rechts
+Speedometer size	Größe des Tachometers
+On short screens it's limited so it doesn't cover the map	Auf flachen Bildschirmen begrenzt, damit die Karte frei bleibt
+Choose an icon	Symbol wählen
+Change the icon	Symbol ändern
+Fuel filter	Kraftstofffilter
+Air conditioning	Klimaanlage
+Car wash	Autowäsche
+Source: {}	Quelle: {}
+Track: {}	Titel: {}
+Album art: {}	Cover: {}
+Notification reader (accessibility): {}	Benachrichtigungsleser (Bedienungshilfe): {}
+ACTIVE	AKTIV
+Last Open Headunit notification: {}	Letzte Benachrichtigung von Open Headunit: {}
+{} s, album art {}, texts {}	{} s, Cover {}, Texte {}
+Open Headunit running: {} · phone on USB in Android Auto mode: {}	Open Headunit läuft: {} · Handy per USB im Android-Auto-Modus: {}
+unknown	unbekannt
+Android Auto connected (for Crux): {}	Android Auto verbunden (für Crux): {}
+Bluetooth app connected: {}	Bluetooth-App verbunden: {}
+Automatic Bluetooth audio: {}	Automatisches Bluetooth-Audio: {}
+not applicable (other brand)	nicht zutreffend (andere Marke)
+Bluetooth music app: {} · open on connect: {}	Bluetooth-Musik-App: {} · beim Verbinden öffnen: {}
+Sound on Bluetooth (estimated): {} · app in front: {}	Ton über Bluetooth (geschätzt): {} · App im Vordergrund: {}
+Activations: {}	Aktivierungen: {}
+Bluetooth events:	Bluetooth-Ereignisse:
+(no events)	(keine Ereignisse)
+no	nein
+connected to the Bluetooth app	mit der Bluetooth-App verbunden
+the Bluetooth app closed	die Bluetooth-App wurde geschlossen
+it restarts too often: pausing for 15 min	startet zu oft neu: 15 min Pause
+enable audio: the phone isn't connected over Bluetooth	Audio aktivieren: das Handy ist nicht per Bluetooth verbunden
+enable audio: the phone is paused	Audio aktivieren: das Handy ist pausiert
+Bluetooth audio mode requested	Bluetooth-Audiomodus angefordert
+enabling audio failed: {}	Audio aktivieren fehlgeschlagen: {}
+the phone started playing	das Handy hat die Wiedergabe gestartet
+check failed: {}	Prüfung fehlgeschlagen: {}
+another source in front: {}	andere Quelle im Vordergrund: {}
+not switched: Crux has just started	nicht gewechselt: Crux wurde gerade gestartet
+not switched: call in progress	nicht gewechselt: Anruf läuft
+not switched: Android Auto has the sound	nicht gewechselt: Android Auto hat den Ton
+the sound is already on Bluetooth	der Ton läuft bereits über Bluetooth
+phone connected over Bluetooth	Handy per Bluetooth verbunden
+BT app not opened: reverse camera in front	BT-App nicht geöffnet: Rückfahrkamera im Vordergrund
+BT app not opened: can't tell which app is in front	BT-App nicht geöffnet: unklar, welche App im Vordergrund ist
+BT app not opened: settings are open	BT-App nicht geöffnet: Einstellungen sind offen
+opened {} to take the sound (then back to {})	{} geöffnet, um den Ton zu übernehmen (danach zurück zu {})
+opened {} to take the sound	{} geöffnet, um den Ton zu übernehmen
+didn't return: the user opened {}	nicht zurückgekehrt: der Nutzer hat {} geöffnet
+Android Auto disconnected	Android Auto wurde getrennt
+Preparing {}…	{} wird vorbereitet…
+Backup	Sicherung
+Save a backup	Sicherung speichern
+Settings, maintenance, odometer and the vehicle photo in one file, on the screen or on a USB drive. Nothing is uploaded to the internet	Einstellungen, Wartungen, Kilometerstand und Fahrzeugfoto in einer Datei, auf dem Bildschirm oder einem USB-Stick. Nichts wird ins Internet hochgeladen
+Restore a backup	Sicherung wiederherstellen
+Get everything back after resetting the screen, or move it to another screen	Hol dir alles zurück, nachdem der Bildschirm zurückgesetzt wurde, oder übertrage es auf einen anderen Bildschirm
+Automatic backup	Automatische Sicherung
+Every time you change something, a backup is updated on the screen and on the connected USB drive	Bei jeder Änderung wird eine Sicherung auf dem Bildschirm und auf dem angeschlossenen USB-Stick aktualisiert
+Screen storage	Speicher des Bildschirms
+USB drive	USB-Stick
+Choose another folder…	Anderen Ordner wählen…
+Where should the backup be saved?	Wo soll die Sicherung gespeichert werden?
+Couldn't open the file picker	Dateiauswahl konnte nicht geöffnet werden
+Couldn't save the backup	Sicherung konnte nicht gespeichert werden
+That storage didn't allow writing the file. Try another one or “Choose another folder…”.	Dieser Speicher ließ das Schreiben der Datei nicht zu. Versuche einen anderen Speicher oder „Anderen Ordner wählen…“.
+Backup saved	Sicherung gespeichert
+Saved to:	Gespeichert in:
+A factory reset of the screen can also erase its storage: keep another backup on a USB drive to be safe.	Beim Zurücksetzen des Bildschirms auf Werkseinstellungen kann auch sein Speicher gelöscht werden: Bewahre zur Sicherheit eine weitere Sicherung auf einem USB-Stick auf.
+Couldn't read the file	Datei konnte nicht gelesen werden
+Looking for backups…	Sicherungen werden gesucht…
+No backup found	Keine Sicherung gefunden
+There are no Crux backups in the screen's storage or on connected USB drives. The file is called “Crux-backup” and ends in .json.	Es gibt keine Crux-Sicherungen im Speicher des Bildschirms oder auf angeschlossenen USB-Sticks. Die Datei heißt „Crux-backup“ und endet auf .json.
+automatic	automatisch
+Browse for the file…	Datei suchen…
+Choose the backup	Sicherung wählen
+Couldn't restore	Wiederherstellung nicht möglich
+This file is not a Crux backup	Diese Datei ist keine Crux-Sicherung
+Backup from	Sicherung vom
+Screen:	Bildschirm:
+Settings saved:	Gespeicherte Einstellungen:
+with the vehicle photo	mit dem Fahrzeugfoto
+All current Crux settings are replaced with the ones in the backup.	Alle aktuellen Crux-Einstellungen werden durch die der Sicherung ersetzt.
+Restore this backup?	Diese Sicherung wiederherstellen?
+Restore	Wiederherstellen
+Backup restored	Sicherung wiederhergestellt
+This backup was made with a newer version of Crux. Update Crux and try again	Diese Sicherung wurde mit einer neueren Version von Crux erstellt. Aktualisiere Crux und versuche es erneut
+Couldn't save the settings	Einstellungen konnten nicht gespeichert werden
+The backup is damaged or incomplete	Die Sicherung ist beschädigt oder unvollständig
+Open an app at startup	App beim Einschalten öffnen
+Crux opens it for a moment when it starts (for example the radio, so it starts playing) and returns home	Crux öffnet sie beim Start kurz (zum Beispiel das Radio, damit es zu spielen beginnt) und kehrt zum Startbildschirm zurück
+Backup to a file (screen or USB)	Sicherung in eine Datei (Bildschirm oder USB)
+on Android 10+ you choose the folder with the file picker	unter Android 10+ wird der Ordner mit der Dateiauswahl gewählt
+Portrait layout	Hochformat-Layout
+Portrait screens (Tesla style)	Bildschirme im Hochformat (Tesla-Stil)
+in use	in Verwendung
+this screen is landscape	dieser Bildschirm ist im Querformat
+Full screen	Vollbild
+Hide the system bar	Systemleiste ausblenden
+Also hides your screen's navigation bar (bottom or side). Swipe from the edge to see it for a moment	Blendet auch die Navigationsleiste des Bildschirms aus (unten oder seitlich). Vom Rand wischen, um sie kurz zu sehen
+Speedometer correction	Tachokorrektur
+Adds or subtracts from the GPS speed so it matches your car's dashboard	Addiert oder subtrahiert etwas zur GPS-Geschwindigkeit, damit sie zum Tacho deines Autos passt
+Go to…	Fahren nach…
+Rerouting…	Route neu berechnen…
+You have arrived at your destination	Sie haben Ihr Ziel erreicht
+Turn on Live map in Settings → Map & weather	Live-Karte unter Einstellungen → Karte & Wetter aktivieren
+Type an address or place	Adresse oder Ort eingeben
+RECENTS	VERLAUF
+Where to?	Wohin?
+Search	Suchen
+Searching…	Suche…
+Couldn't search	Suche fehlgeschlagen
+No results found	Keine Ergebnisse gefunden
+Results	Ergebnisse
+Waiting for GPS signal to calculate the route	Warte auf GPS-Signal zur Routenberechnung
+Calculating route…	Route wird berechnet…
+Couldn't calculate route	Route konnte nicht berechnet werden
+Change destination	Ziel ändern
+Mute voice guidance	Sprachführung stummschalten
+Turn on voice guidance	Sprachführung einschalten
+North up view	Norden oben
+Direction of travel view	In Fahrtrichtung
+Open in another app	In anderer App öffnen
+Stop navigation	Navigation beenden
+Map navigation	Kartennavigation
+Voice on	Sprache ein
+Voice muted	Sprache aus
+On Crux map	Auf der Crux-Karte
+Opens with the map button (Waze, Maps, OsmAnd… or built-in on map)	Öffnet mit der Kartentaste (Waze, Maps, OsmAnd… oder integriert)
+Navigation voice	Navigationsstimme
+Spoken turn-by-turn directions during the trip	Gesprochene Abbiegehinweise während der Fahrt
+★  On Crux map (built-in)	★  Auf Crux-Karte (integriert)
+Coordinates	Koordinaten
+No route found	Keine Route gefunden
+Route recalculated	Route neu berechnet
+Start on {}	Starten auf {}
+Start driving	Fahrt beginnen
+At the roundabout, take exit {} onto {}	Im Kreisverkehr Ausfahrt {} auf {} nehmen
+At the roundabout, take exit {}	Im Kreisverkehr Ausfahrt {} nehmen
+At the roundabout, continue onto {}	Im Kreisverkehr weiter auf {}
+At the roundabout, take the exit	Im Kreisverkehr die Ausfahrt nehmen
+Make a U-turn onto {}	Wenden Sie auf {}
+Make a U-turn	Bitte wenden
+Turn slight right onto {}	Leicht rechts auf {} abbiegen
+Turn slight right	Leicht rechts abbiegen
+Turn right onto {}	Rechts auf {} abbiegen
+Turn right	Rechts abbiegen
+Turn sharp right onto {}	Scharf rechts auf {} abbiegen
+Turn sharp right	Scharf rechts abbiegen
+Turn slight left onto {}	Leicht links auf {} abbiegen
+Turn slight left	Leicht links abbiegen
+Turn left onto {}	Links auf {} abbiegen
+Turn left	Links abbiegen
+Turn sharp left onto {}	Scharf links auf {} abbiegen
+Turn sharp left	Scharf links abbiegen
+Merge onto {}	Einfädeln auf {}
+Take the ramp	Auffahrt nehmen
+Continue on {}	Weiter auf {}
+Go straight	Geradeaus fahren
+In 500 meters	In 500 Metern
+In 150 meters	In 150 Metern
+In 500 feet	In 500 Fuß
+In a quarter mile	In einer Viertelmeile
+In {}	In {}
+Offline · return to route	Offline · zur Route zurückkehren
+Home	Zuhause
+Work	Arbeit
+Tap to save current GPS	Tippen, um aktuelles GPS zu speichern
+Go now	Jetzt los
+Update with current GPS	Mit aktuellem GPS aktualisieren
+Removed	Entfernt
+Waiting for GPS signal to save location	Warte auf GPS-Signal zum Speichern
+Saved as Home	Als Zuhause gespeichert
+Saved as Work	Als Arbeit gespeichert
+Fuel	Tanken
+Health	Gesundheit
+Parking	Parken
+Food	Essen
+FAVORITES	FAVORITEN
+Remove from favorites	Aus Favoriten entfernen
+Add to favorites	Zu Favoriten hinzufügen
+Save as Home	Als Zuhause speichern
+Save as Work	Als Arbeit speichern
+Added to favorites	Zu Favoriten hinzugefügt
+Approximate route (local offline map)	Ungefähre Route (lokale Offline-Karte)
+Saved route (offline)	Gespeicherte Route (offline)
+Recalculate route	Route neu berechnen
+saved route	gespeicherte Route
+offline · approximate	offline · ungefähr
+approximate	ungefähr
+Internet is required for long routes or without a local map	Internet für lange Routen oder ohne lokale Karte nötig
+Local map	Lokale Karte
+Town	Ort
+Neighborhood	Viertel
+Street	Straße
+Gas station	Tankstelle
+Clinic	Klinik
+Pharmacy	Apotheke
+Restaurant	Restaurant
+Cafe	Café
+Supermarket	Supermarkt
+Airport	Flughafen
+Station	Bahnhof
+Place	Ort
+with traffic	mit Verkehr
+Live traffic enabled	Live-Verkehr aktiviert
+Live traffic	Live-Verkehr
+Shows road congestion on the map and avoids jams (uses free TomTom key)	Zeigt Staus auf der Karte und umfährt sie (kostenloser TomTom-Schlüssel)
+Free TomTom key	Kostenloser TomTom-Schlüssel
+For live traffic layers and traffic-aware routes (free sign-up at developer.tomtom.com)	Für Live-Verkehr und Stauerkennung (kostenlos auf developer.tomtom.com)
+Free TomTom API key	Kostenloser TomTom-API-Schlüssel
+Custom traffic layer (advanced)	Eigene Verkehrsebene (erweitert)
+Transparent traffic tile URL with {z}/{x}/{y}	Transparente Verkehrs-Kachel-URL mit {z}/{x}/{y}
+Traffic layer URL {z}/{x}/{y} (empty = automatic)	Verkehrsebene-URL {z}/{x}/{y} (leer = automatisch)
+OSRM routing server (advanced)	OSRM-Routingserver (erweitert)
+Custom OSRM-compatible URL (empty = automatic)	Eigene OSRM-URL (leer = automatisch)
+OSRM server URL (empty = automatic)	OSRM-Server-URL (leer = automatisch)
+TLS compatibility for routing	TLS-Kompatibilität für Routing
+For older head units where HTTPS routing or search fails	Für ältere Geräte, bei denen HTTPS-Routing oder Suche fehlschlägt
+Showing arrival time	Ankunftszeit wird angezeigt
+Showing remaining time	Verbleibende Zeit wird angezeigt
+Speed camera	Blitzer
+Navigate Home	Nach Hause navigieren
+Navigate Work	Zur Arbeit navigieren
+Volume	Lautstärke
+Set up “{}” first in Navigation	Richten Sie zuerst „{}“ in der Navigation ein
+Audio unavailable	Audio nicht verfügbar
+Media volume	Medienlautstärke
+Muted	Stumm
+Unmute	Ton einschalten
+Mute	Stummschalten
+Trip distance	Fahrstrecke
+Driving time	Fahrzeit
+Average speed	Durchschnittsgeschwindigkeit
+Top speed	Höchstgeschwindigkeit
+Total distance	Gesamtstrecke
+Trip computer	Bordcomputer
+GPS trip distance, driving time, and speeds	GPS-Fahrstrecke, Fahrzeit und Geschwindigkeiten
+Trip	Fahrt
+Reset trip	Fahrt zurücksetzen
+Trip reset	Fahrt zurückgesetzt
+STOPS	ZWISCHENSTOPPS
++ Add stop along route	+ Zwischenstopp hinzufügen
+Stop mode active: pick a stop	Stopp-Modus aktiv: Ziel wählen
+Search stop along route	Zwischenstopp suchen
+Add stop along route	Zwischenstopp hinzufügen
+Choose final destination	Endziel wählen
+Parked car	Geparktes Auto
+Saved at	Gespeichert um
+Add as stop	Als Stopp hinzufügen
+Stop added	Stopp hinzugefügt
+Pick a stop	Stopp wählen
+Choose route	Route wählen
+Route	Route
+Fastest	Schnellste
+incident	Vorfall
+incidents	Vorfälle
+incident on route	Vorfall auf der Route
+incidents on route	Vorfälle auf der Route
+Route incidents	Vorfälle auf Route
+Sun	Sonne
+Auto: fixed schedule. Sun: sunrise/sunset from GPS. System: follows headlights or display theme	Auto: feste Zeiten. Sonne: Sonnenstand per GPS. System: Scheinwerfer/Theme
+Sunrise	Sonnenaufgang
+Sunset	Sonnenuntergang
+No GPS fix yet (using fixed hours until signal)	Noch kein GPS (feste Zeiten bis zum Signal)
+Today's solar schedule	Heutiger Sonnenstand
+Map card	Karten-Widget
+When hidden, next turn appears in top bar and other cards expand	Ausgeblendet erscheint der nächste Abbiegepfeil oben und andere Karten wachsen
+Navigation & alerts	Navigation & Warnungen
+Avoid tolls	Maut vermeiden
+Try to avoid toll roads when routing	Versucht Mautstraßen beim Routing zu meiden
+Avoid highways	Autobahnen vermeiden
+Try to avoid motorways or freeways	Versucht Autobahnen zu meiden
+Alternative routes	Alternativrouten
+Show 2 or 3 route options before starting	Zeigt vor Start 2 oder 3 Routenoptionen an
+Show estimated arrival clock time instead of remaining duration	Zeigt geschätzte Ankunftszeit statt Restdauer
+Check closures or accidents once when routing (TomTom)	Prüft Sperrungen und Unfälle beim Routing (TomTom)
+Speed limit & alert	Tempolimit & Warnung
+Show speed limit sign on the map and alert when exceeding it	Zeigt Tempolimit auf der Karte und warnt bei Überschreitung
+Overspeed threshold	Toleranzschwelle
+Margin above speed limit before triggering alert	Puffer über dem Limit vor Auslösung des Alarms
+Speeding alert sound	Warnton bei Tempolimit
+Play a beep when exceeding the threshold	Piepton abspielen, wenn Schwelle überschritten wird
+Offline speed camera alerts	Offline-Blitzerwarnungen
+Alert when approaching speed cameras in the local .map file	Warnt vor Blitzern aus der lokalen .map-Datei
+Road closed	Straße gesperrt
+Lane closed	Spur gesperrt
+Accident	Unfall
+Roadworks	Baustelle
+Stopped traffic	Stehender Verkehr
+Road incident	Verkehrsstörung
+Speed camera ahead	Blitzer voraus
+Afnon (Islamic)	Afnon (Islamisch)
+Afnon (Islamic Dashboard)	Afnon (Islamisches Panel)
+Afnon (Emerald)	Afnon (Smaragd)
+Afnon Gold	Afnon Gold
+Emerald	Smaragd
+Countdown in top bar or card, calculation, Qibla, and Quran Radio	Countdown in Leiste/Karte, Berechnung, Qibla und Koran-Radio
+Top bar only	Nur obere Leiste
+Hijri date in top bar	Hijri-Datum in oberer Leiste
+Hijri date adjustment	Hijri-Datumskorrektur
+-2 days	-2 Tage
+-1 day	-1 Tag
+0 (Standard)	0 (Standard)
++1 day	+1 Tag
++2 days	+2 Tage
+Ramadan & Jumu'ah badges	Ramadan- & Freitags-Hinweise
+Calculation method	Berechnungsmethode
+100% offline astronomical calculation	100% Offline-Astronomieberechnung
+Muslim World League (MWL)	Islamische Weltliga (MWL)
+ISNA (North America)	ISNA (Nordamerika)
+Egyptian General Authority	Ägyptische Behörde
+Umm al-Qura (Makkah)	Umm al-Qura (Mekka)
+Karachi (Univ. of Islamic Sciences)	Karatschi (Univ. Islamischer Wiss.)
+Gulf / UAE / Qatar	Golf / VAE / Katar
+Tehran	Teheran
+Standard	Standard
+Tone	Ton
+Voice	Sprache
+Minutes before each prayer	Minuten vor jedem Gebet
+Traveler mode (Qasr > 80 km)	Reisemodus (Qasr > 80 km)
+Travel prayer (Du'a al-Safar)	Reisegebet (Du'a al-Safar)
+Prayer · GPS…	Gebet · GPS…
+Waiting for GPS signal	Warte auf GPS-Signal
+N	N
+NE	NO
+E	O
+SE	SO
+S	S
+SW	SW
+W	W
+NW	NW
+Companion	Begleiter
+Faith Companion	Glaubensbegleiter
+Schedule & Compass	Zeiten & Kompass
+Schedule & compass	Zeiten & Kompass
+Devotional Radio	Andachtsradio
+Nearest Worship	Nächstes Gotteshaus
+Nearest Place of Worship	Nächstes Gotteshaus
+Worship	Gotteshaus
+Crux · Auto Head Unit UI	Crux · Autoradio-Oberfläche
+Free and open source. A new life for Android car head units.	Kostenlos und Open Source. Ein neues Leben für Android-Autoradios.
+Based on StradaOS	Basierend auf StradaOS
+Upstream project by lordnordic-debug (GPL-3.0)	Basisprojekt von lordnordic-debug (GPL-3.0)
+StradaOS by lordnordic-debug (GPL-3.0)	StradaOS von lordnordic-debug (GPL-3.0)
+Crux builds on StradaOS by lordnordic-debug, licensed under GNU GPL-3.0.	Crux basiert auf StradaOS von lordnordic-debug (GNU GPL-3.0).
+Upstream	Basisprojekt
+Head unit Android version	Android-Version des Radios
+Technical log to send to the developer (saved in English).	Technisches Protokoll für den Entwickler (auf Englisch gespeichert).
+Exit Crux	Crux verlassen
+Also notify about GitHub releases	Auch über GitHub-Releases benachrichtigen
+Optional: GitHub downloads do not go through store review	Optional: GitHub-Downloads durchlaufen keine Store-Prüfung
+You installed Crux from {}. If you turn this on, Crux will check releases at github.com/{} once a day and offer to download them directly.\n\nThose downloads bypass store review and may be available earlier than the store.	Du hast Crux über {} installiert. Wenn aktiviert, prüft Crux einmal täglich github.com/{} auf neue Versionen und bietet den direkten Download an.\n\nDiese Downloads umgehen die Store-Prüfung und sind oft früher verfügbar.
+Enable	Aktivieren
+Star on GitHub	Auf GitHub mit Stern markieren
+Help more drivers discover Crux	Hilf anderen Fahrern, Crux zu entdecken
+Star on GitHub ⭐	Stern auf GitHub ⭐
+Open the repository and tap Star. Thank you!	Öffne das Repository und tippe auf Star. Danke!
+Report a bug or suggest a feature	Fehler melden oder Funktion vorschlagen
+Open a GitHub issue (attach diagnostics)	GitHub-Issue öffnen (Diagnose anhängen)
+Report an issue	Problem melden
+Share your head unit model and Android version. You can attach the CruxDiag folder (System → Export diagnostics).	Nenne dein Radiomodell und die Android-Version. Hänge den Ordner CruxDiag an (System → Diagnose exportieren).
+Asia	Asien
+empty index	leerer Index
+offline, retrying…	offline, neuer Versuch…
+file is incomplete	Datei unvollständig
+could not save file	Datei konnte nicht gespeichert werden
+not enough storage space	nicht genug Speicherplatz
+download interrupted	Download unterbrochen
+Prayer/devotion schedules, sacred calendars, direction compass, travel prayer, and live radio	Gebets-/Andachtszeiten, heilige Kalender, Kompass, Reisegebet und Live-Radio
+Companion settings	Begleiter-Einstellungen
+Countdown placement, calculation options, compass, and radio	Countdown-Position, Berechnung, Kompass und Radio
+Active tradition	Aktive Tradition
+Schedule countdown	Zeit-Countdown
+Show in the top bar, on the home card, or both	In der oberen Leiste, auf der Startkarte oder beidem anzeigen
+Top bar and home card	Obere Leiste und Startkarte
+Home card only	Nur Startkarte
+Travel prayer on departure	Reisegebet bei Abfahrt
+Announces the travel prayer when driving faster than 15 km/h	Kündigt das Reisegebet über 15 km/h an
+Displays the Islamic calendar beside the date	Zeigt den islamischen Kalender neben dem Datum
+Match your local lunar sighting	An lokale Mondsichtung anpassen
+Shows Iftar/Suhoor during Ramadan and Friday reminder	Zeigt Iftar/Suhur im Ramadan und Freitags-Erinnerung
+Prayer calculation & alerts	Gebetsberechnung & Alarme
+Asr juristic school	Asr-Rechtsschule
+Alert at prayer time	Benachrichtigung zur Gebetszeit
+Briefly ducks music for the chime or voice	Senkt Musik kurz für Ton oder Sprache ab
+Advance reminder	Vorab-Erinnerung
+Travel (Safar)	Reise (Safar)
+Detects long routes or distance from Home	Erkennt lange Strecken oder Entfernung von Zuhause
+Active	Aktiv
+Tools	Werkzeuge
+Daily schedule	Tagesplan
+View times and direction to {}	Zeiten und Richtung nach {} anzeigen
+View daily schedule and sacred calendar	Tagesplan und heiligen Kalender anzeigen
+Sacred text, translation, and voice playback	Heiliger Text, Übersetzung und Sprachausgabe
+{} live devotional stations	{} Live-Andachtssender
+Offline (.map) or online search	Offline- (.map) oder Online-Suche
+Islam	Islam
+Christianity	Christentum
+Judaism	Judentum
+Hinduism	Hinduismus
+Sikhism	Sikhismus
+Christian Radio	Christliches Radio
+Jewish Radio	Jüdisches Radio
+Gurbani Radio	Gurbani-Radio
+Prayer	Gebet
+Tap for details	Für Details tippen
+Waiting for GPS signal to calculate local times.	Warte auf GPS-Signal zur Berechnung der Ortszeiten.
+Arrow points relative to the vehicle heading	Pfeil zeigt relativ zur Fahrtrichtung des Fahrzeugs
+Arrow points relative to North (drive to calibrate heading)	Pfeil zeigt relativ nach Norden (kurz fahren zum Kalibrieren)
+Listen (Voice)	Anhören (Sprache)
+Kaaba	Kaaba
+Church	Kirche
+Synagogue	Synagoge
+Temple	Tempel
+Gurdwara	Gurdwara
+Nearest Church	Nächste Kirche
+Nearest Synagogue	Nächste Synagoge
+Nearest Temple	Nächster Tempel
+Nearest Gurdwara	Nächstes Gurdwara
+Nearest {}	Nächstes: {}
+Sunday Worship	Sonntagsgottesdienst
+Devotion · GPS…	Andacht · GPS…
+Morning Prayer	Morgengebet
+Midday Prayer	Mittagsgebet
+Evening Vespers	Abendvesper
+Night Compline	Komplet
+Traveler's Safe Driving Prayer	Reisegebet für sichere Fahrt
+Christmas Day	Weihnachten
+Easter Sunday	Ostersonntag
+Good Friday	Karfreitag
+Lent	Fastenzeit
+Advent	Advent
+Mizrach (Jerusalem)	Mizrach (Jerusalem)
+Jerusalem	Jerusalem
+Wayfarer's Prayer (Tefilat HaDerech)	Reisegebet (Tefilat HaDerech)
+Zmanim · GPS…	Smanim · GPS…
+Shabbat	Schabbat
+Safe Journey Mantra (Shubh Yatra)	Reise-Mantra (Shubh Yatra)
+Panchang · GPS…	Panchang · GPS…
+Travel Prayer (Ardas Shabad)	Reisegebet (Ardas Shabad)
+Nitnem · GPS…	Nitnem · GPS…
+Stop	Stopp
+Safar	Safar
+Quran	Koran
+Masjid	Moschee
+Nearest Masjid	Nächste Moschee
+Iftar	Iftar
+Suhoor	Suhur
+Qasr	Qasr
+Travel (Qasr)	Reise (Qasr)
+Prayer time	Gebetszeit
+in %d min	in %d Min.
+Quran Radio	Koran-Radio
+Qibla	Qibla
+Qibla direction	Qibla-Richtung
+Distance to Kaaba	Entfernung zur Kaaba
+Connecting…	Verbinden…
+LIVE	LIVE
+Paused	Pausiert
+2 rak'ahs (Qasr)	2 Rak'ah (Qasr)
+3 rak'ahs	3 Rak'ah
+2 rak'ahs	2 Rak'ah
+Ramadan	Ramadan
+Jumu'ah	Freitag (Dschumua)
+Day of Arafah	Tag von Arafah
+White Days	Weiße Tage
+Eid al-Fitr	Eid al-Fitr
+Eid al-Adha	Eid al-Adha
+Ashura	Aschura
+Tefilah	Tefila
+Yatra	Yatra
+Bhajans	Bhajans
+Ardas	Ardas
+Gurbani	Gurbani
+Panchang	Panchang
+Nitnem	Nitnem
+Safar active (>80 km): Dhuhr + Asr and Maghrib + Isha may be combined (Jam').	Safar aktiv (>80 km): Dhuhr + Asr und Maghrib + Isha können zusammengelegt werden (Jam').
+Christmastide	Weihnachtszeit
+Epiphany	Epiphanias
+Palm Sunday	Palmsonntag
+Eastertide	Osterzeit
+Pentecost	Pfingsten
+Ordinary Time	Jahreskreis
+Rosh Hashanah	Rosch Haschana
+Yom Kippur	Jom Kippur
+Hanukkah	Chanukka
+Passover	Pessach
+Ekadashi	Ekadashi
+Purnima	Purnima
+Amavasya	Amavasya
+Rahu Kaal	Rahu Kaal
+Daily window	Tagesfenster
+Tithi	Tithi
+Shukla Paksha	Shukla Paksha
+Krishna Paksha	Krishna Paksha
+Vaisakhi	Vaisakhi
+Erev Shabbat	Erew Schabbat
+Sukkot	Sukkot
+Purim	Purim
+Alot HaShachar	Alot HaSchachar
+Netz HaHamah (Sunrise)	Netz HaChama (Sonnenaufgang)
+Sof Zman Shema	Sof Sman Schema
+Chatzot	Chazot (Mittag)
+Mincha Gedolah	Mincha Gedola
+Plag HaMincha	Plag HaMincha
+Candle Lighting	Kerzenzünden
+Shkiah (Sunset)	Schkia (Sonnenuntergang)
+Havdalah (Tzeit)	Hawdala (Zet)
+Tzeit HaKochavim	Zet HaKochawim
+Brahma Muhurta	Brahma Muhurta
+Suryodaya (Sunrise)	Suryodaya (Sonnenaufgang)
+Abhijit Muhurta	Abhijit Muhurta
+Sandhya (Sunset)	Sandhya (Sonnenuntergang)
+Amrit Vela	Amrit Vela
+Sunrise (Asa Di Var)	Sonnenaufgang (Asa Di Var)
+Rehras Sahib	Rehras Sahib
+Kirtan Sohila	Kirtan Sohila
+The Lord will watch over your coming and going both now and forevermore.	Der Herr behüte deinen Ausgang und Eingang von nun an bis in Ewigkeit.
+Heavenly Father, grant me wisdom, alertness, and patience on the road. Watch over every passenger and fellow traveler, and bring us safely to our destination. Amen.	Himmlischer Vater, schenke mir Weisheit, Wachsamkeit und Geduld unterwegs. Behüte jeden Mitfahrer und bringe uns sicher ans Ziel. Amen.
+Travel prayer	Reisegebet
+Nearest	Nächste
+Saved: Map navigation	Gespeichert: Kartennavigation
+Removed from favorites	Aus Favoriten entfernt
+Show remaining time	Verbleibende Zeit anzeigen
+Show arrival time	Ankunftszeit anzeigen
+Afnon: emerald night. Auto: fixed hours. Sun: sunrise/sunset from GPS. System: headlights or display	Afnon: Smaragdnacht. Auto: feste Zeiten. Sonne: GPS. System: Scheinwerfer/Display
+Hospital	Krankenhaus
+Hotel	Hotel
+Saved to:\n{}\n\nCopy the StradaDiag folder to a USB drive and attach it to an issue in the Crux repository on GitHub.	Gespeichert unter:\n{}\n\nKopiere den Ordner StradaDiag auf einen USB-Stick und hänge ihn an ein „Issue“ im Crux-Repository auf GitHub an.
+Tell us your screen model and its Android version. You can attach the StradaDiag folder (System → Export diagnostics).	Nenne dein Bildschirmmodell und seine Android-Version. Du kannst den Ordner StradaDiag anhängen (System → Diagnose exportieren).
+Technical log to send to the developer (it is kept in Spanish).	Technisches Protokoll für den Entwickler (wird auf Spanisch gespeichert).
+Layout	Layout
+Screen layout	Bildschirm-Layout
+Automatic: based on the screen's shape. Choose Vertical if your screen is vertical and looks small in the middle	Automatisch: je nach Form des Bildschirms. Wähle Hochformat, wenn dein Bildschirm hochkant ist und klein in der Mitte erscheint
+Horizontal	Querformat
+Vertical	Hochformat
+you can choose it in Settings → Home screen → Layout	wählbar unter Einstellungen → Startbildschirm → Layout
+Usable screen area:	Nutzbare Bildschirmfläche:
+Schedule	Zeitplan
+Sunrise and sunset: calculated with GPS, no internet	Sonnenauf- und -untergang: per GPS berechnet, ohne Internet
+Fixed hours	Feste Zeiten
+Sunrise and sunset	Sonnenauf- und -untergang
+dark from sunset to sunrise	dunkel von Sonnenuntergang bis Sonnenaufgang
+Waiting for GPS location	Warte auf GPS-Standort
+Uses the fixed hours in the meantime	Bis dahin gelten die festen Zeiten
+Order	Sortierung
+Recently used	Zuletzt verwendet
+Recently installed	Zuletzt installiert
+Manual	Manuell
+App order	App-Reihenfolge
+Long-press an app and choose “Move” to change its place	Halte eine App gedrückt und wähle „Verschieben“, um ihren Platz zu ändern
+Move	Verschieben
+Tap the spot where you want to put “{}”	Tippe auf die Stelle, an die „{}“ soll
+Idle screen	Ruhebildschirm
+If you don't touch the screen for a while, it turns black with the time, date and speed. One tap brings it back	Wenn du den Bildschirm eine Weile nicht berührst, wird er schwarz mit Uhrzeit, Datum und Geschwindigkeit. Ein Tippen beendet ihn
+1 minute	1 Minute
+{} minutes	{} Minuten
+After	Nach
+Time without touching the screen	Zeit ohne Berührung
+With the speedometer style you prefer	Im Tacho-Stil deiner Wahl
+No speed	Ohne Geschwindigkeit
+Text color	Schriftfarbe
+White	Weiß
+Soft gray	Sanftes Grau
+Amber	Bernstein
+Preview now	Jetzt ansehen
+Tap the screen to go back	Tippe auf den Bildschirm, um zurückzukehren
+Stopover	Zwischenstopp
+Personalization	Personalisierung
+Change the look of the home screen with one tap. You can still fine-tune every detail in the other sections.	Ändere das Aussehen des Startbildschirms mit einem Tippen. Jedes Detail lässt sich weiter in den anderen Bereichen anpassen.
+Free themes	Kostenlose Designs
+Premium themes	Premium-Designs
+Coming soon	Demnächst
+Exclusive themes for those who support Crux with a donation. Every feature stays free.	Exklusive Designs für alle, die Crux mit einer Spende unterstützen. Alle Funktionen bleiben kostenlos.
+In use	Aktiv
+Theme applied:	Design angewendet:
+Classic	Klassisch
+Music on the left	Musik links
+Wide map	Große Karte
+Minimal	Minimal
+Vehicle on the left, map in the middle and music on the right	Fahrzeug links, Karte in der Mitte und Musik rechts
+Map on top; below, vehicle on the left and music on the right	Karte oben; darunter Fahrzeug links und Musik rechts
+Music on the left, map in the middle and vehicle on the right	Musik links, Karte in der Mitte und Fahrzeug rechts
+Map on top; below, music on the left and vehicle on the right	Karte oben; darunter Musik links und Fahrzeug rechts
+No vehicle card: wider map, speedometer bottom left and music on the right	Ohne Fahrzeugkarte: breitere Karte, Tacho unten links und Musik rechts
+No vehicle card: taller map with the speedometer bottom left and full-width music	Ohne Fahrzeugkarte: höhere Karte mit dem Tacho unten links und Musik über die ganze Breite
+Music on the left, speedometer bottom right, connection panel folded and compact bar	Musik links, Tacho unten rechts, Verbindungsleiste eingeklappt und kompakte Leiste
+Almost full map: speedometer bottom right, connection panel folded, full-width music and compact bar	Fast ganze Karte: Tacho unten rechts, Verbindungsleiste eingeklappt, Musik über die ganze Breite und kompakte Leiste
+Each theme adapts on its own to the screen orientation.	Jedes Design passt sich selbst an die Ausrichtung des Bildschirms an.
+Premium theme	Premium-Design
+Aurora in use	Aurora aktiv
+The theme lays out the home screen. The cards, bar and speedometer here are used again when you remove it in Personalization.	Das Design ordnet den Startbildschirm an. Karten, Leiste und Tacho von hier werden wieder genutzt, wenn du es unter Personalisierung entfernst.
+Premium theme removed	Premium-Design entfernt
+Premium	Premium
+Background with a soft, grainy color arc, translucent cards, a big clock with music, vehicle and weather on top, a full-width map and a pill-shaped bar. The «Map only» button enlarges the map.	Hintergrund mit weichem, körnigem Farbbogen, durchscheinende Karten, große Uhr mit Musik, Fahrzeug und Wetter oben, Karte über die ganze Breite und eine Pillen-Leiste. Die Taste «Nur Karte» vergrößert die Karte.
+Follows the light or dark mode from Appearance.	Folgt dem hellen oder dunklen Modus aus Darstellung.
+Remove the premium theme	Premium-Design entfernen
+Apply	Anwenden
+Test version: can be applied without a code.	Testversion: ohne Code anwendbar.
+Coming soon with a donation. All features stay free.	Bald mit einer Spende erhältlich. Alle Funktionen bleiben kostenlos.
+Cobalt	Kobalt
+Night blue in three columns: the map fades into the player with a round cover, and your vehicle shows the speedometer on top, its photo in the middle and maintenance below. The temperature sits above the map.	Nachtblau in drei Spalten: Die Karte blendet zum Player mit rundem Cover aus, dein Fahrzeug zeigt oben den Tacho, in der Mitte sein Foto und unten die Wartung. Die Temperatur steht über der Karte.
+Free	Kostenlos
+Free for everyone. Upcoming premium themes will be unlocked with a donation.	Für alle kostenlos. Die nächsten Premium-Designs werden mit einer Spende freigeschaltet.
+Screen brightness	Bildschirmhelligkeit
+Sunrise and sunset: calculated with GPS, no internet. Brightness: for screens that dim when you turn on the lights	Sonnenauf- und -untergang: per GPS berechnet, ohne Internet. Helligkeit: für Bildschirme, die beim Einschalten des Lichts dunkler werden
+Current brightness	Aktuelle Helligkeit
+Turn the car lights on and off to see how much it changes	Schalte das Licht am Auto ein und aus, um zu sehen, wie stark sie sich ändert
+Dark when brightness is below	Dunkel bei Helligkeit unter
+Pick a level between your daytime and nighttime brightness	Wähle einen Wert zwischen der Helligkeit am Tag und in der Nacht
+This screen doesn't report its brightness	Dieser Bildschirm meldet seine Helligkeit nicht
+Gulf countries	Golfstaaten
+Northern Ireland	Nordirland
+Canary Islands	Kanarische Inseln
+Time in Crux: {}	Zeit in Crux: {}
+Last time from Bluetooth: {}	Letzte Zeit über Bluetooth: {}
+Charcoal background (pearl in light mode) with a diagonal beam of light. On the left, the speedometer and a top-down car that turns its headlights on at night; in the center, the map blended into the background; on the right, the hourly weather and your upcoming maintenance, with the player and the app bar below.	Anthrazitfarbener Hintergrund (perlweiß im hellen Modus) mit einem diagonalen Lichtstrahl. Links der Tacho und ein Auto von oben, das nachts die Scheinwerfer einschaltet; in der Mitte die Karte, in den Hintergrund eingebettet; rechts das Wetter nach Stunden und deine nächsten Wartungen, darunter der Player und die App-Leiste.
+Car color	Autofarbe
+The car in the Faro theme, seen from above. You can also change it by long-pressing the car.	Das Auto im Faro-Design, von oben gesehen. Lässt sich auch durch langes Drücken auf das Auto ändern.
+Map intensity	Kartenintensität
+How visible the map is over the background. Auto makes it stronger on the simple screens of car radios and softer on high-end screens. Turn it up if it's hard to see in the sun.	Wie deutlich die Karte über dem Hintergrund zu sehen ist. Auto macht sie auf einfachen Autoradio-Bildschirmen kräftiger und auf hochwertigen Bildschirmen dezenter. Erhöhe sie, wenn sie in der Sonne schlecht zu sehen ist.
+Black	Schwarz
+No maintenance scheduled	Keine Wartung geplant
+Tap to add one	Tippe, um eine hinzuzufügen
+Navigate	Navigieren
+Music playing	Musik läuft
+Tap to see the song	Tippe, um den Titel zu sehen
+See the song from your apps	Titel deiner Apps anzeigen
+To show the song, artist and cover from Spotify, YouTube Music and other apps, Crux needs “Notification access”. It only uses it to read what's playing: nothing is stored or sent.	Um Titel, Interpret und Cover von Spotify, YouTube Music und anderen Apps zu zeigen, braucht Crux den „Zugriff auf Benachrichtigungen“. Er dient nur zum Lesen, was gerade läuft: Es wird nichts gespeichert oder gesendet.
+Don't show again	Nicht mehr anzeigen
+This screen doesn't have the “Notification access” setting. You can turn it on once from a computer with ADB:	Dieser Bildschirm hat die Einstellung „Zugriff auf Benachrichtigungen“ nicht. Du kannst sie einmalig von einem Computer mit ADB aktivieren:
+Spotify, YouTube Music and other apps on the screen (notification access)	Spotify, YouTube Music und andere Apps des Bildschirms (Zugriff auf Benachrichtigungen)
+Delay before switching to dark	Verzögerung bis Dunkel
+How long the change (lights on, low brightness…) must last before going dark	Wie lange die Änderung (Licht an, geringe Helligkeit …) anhalten muss, bevor es dunkel wird
+Delay before switching to light	Verzögerung bis Hell
+Useful if, when you turn off the car at night, the lights go off and the screen suddenly turns light	Nützlich, wenn beim Abstellen des Autos nachts das Licht ausgeht und der Bildschirm plötzlich hell wird
+No delay	Keine Verzögerung
+Head unit brand	Marke des Autoradios
+Generic	Generisch
+Detected:	Erkannt:
+No brand with its own features was detected	Keine Marke mit eigenen Funktionen erkannt
+Car data	Fahrzeugdaten
+Current reading	Aktueller Wert
+com.syu.ms service:	Dienst com.syu.ms:
+no CAN box	ohne CAN-Box
+Waiting for data	Warte auf Daten
+Car lights	Fahrzeuglicht
+No data	Keine Daten
+not connected	nicht verbunden
+connecting	verbinde
+connected	verbunden
+disconnected	getrennt
+com.syu.ms not found	com.syu.ms nicht gefunden
+com.syu.ms didn't respond	com.syu.ms hat nicht geantwortet
+com.syu.ms restarted	com.syu.ms wurde neu gestartet
+Theme by the lights, battery and outside temperature	Design nach Fahrlicht, Batterie und Außentemperatur
+FYT head units (com.syu.ms)	FYT-Autoradios (com.syu.ms)
+lights detected	Licht erkannt
+Auto: by schedule. System: follows the car's lights (FYT head unit)	Auto: nach Uhrzeit. System: folgt dem Fahrlicht (FYT-Autoradio)
+Delay theme changes	Verzögerung beim Designwechsel
+Avoids sudden changes, e.g. when turning off the car at night	Verhindert plötzliche Wechsel, z. B. beim Abstellen des Autos nachts
+To follow them, choose Appearance → Theme → Mode → System	Dazu Darstellung → Design → Modus → System wählen
+Choose which car data appears at the top, next to Wi-Fi	Wähle, welche Fahrzeugdaten oben neben dem WLAN erscheinen
+Battery voltage	Batteriespannung
+Measured by the head unit; doesn't need the CAN box	Vom Autoradio gemessen; keine CAN-Box nötig
+Outside temperature	Außentemperatur
+From the car's sensor; needs the CAN box	Vom Fahrzeugsensor; CAN-Box nötig
+FYT screen detected: choose it in Your vehicle → Head unit	FYT-Autoradio erkannt: wähle es unter Dein Fahrzeug → Autoradio
+this screen doesn't report the lights	dieses Autoradio meldet das Fahrlicht nicht
+OBD-II scanner	OBD-II-Scanner
+Turn on the engine monitor in “OBD-II scanner”	Schalte den Motormonitor unter „OBD-II-Scanner“ ein
+Engine monitor	Motormonitor
+It's off: turn it on to connect the scanner	Er ist aus: Schalte ihn ein, um den Scanner zu verbinden
+Status	Status
+Open the vehicle panel	Fahrzeugpanel öffnen
+Gauges, alerts and codes on top of your theme	Anzeigen, Warnungen und Codes über deinem Design
+Diagnostics	Diagnose
+What Crux watches and when it speaks up	Was Crux überwacht und wann es per Sprache warnt
+All normal	Alles normal
+What they mean and what to do; clear them with the engine off	Was sie bedeuten und was zu tun ist; bei ausgeschaltetem Motor löschen
+Every value your car provides, with charts	Jeder Wert, den dein Auto liefert, mit Diagrammen
+More	Mehr
+Optional: explains codes for your specific car	Optional: erklärt die Codes für dein Auto
+Engine, protocol, panel and full scan	Motor, Protokoll, Panel und Komplettscan
+Paired Bluetooth, Wi-Fi (IP and port) or a simulated car for testing	Gekoppeltes Bluetooth, WLAN (IP und Port) oder ein simuliertes Auto zum Testen
+Pair the scanner without leaving Crux (PIN 1234 or 0000)	Koppele den Scanner, ohne Crux zu verlassen (PIN 1234 oder 0000)
+Reconnect	Neu verbinden
+Connect when Crux starts	Beim Start von Crux verbinden
+Alerts work even while you're in another app (with a persistent notification)	Warnungen funktionieren auch in anderen Apps (mit einer dauerhaften Benachrichtigung)
+How to connect the scanner	So verbindest du den Scanner
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. Bluetooth: pair it with PIN 1234 or 0000. Wi-Fi: connect the head unit to the scanner's network and enter its IP and port (almost always 192.168.0.10:35000).\n3. Choose it above in “Scanner”.	1. Stecke den ELM327-Scanner in die OBD-Buchse (unter dem Lenkrad) und schalte die Zündung ein.\n2. Bluetooth: koppele ihn mit PIN 1234 oder 0000. WLAN: verbinde das Autoradio mit dem Netz des Scanners und gib IP und Port ein (fast immer 192.168.0.10:35000).\n3. Wähle ihn oben unter „Scanner“.
+What the scanner replied (to report a problem)	Was der Scanner geantwortet hat (um ein Problem zu melden)
+All normal for now	Vorerst alles normal
+Alert	Alarm
+Warning	Warnung
+Notices	Hinweise
+Speaks even while you're in Waze or playing music	Spricht auch in Waze oder bei Musik
+Open the panel on a serious alert	Panel bei ernstem Alarm öffnen
+For example, the engine very hot or the battery not charging	Zum Beispiel sehr heißer Motor oder Batterie, die nicht lädt
+More than 4 °C per minute with the engine warm	Mehr als 4 °C pro Minute bei warmem Motor
+When each value alerts	Wann jeder Wert warnt
+Codes stored in the car	Im Auto gespeicherte Codes
+The car has no stored codes	Das Auto hat keine gespeicherten Codes
+Checked when connecting and every 30 seconds	Werden beim Verbinden und alle 30 Sekunden geprüft
+Check engine light on	Motorkontrollleuchte an
+The engine computer confirmed a fault	Das Motorsteuergerät hat einen Fehler bestätigt
+With the engine off and the ignition on. Write the codes down first: it can't be undone	Bei ausgeschaltetem Motor und eingeschalteter Zündung. Notiere die Codes vorher: Das lässt sich nicht rückgängig machen
+Connect the scanner to see the data	Verbinde den Scanner, um die Daten zu sehen
+Charts	Diagramme
+Up to 3 values at a time, from 1 to 30 minutes	Bis zu 3 Werte gleichzeitig, von 1 bis 30 Minuten
+Your own: each request is billed by your provider	Dein eigener: Jede Anfrage rechnet dein Anbieter ab
+Privacy	Datenschutz
+What is sent	Was gesendet wird
+Only the code, the vehicle you enter and the engine data at that moment; never your location. Answers are saved on the head unit	Nur der Code, das Fahrzeug, das du einträgst, und die Motordaten dieses Moments; nie dein Standort. Die Antworten werden auf dem Autoradio gespeichert
+Your vehicle (for the AI)	Dein Fahrzeug (für die KI)
+Make, model, year, engine and transmission	Marke, Modell, Jahr, Motor und Getriebe
+Uniquely identifies your car. Off by default	Identifiziert dein Auto eindeutig. Standardmäßig aus
+Test	Testen
+Asks about a sample code	Fragt nach einem Beispielcode
+Engine	Motor
+To calculate fuel consumption on engines without a MAF sensor	Um den Verbrauch bei Motoren ohne MAF-Sensor zu berechnen
+Automatic almost always; force one if the scanner doesn't detect it	Fast immer automatisch; erzwinge eines, wenn der Scanner es nicht erkennt
+Vehicle panel	Fahrzeugpanel
+Panel side	Seite des Panels
+Edge tab	Lasche am Rand
+Tap or swipe the tab to open the panel. Without it, open it with a bar button	Tippe oder wische über die Lasche, um das Panel zu öffnen. Ohne sie öffnest du es mit einer Leistentaste
+Report of every standard value and the manufacturer's own. Read-only	Bericht über jeden Standardwert und die markeneigenen. Nur Lesen
+View the last report	Letzten Bericht ansehen
+With an ELM327 scanner over Wi-Fi or Bluetooth: temperature, battery, voice alerts and trouble codes	Mit einem ELM327-Scanner per WLAN oder Bluetooth: Temperatur, Batterie, Sprachwarnungen und Fehlercodes
+Also with the edge tab or a bar button	Auch über die Lasche am Rand oder eine Leistentaste
+Vehicle (OBD-II)	Fahrzeug (OBD-II)
+Not chosen	Nicht gewählt
+Alert above	Alarm über
+Alert below	Alarm unter
+Alert above ±	Alarm über ±
+No	Nein
+For an AI to explain the codes, enter your API key (Claude, Groq, Gemini or another) in Settings → Your vehicle → OBD-II scanner → Artificial intelligence. Explanations are saved on the device and then work offline.	Damit eine KI die Codes erklärt, gib deinen API-Schlüssel (Claude, Groq, Gemini oder andere) unter Einstellungen → Dein Fahrzeug → OBD-II-Scanner → Künstliche Intelligenz ein. Die Erklärungen werden auf dem Gerät gespeichert und funktionieren danach offline.
+The check engine light turns off and the data the garage uses for diagnosis is erased; emission monitors are reset too. It can't be undone and, if the fault persists, the code will come back. Write the codes down first.	Die Motorkontrollleuchte geht aus und die Daten, die die Werkstatt zur Diagnose nutzt, werden gelöscht; auch die Abgasmonitore werden zurückgesetzt. Das lässt sich nicht rückgängig machen, und wenn der Fehler bleibt, kommt der Code zurück. Notiere die Codes vorher.
+E.g.: Kia Picanto 2019 1.2 petrol manual	Z. B.: Kia Picanto 2019 1.2 Benzin Schaltgetriebe
+Not set	Nicht gesetzt
+Scanning… progress shows in the scanner status	Scan läuft… der Fortschritt steht im Scannerstatus
+There's no report yet	Es gibt noch keinen Bericht
+No active monitor	Kein aktiver Monitor
+No stored codes	Keine gespeicherten Codes
+Checked when connecting	Werden beim Verbinden geprüft
+See all	Alle ansehen
+1 active	1 aktiv
+{} active	{} aktiv
+Vehicle	Fahrzeug
+Vehicle monitor	Fahrzeugmonitor
+Battery	Batterie
+Engine load	Motorlast
+Throttle	Drosselklappe
+Intake air	Ansaugluft
+Short fuel trim	Kurzzeit-Gemischkorrektur
+Long fuel trim	Langzeit-Gemischkorrektur
+Air flow	Luftmasse
+Manifold pressure	Saugrohrdruck
+Engine fuel rate	Motorverbrauch
+Fuel rate	Verbrauch pro Stunde
+Engine oil	Motoröl
+Engine data	Motordaten
+Engine displacement	Hubraum
+Engine displacement (liters)	Hubraum (Liter)
+Protocol	Protokoll
+CAN 11-bit · 500 kbps	CAN 11 Bit · 500 kbps
+CAN 29-bit · 500 kbps	CAN 29 Bit · 500 kbps
+CAN 11-bit · 250 kbps	CAN 11 Bit · 250 kbps
+CAN 29-bit · 250 kbps	CAN 29 Bit · 250 kbps
+Enter a number between 0.5 and 8	Gib eine Zahl zwischen 0,5 und 8 ein
+Connecting to the scanner…	Verbinde mit dem Scanner…
+Connected	Verbunden
+Waiting for the car (ignition off?)	Warte auf das Auto (Zündung aus?)
+Scanner connected. Watching the engine.	Scanner verbunden. Motor wird überwacht.
+Lost connection to the scanner.	Verbindung zum Scanner verloren.
+Codes cleared.	Codes gelöscht.
+The car didn't accept clearing the codes.	Das Auto hat das Löschen der Codes nicht akzeptiert.
+The scanner can't talk to the car. Is the ignition on?	Der Scanner kann nicht mit dem Auto sprechen. Ist die Zündung an?
+The scanner isn't responding	Der Scanner antwortet nicht
+The scanner closed the connection	Der Scanner hat die Verbindung geschlossen
+Bluetooth is off	Bluetooth ist aus
+This device has no Bluetooth	Dieses Gerät hat kein Bluetooth
+Couldn't connect	Verbindung fehlgeschlagen
+Engine overheating: {}	Motor überhitzt: {}
+Coolant high: {}	Kühlmittel hoch: {}
+Coolant rising fast: {} °C	Kühlmittel steigt schnell: {} °C
+Voltage high: {}	Spannung hoch: {}
+Voltage low: {}	Spannung niedrig: {}
+RPM very high: {}	Drehzahl sehr hoch: {}
+Engine working very hard: {}	Motor stark belastet: {}
+Intake air very hot: {}	Ansaugluft sehr heiß: {}
+Low fuel: {}	Wenig Kraftstoff: {}
+Engine oil very hot: {}	Motoröl sehr heiß: {}
+Trouble code {}	Fehlercode {}
+Pending code {}	Ausstehender Code {}
+check the details on the screen	Details auf dem Bildschirm ansehen
+Stop somewhere safe and turn off the engine. Don't open the radiator cap while hot. Let it cool, then check the coolant level, the radiator fan and the belt.	Halte an einem sicheren Ort und stelle den Motor ab. Öffne den Kühlerdeckel nicht im heißen Zustand. Lass ihn abkühlen und prüfe Kühlmittelstand, Lüfter und Riemen.
+Ease off: use a lower gear, turn off the A/C and, if it keeps rising, set the heater to maximum and find a place to stop.	Weniger Last: niedrigeren Gang nutzen, Klimaanlage aus und, wenn es weiter steigt, Heizung auf Maximum und einen Halteplatz suchen.
+Ease off: use a lower gear, turn off the A/C and check that the radiator fan turns on.	Weniger Last: niedrigeren Gang nutzen, Klimaanlage aus und prüfen, ob der Lüfter anspringt.
+The alternator is overcharging and may damage the battery. Have it checked soon.	Die Lichtmaschine lädt zu stark und kann die Batterie beschädigen. Bald prüfen lassen.
+The alternator isn't charging properly: turn off what you don't need (A/C, extra lights) and get to a garage before the battery runs flat. Check the belt.	Die Lichtmaschine lädt nicht richtig: schalte Unnötiges aus (Klimaanlage, Zusatzlicht) und fahre in eine Werkstatt, bevor die Batterie leer ist. Prüfe den Riemen.
+Slow down or use a higher gear. On descents, engine-brake without entering the red zone.	Langsamer fahren oder höheren Gang nutzen. Bergab mit Motorbremse, ohne in den roten Bereich zu kommen.
+The engine has been at full load for a while. On long climbs use a lower gear and let the engine and transmission rest.	Der Motor läuft schon eine Weile unter Volllast. Bei langen Steigungen niedrigeren Gang nutzen und Motor und Getriebe schonen.
+The air entering the engine is very hot, so it loses power. If you're stopped, move so air can flow.	Die Luft, die in den Motor strömt, ist sehr heiß, dadurch verliert er Leistung. Wenn du stehst, such dir einen Platz mit Luftzug.
+Refuel at the next station. In the mountains there may be none further on.	Tanke an der nächsten Tankstelle. In den Bergen gibt es vielleicht keine weitere.
+The engine is getting less fuel than it needs: it could be a vacuum leak, the fuel filter or the MAF sensor. It may lose power on climbs.	Der Motor bekommt weniger Kraftstoff als nötig: Falschluft, Kraftstofffilter oder MAF-Sensor. Er kann am Berg Leistung verlieren.
+The engine is getting more fuel than it needs: check the air filter, the MAF sensor or a leaking injector.	Der Motor bekommt mehr Kraftstoff als nötig: prüfe Luftfilter, MAF-Sensor oder eine undichte Einspritzdüse.
+Ease off and check the oil level when you can stop.	Weniger Last und den Ölstand prüfen, sobald du halten kannst.
+code	Code
+codes	Codes
+Body (airbag, seat belts, lights, locks…)	Karosserie (Airbag, Gurte, Licht, Schlösser…)
+Chassis (ABS brakes, steering, suspension, 4x4)	Fahrwerk (ABS, Lenkung, Federung, 4x4)
+Communication between the car's computers	Kommunikation zwischen den Steuergeräten
+Engine: air and fuel mixture	Motor: Luft-Kraftstoff-Gemisch
+Engine: ignition and misfires	Motor: Zündung und Zündaussetzer
+Emission control	Abgasregelung
+Speed, idle and auxiliary inputs	Geschwindigkeit, Leerlauf und Zusatzeingänge
+Engine computer and its outputs	Motorsteuergerät und seine Ausgänge
+Transmission	Getriebe
+Engine or transmission (hybrid or other)	Motor oder Getriebe (Hybrid oder anderes)
+manufacturer-specific code	herstellerspezifischer Code
+The API key isn't valid	Der API-Schlüssel ist ungültig
+The AI is busy or out of credit. Try again later.	Die KI ist ausgelastet oder ohne Guthaben. Versuche es später.
+The AI declined to answer	Die KI hat die Antwort verweigert
+The AI returned an empty answer	Die KI hat eine leere Antwort geliefert
+Check engine	Motorkontrolle
+Connect	Verbinden
+Simulated car	Simuliertes Auto
+Live	Live
+Alerts	Warnungen
+Trouble codes	Fehlercodes
+Pending	Ausstehend
+Serious	Ernst
+Minor	Leicht
+Check	Prüfen
+Clear codes	Codes löschen
+What to do	Was tun
+AI explanation	Erklärung der KI
+This code isn't in the offline table: it's usually a manufacturer-specific code. The AI can explain it.	Dieser Code steht nicht in der Offline-Tabelle: Meist ist es ein herstellerspezifischer Code. Die KI kann ihn erklären.
+Note: airbag, ABS and body codes usually can't be read with generic OBD-II; if it shows here, the car reports it to the engine computer.	Hinweis: Airbag-, ABS- und Karosseriecodes lassen sich mit generischem OBD-II meist nicht lesen; erscheint er hier, meldet das Auto ihn an das Motorsteuergerät.
+Ask the AI again	Die KI erneut fragen
+Explain with AI	Mit KI erklären
+Asking the AI…	Frage die KI…
+Couldn't reach the AI	KI nicht erreichbar
+Turn off the engine and leave only the ignition on to clear the codes.	Stelle den Motor ab und lass nur die Zündung an, um die Codes zu löschen.
+Clear the trouble codes?	Fehlercodes löschen?
+Scanner	Scanner
+Artificial intelligence	Künstliche Intelligenz
+Not set up	Nicht eingerichtet
+Voice alerts	Sprachwarnungen
+Yes	Ja
+Connection log	Verbindungsprotokoll
+Vehicle settings	Fahrzeugeinstellungen
+Your vehicle: make, model, year, engine and transmission	Dein Fahrzeug: Marke, Modell, Jahr, Motor und Getriebe
+Wi-Fi scanner (enter IP and port)	WLAN-Scanner (IP und Port eingeben)
+Simulated car (for testing)	Simuliertes Auto (zum Testen)
+No paired Bluetooth scanners: pair it in the head unit's settings	Keine gekoppelten Bluetooth-Scanner: koppele ihn in den Einstellungen des Autoradios
+Choose your scanner	Wähle deinen Scanner
+Wi-Fi scanner IP and port	IP und Port des WLAN-Scanners
+Enter IP:port, for example 192.168.0.10:35000	Gib IP:Port ein, zum Beispiel 192.168.0.10:35000
+Provider	Anbieter
+Model	Modell
+API address	API-Adresse
+Delete the API key	API-Schlüssel löschen
+Warning above	Warnung über
+Warning below	Warnung unter
+Warning above ±	Warnung über ±
+Other OpenAI-compatible	Andere OpenAI-kompatible
+choose…	wählen…
+Test the AI	KI testen
+Enter the API key first	Gib zuerst den API-Schlüssel ein
+Fetching the provider's models…	Suche die Modelle des Anbieters…
+recommended	empfohlen
+Type another…	Anderes eingeben…
+Asking about sample code P0711…	Frage nach dem Beispielcode P0711…
+The AI works · sample P0711	Die KI funktioniert · Beispiel P0711
+Back	Zurück
+Choose the AI model in the settings	Wähle das KI-Modell in den Einstellungen
+Enter the API address in the settings	Gib die API-Adresse in den Einstellungen ein
+Scanning	Scan läuft
+Scan finished.	Scan abgeschlossen.
+The scan was interrupted	Der Scan wurde unterbrochen
+Scan everything the car provides	Alles scannen, was das Auto liefert
+Connect the scanner with the ignition on (ideally with the engine running) and try again.	Verbinde den Scanner bei eingeschalteter Zündung (besser bei laufendem Motor) und versuche es erneut.
+Asks the car for every standard value and for the manufacturer's own engine and transmission data. Takes up to 2 minutes and alerts pause meanwhile, so do it while stopped. It only reads; it changes nothing in the car.	Fragt das Auto nach jedem Standardwert und nach den markeneigenen Motor- und Getriebedaten. Dauert bis zu 2 Minuten, Warnungen pausieren so lange: im Stand durchführen. Liest nur, ändert nichts am Auto.
+Scan	Scannen
+What your car provides	Was dein Auto liefert
+Fuel consumption	Verbrauch
+calculated	berechnet
+Dashboard	Übersicht
+All data	Alle Daten
+Live data	Live-Daten
+Emission monitors	Abgasmonitore
+✓ ready · ✗ test not finished yet (normal after clearing codes or disconnecting the battery).	✓ bereit · ✗ Test noch nicht fertig (normal nach dem Löschen der Codes oder Abklemmen der Batterie).
+Catalyst	Katalysator
+Ask the AI	Die KI fragen
+Adjust this alert	Diese Warnung anpassen
+Alerts to watch	Zu überwachende Warnungen
+Fast coolant rise	Schneller Kühlmittelanstieg
+New trouble codes (voice alert)	Neue Fehlercodes (Sprachwarnung)
+warning	Warnung
+alert	Alarm
+low	niedrig
+Watch	Überwachen
+Factory values	Werkswerte
+Enter a number	Gib eine Zahl ein
+Engine data when the fault was recorded	Motordaten beim Auftreten des Fehlers
+Search for nearby Bluetooth scanners	Bluetooth-Scanner in der Nähe suchen
+Paired	Gekoppelt
+paired	gekoppelt
+Couldn't pair. Try PIN 1234 or 0000.	Koppeln fehlgeschlagen. Versuche PIN 1234 oder 0000.
+Without location permission Android won't allow searching for Bluetooth devices	Ohne Standortberechtigung lässt Android keine Suche nach Bluetooth-Geräten zu
+No devices found. Is the scanner plugged in and the ignition on?	Keine Geräte gefunden. Steckt der Scanner und ist die Zündung an?
+Searching… (plug in the scanner and turn the ignition on)	Suche… (Scanner einstecken und Zündung einschalten)
+Pairing… if asked for a PIN, enter 1234 or 0000	Koppeln… bei PIN-Abfrage 1234 oder 0000 eingeben
+Pair it in the head unit's Bluetooth settings	Koppele ihn in den Bluetooth-Einstellungen des Autoradios
+Scanners are usually called OBDII, OBD2, V-LINK or Vgate.	Scanner heißen meist OBDII, OBD2, V-LINK oder Vgate.
+Search again	Erneut suchen
+Live charts	Live-Diagramme
+Slide your finger over a chart to see the value at each moment. Tap the items above to compare up to 3.	Fahre mit dem Finger über ein Diagramm, um den Wert jedes Moments zu sehen. Tippe oben auf Werte, um bis zu 3 zu vergleichen.
+min	min
+max	max
+avg	Ø
+now	jetzt
+ago	vor
+Waiting for data…	Warte auf Daten…
+Monitor off · tap to connect	Monitor aus · zum Verbinden tippen
+monitor off	Monitor aus
+Monitor off	Monitor aus
+limit	Grenze
+width	Breite
+APPS	APPS
+normal	normal
+Ignition timing	Zündzeitpunkt
+O2 sensor bank 1	Lambdasonde Bank 1
+O2 sensor bank 1 sensor 2	Lambdasonde Bank 1 Sensor 2
+Run time	Laufzeit
+Distance with check engine light	Strecke mit Motorkontrollleuchte
+Commanded EGR	AGR-Sollwert
+Warm-ups since codes cleared	Warmläufe seit dem Löschen
+Distance since codes cleared	Strecke seit dem Löschen
+Barometric pressure	Luftdruck
+Catalyst bank 1	Katalysator Bank 1
+Catalyst bank 1 sensor 2	Katalysator Bank 1 Sensor 2
+Absolute load	Absolute Last
+Commanded equivalence ratio	Soll-Lambda
+Relative throttle	Relative Drosselklappe
+Throttle B	Drosselklappe B
+Pedal D	Pedal D
+Pedal E	Pedal E
+Commanded throttle	Drosselklappen-Sollwert
+Time with check engine light	Zeit mit Motorkontrollleuchte
+Time since codes cleared	Zeit seit dem Löschen
+O2 trim bank 1	Lambdakorrektur Bank 1
+O2 trim bank 1 sensor 2	Lambdakorrektur Bank 1 Sensor 2
+API key	API-Schlüssel
+Send the VIN to the AI	VIN an die KI senden
+RPM	Drehzahl
+Lean mixture ({}): {}	Mageres Gemisch ({}): {}
+Rich mixture ({}): {}	Fettes Gemisch ({}): {}
+Intake camshaft more advanced than expected (CVVT phaser).	Einlassnockenwelle weiter verstellt (früh) als erwartet (CVVT-Versteller).
+Check the oil level and condition: the phaser works on oil pressure. If the oil is fine, check the OCV solenoid valve.	Ölstand und Ölzustand prüfen: Der Versteller arbeitet mit Öldruck. Ist das Öl in Ordnung, das OCV-Magnetventil prüfen.
+Intake camshaft more retarded than expected (CVVT phaser).	Einlassnockenwelle weiter verstellt (spät) als erwartet (CVVT-Versteller).
+Check the oil level and condition. If it persists, check the OCV valve and the timing chain.	Ölstand und Ölzustand prüfen. Bleibt der Fehler, das OCV-Ventil und die Steuerkette prüfen.
+Exhaust camshaft more advanced than expected.	Auslassnockenwelle weiter verstellt (früh) als erwartet.
+Check the oil level and condition. If it persists, check the exhaust OCV valve.	Ölstand und Ölzustand prüfen. Bleibt der Fehler, das OCV-Ventil der Auslassseite prüfen.
+Crankshaft and camshaft positions don't match.	Kurbelwellen- und Nockenwellenposition stimmen nicht überein.
+The timing chain may be stretched or have jumped a tooth. Avoid pushing the engine and take it to a shop soon.	Die Steuerkette kann gelängt oder übergesprungen sein. Motor schonen und bald in die Werkstatt.
+The mass air flow sensor (MAF) reads out of range.	Der Luftmassenmesser (MAF) zeigt unplausible Werte.
+Check the air filter and look for loose hoses after the sensor. Clean the MAF with a dedicated cleaner.	Luftfilter prüfen und nach losen Schläuchen hinter dem Sensor suchen. Den MAF mit Spezialreiniger säubern.
+Mass air flow sensor (MAF) signal low.	Signal des Luftmassenmessers (MAF) zu niedrig.
+Check the MAF connector and wiring.	Stecker und Kabel des MAF prüfen.
+Mass air flow sensor (MAF) signal high.	Signal des Luftmassenmessers (MAF) zu hoch.
+The manifold pressure sensor (MAP) reads out of range.	Der Saugrohrdrucksensor (MAP) zeigt unplausible Werte.
+Check the vacuum hoses and the MAP sensor connector.	Unterdruckschläuche und den Stecker des MAP-Sensors prüfen.
+The intake air temperature sensor reads out of range.	Der Ansauglufttemperatursensor zeigt unplausible Werte.
+Check the sensor connector. It rarely leaves you stranded.	Stecker des Sensors prüfen. Damit bleibt man selten liegen.
+Intake air temperature sensor signal low.	Signal des Ansauglufttemperatursensors zu niedrig.
+Check the sensor connector and wiring.	Stecker und Kabel des Sensors prüfen.
+Intake air temperature sensor signal high.	Signal des Ansauglufttemperatursensors zu hoch.
+The coolant temperature sensor reads out of range.	Der Kühlmitteltemperatursensor zeigt unplausible Werte.
+Don't trust the temperature gauge until it's checked. Make sure the radiator fan turns on.	Der Temperaturanzeige nicht trauen, bis es geprüft ist. Darauf achten, dass der Kühlerlüfter anläuft.
+Coolant temperature sensor signal low.	Signal des Kühlmitteltemperatursensors zu niedrig.
+Without this reading the engine can overheat without warning. Check the coolant level and the sensor connector.	Ohne diesen Wert kann der Motor ohne Warnung überhitzen. Kühlmittelstand und den Stecker des Sensors prüfen.
+Coolant temperature sensor signal high.	Signal des Kühlmitteltemperatursensors zu hoch.
+The throttle position sensor reads out of range.	Der Drosselklappensensor zeigt unplausible Werte.
+The engine may go into limp mode (low power). Check the throttle body and its connector.	Der Motor kann ins Notlaufprogramm gehen (wenig Leistung). Drosselklappe und ihren Stecker prüfen.
+Throttle position sensor signal low.	Signal des Drosselklappensensors zu niedrig.
+It may go into limp mode. Check the throttle body connector.	Kann ins Notlaufprogramm gehen. Den Stecker der Drosselklappe prüfen.
+Throttle position sensor signal high.	Signal des Drosselklappensensors zu hoch.
+The engine takes too long to warm up for fuel control.	Der Motor braucht zu lange bis zur Temperatur für die Gemischregelung.
+Usually a thermostat stuck open or the temperature sensor. Have it checked at a shop.	Meist ein offen hängendes Thermostat oder der Temperatursensor. In der Werkstatt prüfen lassen.
+The coolant doesn't reach thermostat temperature.	Das Kühlmittel erreicht die Thermostattemperatur nicht.
+Almost always a thermostat stuck open. It uses more fuel and heats the cabin poorly; replace it when you can.	Fast immer ein offen hängendes Thermostat. Mehr Verbrauch und die Heizung wird kaum warm; bei Gelegenheit tauschen.
+Front oxygen sensor circuit fault (bank 1).	Fehler im Stromkreis der vorderen Lambdasonde (Bank 1).
+Check the sensor connector. Fuel use will be a bit higher.	Stecker des Sensors prüfen. Der Verbrauch steigt etwas.
+The front oxygen sensor responds slowly.	Die vordere Lambdasonde reagiert zu langsam.
+The sensor is worn out. Replace it when you can.	Die Sonde ist verschlissen. Bei Gelegenheit tauschen.
+Front oxygen sensor heater fault.	Fehler in der Heizung der vorderen Lambdasonde.
+Check the fuse and the sensor connector. You can keep driving.	Sicherung und Stecker des Sensors prüfen. Weiterfahren ist möglich.
+Rear oxygen sensor heater fault.	Fehler in der Heizung der hinteren Lambdasonde.
+Lean mixture: more air is getting in or less fuel is arriving than it should.	Mageres Gemisch: Es kommt mehr Luft oder weniger Kraftstoff an als vorgesehen.
+Look for vacuum leaks (hoses, intake gasket), check the MAF, fuel pressure and filter. It may lose power on long climbs.	Nach Falschluft suchen (Schläuche, Ansaugdichtung), MAF, Kraftstoffdruck und Filter prüfen. An langen Steigungen kann Leistung fehlen.
+Rich mixture: more fuel is arriving than it should.	Fettes Gemisch: Es kommt mehr Kraftstoff an als vorgesehen.
+Check the air filter, the MAF, leaking injectors and the pressure regulator.	Luftfilter, MAF, tropfende Einspritzdüsen und den Druckregler prüfen.
+Engine temperature too high.	Motortemperatur zu hoch.
+Stop in a safe place and turn off the engine. Don't open the radiator cap while hot. Check the coolant, fan and belt.	An einem sicheren Ort anhalten und den Motor abstellen. Den Kühlerdeckel nicht heiß öffnen. Kühlmittel, Lüfter und Riemen prüfen.
+Fuel pump relay circuit fault.	Fehler im Stromkreis des Kraftstoffpumpenrelais.
+The engine may stall without warning. Check the pump relay and fuse.	Der Motor kann ohne Vorwarnung ausgehen. Relais und Sicherung der Pumpe prüfen.
+Cylinder {} injector fault.	Fehler an der Einspritzdüse von Zylinder {}.
+Cylinder {} may misfire. Check the injector connector.	Zylinder {} kann aussetzen. Den Stecker der Einspritzdüse prüfen.
+Misfires in several cylinders.	Zündaussetzer in mehreren Zylindern.
+If the engine light is flashing, slow down and don't push the engine: the catalytic converter can be damaged. Check spark plugs, coils, fuel and vacuum leaks.	Blinkt die Motorkontrollleuchte, langsamer fahren und den Motor nicht belasten: Der Katalysator kann Schaden nehmen. Zündkerzen, Zündspulen, Kraftstoff und Falschluft prüfen.
+Misfire in cylinder {}.	Zündaussetzer in Zylinder {}.
+If the light is flashing, don't push the engine. Swap the cylinder {} coil with another to see if the misfire moves; check the spark plug.	Blinkt die Leuchte, den Motor nicht belasten. Die Zündspule von Zylinder {} mit einer anderen tauschen und sehen, ob der Fehler mitwandert; die Zündkerze prüfen.
+Knock sensor circuit fault.	Fehler im Stromkreis des Klopfsensors.
+The engine protects itself by retarding ignition: it will have less power. Use the recommended fuel and check the sensor connector.	Der Motor schützt sich mit späterer Zündung: Er hat weniger Leistung. Den empfohlenen Kraftstoff tanken und den Stecker des Sensors prüfen.
+Crankshaft position sensor fault.	Fehler am Kurbelwellensensor.
+The engine may stall or not restart. Avoid isolated places and check the sensor and its connector.	Der Motor kann ausgehen oder nicht wieder anspringen. Abgelegene Orte meiden und den Sensor und seinen Stecker prüfen.
+The crankshaft position sensor reads out of range.	Der Kurbelwellensensor zeigt unplausible Werte.
+The engine may stall or not restart. Check the sensor and its connector.	Der Motor kann ausgehen oder nicht wieder anspringen. Den Sensor und seinen Stecker prüfen.
+Camshaft position sensor fault.	Fehler am Nockenwellensensor.
+It may be hard to start or may stall. Check the sensor and its connector.	Kann schlecht anspringen oder ausgehen. Den Sensor und seinen Stecker prüfen.
+The camshaft sensor reads out of range.	Der Nockenwellensensor zeigt unplausible Werte.
+Check the sensor, its connector and the timing.	Den Sensor, seinen Stecker und die Steuerzeiten prüfen.
+Cylinder {} ignition coil circuit fault.	Fehler im Stromkreis der Zündspule von Zylinder {}.
+Cylinder {} may misfire. Check the coil and its connector.	Zylinder {} kann aussetzen. Die Zündspule und ihren Stecker prüfen.
+The catalytic converter (bank 1) no longer cleans the exhaust as it should.	Der Katalysator (Bank 1) reinigt die Abgase nicht mehr ausreichend.
+You can keep driving. Before replacing it, rule out misfires, exhaust leaks and oxygen sensors.	Weiterfahren ist möglich. Vor dem Tausch Zündaussetzer, Undichtigkeiten im Auspuff und die Lambdasonden ausschließen.
+Incorrect flow in the fuel vapor system (EVAP).	Falscher Durchfluss im Kraftstoffdampfsystem (EVAP).
+It doesn't affect how the car drives. Check the purge valve.	Beeinflusst das Fahren nicht. Das Spülventil prüfen.
+Small leak in the fuel vapor system (EVAP).	Kleines Leck im Kraftstoffdampfsystem (EVAP).
+Make sure the fuel cap closes properly. It doesn't affect how the car drives.	Prüfen, ob der Tankdeckel richtig schließt. Beeinflusst das Fahren nicht.
+Large leak in the fuel vapor system (EVAP).	Großes Leck im Kraftstoffdampfsystem (EVAP).
+Make sure the fuel cap is on and properly closed.	Prüfen, ob der Tankdeckel aufgesetzt und richtig geschlossen ist.
+Very small leak in the fuel vapor system (EVAP).	Sehr kleines Leck im Kraftstoffdampfsystem (EVAP).
+Check the fuel cap. It doesn't affect how the car drives.	Den Tankdeckel prüfen. Beeinflusst das Fahren nicht.
+Vehicle speed sensor fault.	Fehler am Fahrzeuggeschwindigkeitssensor.
+The automatic transmission may shift badly and the speedometer may fail. Check the sensor and its connector.	Das Automatikgetriebe kann schlecht schalten und der Tacho ausfallen. Den Sensor und seinen Stecker prüfen.
+Idle control fault.	Fehler in der Leerlaufregelung.
+The engine may idle high or stall at idle. Clean the throttle body.	Der Motor kann mit erhöhter Drehzahl laufen oder im Leerlauf ausgehen. Die Drosselklappe reinigen.
+Idle lower than expected.	Leerlaufdrehzahl niedriger als erwartet.
+Clean the throttle body and check for vacuum leaks.	Die Drosselklappe reinigen und nach Falschluft suchen.
+Idle higher than expected.	Leerlaufdrehzahl höher als erwartet.
+Usually a vacuum leak or a dirty throttle body.	Meist Falschluft oder eine verschmutzte Drosselklappe.
+System voltage low.	Bordspannung zu niedrig.
+The alternator may not be charging. Check the belt, the battery terminals and the alternator before a long trip.	Die Lichtmaschine lädt möglicherweise nicht. Vor einer langen Fahrt Riemen, Batteriepole und Lichtmaschine prüfen.
+System voltage high.	Bordspannung zu hoch.
+The alternator regulator may be failing and could damage the battery. Have it checked soon.	Der Regler der Lichtmaschine kann defekt sein und die Batterie beschädigen. Bald prüfen lassen.
+Engine computer internal communication fault.	Interner Kommunikationsfehler des Motorsteuergeräts.
+Check the computer grounds and connectors.	Masseverbindungen und Stecker des Steuergeräts prüfen.
+Engine computer memory fault.	Speicherfehler des Motorsteuergeräts.
+Take it to a shop.	Ab in die Werkstatt.
+The automatic transmission logged a fault (read the transmission computer).	Das Automatikgetriebe hat einen Fehler gespeichert (Getriebesteuergerät auslesen).
+There is another code stored in the transmission computer. If it stays in one gear (limp mode), drive gently to a shop.	Im Getriebesteuergerät ist ein weiterer Code gespeichert. Bleibt das Getriebe in einem Gang (Notlauf), sanft bis zur Werkstatt fahren.
+Gear selector position sensor fault.	Fehler am Wählhebel-Positionssensor.
+It may not start in P or N or may show the wrong gear. Check the range switch.	Springt in P oder N eventuell nicht an oder zeigt den falschen Gang. Den Wählbereichsschalter prüfen.
+Automatic transmission fluid temperature sensor circuit fault.	Fehler im Stromkreis des Getriebeöl-Temperatursensors (Automatik).
+Shifts may be harsh. Check the transmission fluid level and color and the sensor connector. Avoid towing or long steep climbs that strain the transmission.	Das Getriebe kann hart schalten. Stand und Farbe des Getriebeöls und den Stecker des Sensors prüfen. Anhängerbetrieb und lange Steigungen unter Last vermeiden.
+The automatic transmission fluid temperature sensor reads out of range.	Der Getriebeöl-Temperatursensor (Automatik) zeigt unplausible Werte.
+Shifts may be harsh or it may go into limp mode. Check the transmission fluid level and color (dark or a burnt smell is a bad sign) and the sensor connector. On long climbs use a low gear and let the transmission rest.	Das Getriebe kann hart schalten oder in den Notlauf gehen. Stand und Farbe des Getriebeöls (dunkel oder verbrannter Geruch ist ein schlechtes Zeichen) und den Stecker des Sensors prüfen. An langen Steigungen einen kleinen Gang nutzen und das Getriebe schonen.
+Automatic transmission fluid temperature sensor signal low.	Signal des Getriebeöl-Temperatursensors (Automatik) zu niedrig.
+Check the sensor connector and wiring. Shifts may be harsh.	Stecker und Kabel des Sensors prüfen. Das Getriebe kann hart schalten.
+Automatic transmission fluid temperature sensor signal high.	Signal des Getriebeöl-Temperatursensors (Automatik) zu hoch.
+Transmission input speed sensor fault.	Fehler am Eingangsdrehzahlsensor des Getriebes.
+Shifts may be harsh or it may go into limp mode. Check the sensor and its connector.	Das Getriebe kann hart schalten oder in den Notlauf gehen. Den Sensor und seinen Stecker prüfen.
+Transmission output speed sensor fault.	Fehler am Ausgangsdrehzahlsensor des Getriebes.
+Shifts may be harsh and the speedometer may fail. Check the sensor and its connector.	Das Getriebe kann hart schalten und der Tacho ausfallen. Den Sensor und seinen Stecker prüfen.
+Incorrect gear ratio (the transmission is slipping).	Falsches Übersetzungsverhältnis (das Getriebe rutscht).
+Check the transmission fluid level right away. Drive gently: pushing it further can damage it.	Sofort den Getriebeölstand prüfen. Sanft fahren: Weitere Belastung kann es beschädigen.
+Incorrect ratio in 1st gear: the transmission slips in first.	Falsche Übersetzung im 1. Gang: Das Getriebe rutscht im ersten Gang.
+Check the transmission fluid level. Drive gently to a shop.	Den Getriebeölstand prüfen. Sanft bis zur Werkstatt fahren.
+Incorrect ratio in 2nd gear: the transmission slips in second.	Falsche Übersetzung im 2. Gang: Das Getriebe rutscht im zweiten Gang.
+Incorrect ratio in 3rd gear: the transmission slips in third.	Falsche Übersetzung im 3. Gang: Das Getriebe rutscht im dritten Gang.
+Incorrect ratio in 4th gear: the transmission slips in fourth.	Falsche Übersetzung im 4. Gang: Das Getriebe rutscht im vierten Gang.
+Torque converter clutch circuit fault.	Fehler im Stromkreis der Wandlerüberbrückungskupplung.
+It will use more fuel and the transmission will run hotter. Check the transmission fluid.	Höherer Verbrauch und das Getriebe wird heißer. Das Getriebeöl prüfen.
+The torque converter clutch doesn't engage or slips.	Die Wandlerüberbrückungskupplung schließt nicht oder rutscht.
+The transmission runs hotter: avoid long demanding climbs and check the transmission fluid.	Das Getriebe wird heißer: lange, anstrengende Steigungen meiden und das Getriebeöl prüfen.
+Torque converter clutch electrical fault.	Elektrischer Fehler der Wandlerüberbrückungskupplung.
+Check the transmission connector. It will use more fuel.	Den Getriebestecker prüfen. Der Verbrauch steigt.
+Shift solenoid {} fault.	Fehler am Schaltmagnetventil {}.
+The transmission may stay in one gear. Drive gently to a shop.	Das Getriebe kann in einem Gang bleiben. Sanft bis zur Werkstatt fahren.
+The rear oxygen sensor sees a lean mixture after the catalytic converter.	Die hintere Lambdasonde sieht nach dem Katalysator ein mageres Gemisch.
+Check for exhaust leaks before the sensor.	Vor dem Sensor nach Undichtigkeiten im Auspuff suchen.
+The rear oxygen sensor sees a rich mixture after the catalytic converter.	Die hintere Lambdasonde sieht nach dem Katalysator ein fettes Gemisch.
+Check the oxygen sensors and the catalytic converter.	Die Lambdasonden und den Katalysator prüfen.
+Lean mixture at idle.	Mageres Gemisch im Leerlauf.
+Usually a vacuum leak. Check the hoses and the PCV valve.	Meist Falschluft. Die Schläuche und das PCV-Ventil prüfen.
+Rich mixture at idle.	Fettes Gemisch im Leerlauf.
+Check the injectors and the EVAP purge valve.	Die Einspritzdüsen und das EVAP-Spülventil prüfen.
+Misfire	Zündaussetzer
+Fuel system	Kraftstoffsystem
+Components	Bauteile
+Heated catalyst	Beheizter Katalysator
+Fuel vapor (EVAP)	Kraftstoffdampf (EVAP)
+Secondary air	Sekundärluft
+Oxygen sensors	Lambdasonden
+Oxygen sensor heater	Lambdasondenheizung
+Exhaust gas recirculation (EGR)	Abgasrückführung (AGR)
+Scanning: {}	Scan läuft: {}
+Standard data (mode 01)…	Standarddaten (Modus 01)…
+Vehicle information (mode 09)…	Fahrzeuginformationen (Modus 09)…
+Mode 01 · PID {}	Modus 01 · PID {}
+Not connected	Keine Verbindung
+Interrupted	Unterbrochen
+Invalid address: {}	Ungültige Adresse: {}
+Apps	Apps
+Scanner guide	Scanner-Anleitung
+Guide	Anleitung
+What to buy, how to connect it and what everything means · works offline	Was du kaufen solltest, wie du ihn verbindest und was alles bedeutet · ohne Internet
+Unlock	Freischalten
+Unlocks with a donation. Every Crux feature stays free.	Wird mit einer Spende freigeschaltet. Alle Funktionen von Crux bleiben kostenlos.
+Unlocked on this screen. Thanks for your donation!	Auf diesem Bildschirm freigeschaltet. Danke für deine Spende!
+Test: apply without a code again	Test: wieder ohne Code anwenden
+Test: unlock like the regular version	Test: freischalten wie in der normalen Version
+1. Donate 5 USD on Ko-fi: scan the code with your phone or go to {}.	1. Spende 5 USD auf Ko-fi: Scanne den Code mit dem Handy oder geh auf {}.
+2. In the donation message, write this screen's ID:	2. Schreib in die Nachricht zur Spende die ID dieses Bildschirms:
+3. We'll send you a code STRD-XXXX-XXXX, usually the same day. Enter it under “I have a code”.	3. Wir schicken dir einen Code STRD-XXXX-XXXX, meist am selben Tag. Gib ihn unter „Ich habe einen Code“ ein.
+The theme stays on this screen. If you change head units or reset it, write to us with the new ID and we'll send you another code at no cost.	Das Design bleibt auf diesem Bildschirm. Wenn du das Radio wechselst oder es zurücksetzt, schreib uns mit der neuen ID und du bekommst kostenlos einen neuen Code.
+Unlock {}	{} freischalten
+I have a code	Ich habe einen Code
+File via USB	Datei per USB
+This screen's ID: {}. You only need internet this once.	ID dieses Bildschirms: {}. Internet brauchst du nur dieses eine Mal.
+Enter your code	Gib deinen Code ein
+The code has 8 letters or numbers after STRD, for example STRD-7KQ2-M9XA.	Der Code hat 8 Buchstaben oder Ziffern nach STRD, zum Beispiel STRD-7KQ2-M9XA.
+Checking the code…	Code wird geprüft…
+No internet. Connect for a moment (for example, using your phone as a hotspot) and try again, or ask for the license file and copy it via USB.	Kein Internet. Verbinde dich kurz (zum Beispiel über den Hotspot deines Handys) und versuch es noch einmal, oder lass dir die Lizenzdatei schicken und kopiere sie per USB.
+We couldn't find that code for this screen. Check that it's typed correctly and that the ID you sent is {}.	Diesen Code finden wir für diesen Bildschirm nicht. Prüfe, ob er richtig geschrieben ist und ob die gesendete ID {} ist.
+Couldn't unlock	Freischalten nicht möglich
+Try again	Noch einmal versuchen
+Looking for the license on the screen and on USB drives…	Lizenz wird auf dem Bildschirm und auf USB-Sticks gesucht…
+License not found	Lizenz nicht gefunden
+Copy the file we sent you (stradaos-licencia.txt) to the root of a USB drive, plug it in and try again. It has to be for the ID {}.	Kopiere die Datei, die wir dir geschickt haben (stradaos-licencia.txt), ins Hauptverzeichnis eines USB-Sticks, steck ihn ein und versuch es noch einmal. Sie muss für die ID {} sein.
+Done!	Fertig!
+{} is now unlocked on this screen. Thanks for supporting Crux.	{} ist auf diesem Bildschirm freigeschaltet. Danke, dass du Crux unterstützt.
+Apply now	Jetzt anwenden
+1. Donate on Ko-fi, 5 USD for one theme or 8 USD for two: scan the code with your phone or go to {}.	1. Spende auf Ko-fi 5 USD für ein Design oder 8 USD für zwei: Scanne den Code mit dem Handy oder geh auf {}.
+2. In the donation message, write this screen's ID and which themes you want:	2. Schreib in die Nachricht zur Spende die ID dieses Bildschirms und welche Designs du möchtest:
+Unlocks with a 5 USD donation, or 8 USD for two themes. Every Crux feature stays free.	Wird mit einer Spende von 5 USD freigeschaltet, oder 8 USD für zwei Designs. Alle Funktionen von Crux bleiben kostenlos.
+Use the scanner's speed	Geschwindigkeit vom Scanner verwenden
+With the scanner connected, the home screen shows the car's speed instead of GPS speed: more accurate, no lag	Mit verbundenem Scanner zeigt der Startbildschirm die Geschwindigkeit des Autos statt der GPS-Geschwindigkeit: genauer und ohne Verzögerung
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. Bluetooth: pair it with PIN 1234 or 0000. Wi-Fi: connect the head unit to the scanner's network and enter its IP and port (almost always 192.168.0.10:35000). USB cable: plug it into the screen and accept the permission Android asks for.\n3. Choose it above in “Scanner”.	1. Stecke den ELM327-Scanner in die OBD-Buchse (unter dem Lenkrad) und schalte die Zündung ein.\n2. Bluetooth: koppele ihn mit PIN 1234 oder 0000. WLAN: verbinde das Autoradio mit dem Netz des Scanners und gib IP und Port ein (fast immer 192.168.0.10:35000). USB-Kabel: Schließe es am Bildschirm an und erlaube den Zugriff, den Android anfragt.\n3. Wähle ihn oben unter „Scanner“.
+USB cable scanner	Scanner per USB-Kabel
+ELM327 USB cable (CH340, FTDI, PL2303 or CP2102 chips)	ELM327-USB-Kabel (Chips CH340, FTDI, PL2303 oder CP2102)
+Paired Bluetooth, Wi-Fi (IP and port), USB cable or a simulated car for testing	Gekoppeltes Bluetooth, WLAN (IP und Port), USB-Kabel oder ein simuliertes Auto zum Testen
+I can't see any USB scanner connected. Plug the ELM327 USB cable into the screen (with an OTG adapter if needed), plug it into the OBD port with the ignition on and try again. Cables with a CH340, FTDI, PL2303 or CP2102 chip work.	Ich sehe keinen USB-Scanner. Schließe das ELM327-USB-Kabel am Bildschirm an (wenn nötig mit einem OTG-Adapter), stecke es bei eingeschalteter Zündung in die OBD-Buchse und versuche es erneut. Kabel mit Chip CH340, FTDI, PL2303 oder CP2102 funktionieren.
+I can't see the scanner's USB cable: check that it's plugged in	Ich sehe das USB-Kabel des Scanners nicht: Prüfe, ob es angeschlossen ist
+Permission to use the USB cable is missing: accept it on the screen	Die Erlaubnis für das USB-Kabel fehlt: Bestätige sie auf dem Bildschirm
+The USB cable doesn't respond like an ELM327 scanner	Das USB-Kabel antwortet nicht wie ein ELM327-Scanner
+This USB cable doesn't look like a scanner	Dieses USB-Kabel scheint kein Scanner zu sein
+Android didn't allow opening the USB cable	Android hat das Öffnen des USB-Kabels nicht erlaubt
+This device has no USB for accessories	Dieses Gerät hat kein USB für Zubehör
+Couldn't set up the USB cable	Das USB-Kabel konnte nicht eingerichtet werden
+The USB cable has no data channel	Das USB-Kabel hat keinen Datenkanal
+Another app is using the USB cable	Eine andere App nutzt das USB-Kabel
+The USB cable didn't accept the speed	Das USB-Kabel hat die Geschwindigkeit nicht akzeptiert
+The USB cable was disconnected	Das USB-Kabel wurde getrennt
+Data panel	Datenpanel
+Panel data	Paneldaten
+Maximum 6 values	Maximal 6 Werte
+Up to 6 scanner values, for example RPM, speed, coolant and fuel consumption	Bis zu 6 Scannerwerte, zum Beispiel Drehzahl, Geschwindigkeit, Kühlmittel und Verbrauch
+Connect your OBD-II scanner	Verbinde deinen OBD-II-Scanner
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. If it's Bluetooth, pair it first in the head unit's Bluetooth settings (PIN 1234 or 0000).\n3. Tap ⚙ to choose it, then Connect.\n\nCrux watches temperature, voltage, fuel mixture and trouble codes, and warns you by voice even while you use another app.	1. Stecke den ELM327-Scanner in die OBD-Buchse (unter dem Lenkrad) und schalte die Zündung ein.\n2. Bei Bluetooth koppelst du ihn zuerst in den Bluetooth-Einstellungen des Geräts (PIN 1234 oder 0000).\n3. Tippe auf ⚙, um ihn auszuwählen, und dann auf Verbinden.\n\nCrux überwacht Temperatur, Spannung, Gemisch und Fehlercodes und warnt dich per Sprache, auch wenn du in einer anderen App bist.
+Choose scanner	Scanner wählen
+Try with a simulated car	Mit einem simulierten Auto testen
+All normal for now.	Alles normal bis jetzt.
+Monitor not running.	Kein Monitor aktiv.
+The car has no stored codes.	Das Auto hat keine gespeicherten Codes.
+Checked on connect and every 30 seconds.	Sie werden beim Verbinden und alle 30 Sekunden geprüft.
+Tap to see what to do	Tippen, um zu sehen, was zu tun ist
+To have an AI explain the codes, add your API key (Claude, Groq, Gemini or another) in ⚙ → Artificial intelligence. Explanations are saved on the device and then work offline.	Damit eine KI die Codes erklärt, trage deinen API-Schlüssel (Claude, Groq, Gemini oder einen anderen) unter ⚙ → Künstliche Intelligenz ein. Die Erklärungen werden auf dem Gerät gespeichert und funktionieren danach ohne Internet.
+The check-engine light turns off and the data the garage uses for diagnosis is erased. If the fault persists, the code will come back. Write the codes down first.	Die Motorkontrollleuchte erlischt und die Daten, die die Werkstatt zur Diagnose nutzt, werden gelöscht. Besteht der Fehler weiter, erscheint der Code wieder. Notiere die Codes vorher.
+My vehicle (for the AI)	Mein Fahrzeug (für die KI)
+Start the monitor when Crux starts	Monitor beim Start von Crux einschalten
+E.g.: Kia Sorento 2010 2.4 petrol 4x4 automatic	Z. B.: Kia Sorento 2010 2.4 Benzin 4x4 Automatik
+The AI only receives the code, the vehicle you entered and the engine data; never your location. Each request is billed by your provider to your API key.	Die KI erhält nur den Code, das eingegebene Fahrzeug und die Motordaten, nie deinen Standort. Jede Anfrage berechnet dir dein Anbieter über deinen API-Schlüssel.
+alert above	Warnung über
+alert below	Warnung unter
+alert above ±	Warnung über ±
+With the engine running it should be 13.5 to 14.8 V. With the engine off, 12.4 to 12.8 V is normal.	Bei laufendem Motor sollte sie zwischen 13,5 und 14,8 V liegen. Bei ausgeschaltetem Motor sind 12,4 bis 12,8 V normal.
+Normal when running: 85 to 98 °C. It also warns if it rises more than 4 °C per minute above 95 °C.	Normal im Betrieb: 85 bis 98 °C. Warnt auch, wenn sie über 95 °C um mehr als 4 °C pro Minute steigt.
+How much the computer corrects the mixture. Positive = short of fuel (air leak); negative = too much fuel.	Wie stark das Steuergerät das Gemisch korrigiert. Positiv = zu wenig Kraftstoff (Falschluft); negativ = zu viel.
+Information only: this value doesn't trigger alerts.	Nur zur Information: Dieser Wert löst keine Warnungen aus.
+VEHICLE	FAHRZEUG
+What each card shows	Was jede Karte zeigt
+Music, the vehicle monitor (temperature, voltage, RPM and alerts) or a live chart	Musik, der Fahrzeugmonitor (Temperatur, Spannung, Drehzahl und Warnungen) oder ein Live-Diagramm
+Live chart	Live-Diagramm
+Player card chart	Diagramm der Player-Karte
+Scanner value to chart (last 5 minutes)	Scannerwert für das Diagramm (letzte 5 Minuten)
+Center card	Mittlere Karte
+The map, the vehicle monitor or a live chart. Without the map, Android Auto and CarPlay open from the button bar	Die Karte, der Fahrzeugmonitor oder ein Live-Diagramm. Ohne Karte öffnen sich Android Auto und CarPlay über die Tastenleiste
+Center card chart	Diagramm der mittleren Karte
+Speed (GPS)	Geschwindigkeit (GPS)
+Speed box	Geschwindigkeitsfeld
+GPS speed or, in large type, another scanner value (for example coolant temperature)	Die GPS-Geschwindigkeit oder groß ein anderer Scannerwert (zum Beispiel die Kühlmitteltemperatur)
+This card	Diese Karte
+Change this card…	Diese Karte ändern…
+Which value to chart?	Welchen Wert darstellen?
+Change what it shows…	Ändern, was sie zeigt…
+◀  Move left	◀  Nach links verschieben
+Move right  ▶	Nach rechts verschieben  ▶
+Card width…	Kartenbreite…
+Card width	Kartenbreite
+Back to the default order and size	Zur üblichen Reihenfolge und Größe zurück
+It's already on the left	Sie ist schon links
+It's already on the right	Sie ist schon rechts
+Wide	Breit
+Extra wide	Sehr breit
+✋  Adjust by touch (move and resize)	✋  Mit dem Finger anpassen (verschieben und Größe ändern)
+Drag the handle between two cards to resize · drag a card to move it	Ziehe den Griff zwischen zwei Karten, um die Breite zu ändern · ziehe eine Karte, um sie zu verschieben
+adjusts itself	passt sich selbst an
+TRIP	FAHRT
+ALTITUDE	HÖHE
+grade —	Steigung —
+Long-press to reset the trip or change the widgets	Lange drücken, um die Fahrt zurückzusetzen oder die Widgets zu ändern
+Remove this shortcut	Diese Verknüpfung entfernen
+Shortcut {}	Verknüpfung {}
+Altitude, grade and heading	Höhe, Steigung und Richtung
+Trip (km, time, consumption)	Fahrt (km, Zeit, Verbrauch)
+Vehicle value…	Fahrzeugwert…
+Shortcuts (3 apps)	Verknüpfungen (3 Apps)
+Vehicle value	Fahrzeugwert
+Widget	Widget
+Remove the strip	Leiste entfernen
+Widget strip	Widget-Leiste
+Which value to show?	Welchen Wert anzeigen?
+Remove the widget strip below	Untere Widget-Leiste entfernen
+Widget strip below (altitude, trip, apps…)	Widget-Leiste unten (Höhe, Fahrt, Apps…)
+Drag the handles to resize · drag a card to move it · tap a widget to change it	Ziehe die Griffe, um Größen zu ändern · ziehe eine Karte, um sie zu verschieben · tippe auf ein Widget, um es zu ändern
+Add widget strip	Widget-Leiste hinzufügen
+Add a widget	Ein Widget hinzufügen
+Adjust sizes by touch	Größen mit dem Finger anpassen
+Remove this widget	Dieses Widget entfernen
+Shortcuts (apps)	Verknüpfungen (Apps)
+MUSIC	MUSIK
+Music (song and controls)	Musik (Titel und Steuerung)
+Drag the handles to resize · drag a card to move it · tap a widget to change it · ✕ hides a card	Ziehe die Griffe, um Größen zu ändern · ziehe eine Karte, um sie zu verschieben · tippe auf ein Widget, um es zu ändern · ✕ blendet eine Karte aus
+Hide the vehicle card	Fahrzeugkarte ausblenden
+Hide the music card	Musikkarte ausblenden
+Show the vehicle card	Fahrzeugkarte einblenden
+Show the music card	Musikkarte einblenden
+The AI receives only the code, the vehicle you typed and the engine data; never your location. The VIN is sent only if you enable it here. Each query is charged by your provider with your API key.	Die KI erhält nur den Code, das eingegebene Fahrzeug und die Motordaten, nie deinen Standort. Die FIN wird nur gesendet, wenn du es hier aktivierst. Jede Anfrage berechnet dir dein Anbieter über deinen API-Schlüssel.
+Android Auto / CarPlay apps with a notification: {} · media: {}	Android-Auto-/CarPlay-Apps mit Benachrichtigung: {} · Medien: {}
+▶ with nothing playing opens your music app: {}	▶ ohne Wiedergabe öffnet deine Musik-App: {}
+no (Android Auto / CarPlay connected)	nein (Android Auto / CarPlay verbunden)
+Music from any app (Android 5+): {}	Musik aus jeder App (Android 5+): {}
+not available on this Android	auf diesem Android nicht verfügbar
+notification access {} · reader connected {}	Benachrichtigungszugriff {} · Leser verbunden {}
+YES	JA
+NO	NEIN
+Music audio in the system: {}	Musikton im System: {}
+Media sessions: {}	Mediensitzungen: {}
+none (no app publishes what's playing)	keine (keine App meldet, was läuft)
+the reader didn't start	der Leser ist nicht gestartet
+no access ({})	kein Zugriff ({})
+HCN screen (sourceinfo service): {}	HCN-Bildschirm (Dienst sourceinfo): {}
+not applicable (this screen isn't HCN)	nicht zutreffend (dieser Bildschirm ist kein HCN)
+not tested	nicht geprüft
+connected, polled every 2 s (no events)	verbunden, Abfrage alle 2 s (ohne Ereignisse)
+connected, with service events	verbunden, mit Ereignissen des Dienstes
+System Bluetooth (AVRCP): {}	System-Bluetooth (AVRCP): {}
+no events	keine Ereignisse
+{} events, the last one {} s ago: {}	{} Ereignisse, das letzte vor {} s: {}
+Live traffic: {}	Live-Verkehr: {}
+active	aktiv
+inactive	inaktiv
+unit source: {}	Quelle des Geräts: {}
+last reading: {}	letzte Abfrage: {}
+events received: {}	empfangene Ereignisse: {}
+file tags: {}	Tags der Datei: {}
+{} s, {} s ago	{} s, vor {} s
+simulated (test hook)	simuliert (Testhaken)
+read: «{}» — {} · {}/{} s · {}	gelesen: «{}» — {} · {}/{} s · {}
+«{}» — {} · {} · {} s	«{}» — {} · {} · {} s
+playing	läuft
+paused	pausiert
+state ?	Status ?
+Magnetic gray	Magnetgrau
+Pearl white	Perlweiß
+Deep black	Tiefschwarz
+Platinum gray	Platingrau
+Graphite	Graphit
+Racing red	Rennrot
+Arctic blue	Arktisblau
+Modern beige	Modernes Beige
+Next service	Nächste Wartung
+The Carbono theme car, seen from above. You can also change it with a long press on the car.	Das Auto des Themas Carbono, von oben gesehen. Du kannst es auch mit langem Drücken auf das Auto ändern.
+Clean cards on a textured carbon background with a soft light from below (or pearl gray in light mode). Your vehicle up large with the speedometer and the two nearest services, the map with the player and weather floating on top, and a pill-shaped app bar.	Klare Karten auf strukturiertem Carbon-Hintergrund mit sanftem Licht von unten (oder Perlgrau im hellen Modus). Dein Fahrzeug groß mit Tacho und den zwei nächsten Wartungen, die Karte mit Player und Wetter darüber und eine App-Leiste in Pillenform.
+RPM next to the speedometer	Drehzahl neben dem Tacho
+A small tachometer beside it, with the RPM from the OBD scanner (only while it's connected)	Ein kleiner Drehzahlmesser daneben, mit der Drehzahl vom OBD-Scanner (nur solange er verbunden ist)
+Car mileage (OBD scanner)	Kilometerstand des Autos (OBD-Scanner)
+The car's odometer is {} and the oil change is due (every {}).	Der Kilometerstand des Autos ist {}, der Ölwechsel ist fällig (alle {}).
+In the center card	In der mittleren Karte
+Map and video: swipe the card to go from the map to the videos on the memory and USB drives	Karte und Video: Wische über die Karte, um von der Karte zu den Videos im Speicher und auf USB-Sticks zu wechseln
+Map and video	Karte und Video
+Video folder	Videoordner
+Tap to choose. If you don't choose one, it searches the whole memory and the USB drives	Tippen zum Auswählen. Ohne Auswahl wird der ganze Speicher und alle USB-Sticks durchsucht
+All	Alle
+Video while moving	Video während der Fahrt
+Above 5 km/h. The law forbids watching video while driving	Über 5 km/h. Video schauen während der Fahrt ist gesetzlich verboten
+Always cover	Immer verdecken
+Without storage permission videos can't be searched	Ohne Speicherberechtigung können keine Videos gesucht werden
+Searching for videos…	Videos werden gesucht…
+videos	Videos
+Can't play here	Kann hier nicht abgespielt werden
+open it in full screen	im Vollbild öffnen
+Searching for videos in the memory and USB drives…	Videos im Speicher und auf USB-Sticks werden gesucht…
+No videos. Copy videos (MP4 or MKV) to the memory or a USB drive, or choose the folder in Settings → Map & weather.	Keine Videos. Kopiere Videos (MP4 oder MKV) in den Speicher oder auf einen USB-Stick, oder wähle den Ordner in Einstellungen → Karte & Wetter.
+Watch in full screen	Im Vollbild ansehen
+No video app for full screen	Keine Video-App für das Vollbild
+Do you want to keep watching the video?	Möchtest du das Video weiter ansehen?
+Picture paused while driving · audio keeps playing	Bild angehalten während der Fahrt · der Ton läuft weiter
+Only shown when the car is stopped	Wird nur bei stehendem Auto angezeigt
+Without GPS or scanner, it's unknown whether the car is moving	Ohne GPS oder Scanner ist unbekannt, ob das Auto fährt
+Choose video	Video auswählen
+Careful while driving	Vorsicht beim Fahren
+Keep your eyes on the road. Watching video while driving is dangerous and illegal in many countries. If you continue, you do so at your own risk.	Behalte die Straße im Blick. Videos während der Fahrt anzusehen ist gefährlich und in vielen Ländern verboten. Wenn du fortfährst, tust du das auf eigene Verantwortung.
+Keep watching	Weiter ansehen
+Storage	Speicher
+No videos in this folder	Keine Videos in diesem Ordner
+No videos	Keine Videos
+Playing	Wird abgespielt
+Thumbnail in progress: opening anyway	Vorschaubild wird erstellt: wird trotzdem geöffnet
+Open	Öffnen
+retry	neuer Versuch
+Ready	Bereit
+First frame	Erstes Bild
+no picture	kein Bild
+The screen can't show the picture of this video	Der Bildschirm kann das Bild dieses Videos nicht anzeigen
+Press and hold the full-screen button to open it in VLC or another app	Halte die Vollbild-Taste gedrückt, um es in VLC oder einer anderen App zu öffnen
+None of the videos in the list could be opened	Keines der Videos in der Liste konnte geöffnet werden
+no video	kein Video
+Video diagnostics	Video-Diagnose
+Format of each video and what the screen can decode	Format jedes Videos und was der Bildschirm dekodieren kann
+Video decoders	Video-Decoder
+Latest videos	Letzte Videos
+No video has been opened yet	Es wurde noch kein Video geöffnet
+Saved to StradaDiag/video.txt	Gespeichert in StradaDiag/video.txt
+read with the video stopped	werden bei gestopptem Video gelesen
+the screen has no decoder for	der Bildschirm hat keinen Decoder für
+asks for more than the screen can decode	verlangt mehr, als der Bildschirm dekodieren kann
+Not compatible with this screen	Nicht kompatibel mit diesem Bildschirm
+Convert it to H.264 at 720p or 1080p landscape, 30 frames per second	Wandle es in H.264 mit 720p oder 1080p im Querformat und 30 Bildern pro Sekunde um
+No thumbnail	Kein Vorschaubild
+Read several values per request	Mehrere Werte pro Abfrage lesen
+Your scanner doesn't support it: Crux reads one value at a time. Turn it on to try again	Dein Scanner versteht das nicht: Crux liest einen Wert nach dem anderen. Einschalten, um es erneut zu versuchen
+Faster. Turn it off if your scanner keeps disconnecting	Schneller. Ausschalten, wenn dein Scanner ständig die Verbindung verliert
+Thumbnail taken from the video	Vorschaubild aus dem Video
+Huge	Riesig
+«Extra large» and «Huge» also make the names bigger	«Sehr groß» und «Riesig» vergrößern auch die Namen
+Find album art online	Albumcover im Internet suchen
+If a song arrives without album art (e.g. over Bluetooth), it is looked up on MusicBrainz and Cover Art Archive and, if not found, on iTunes or Deezer. Only the title and artist are sent	Kommt ein Titel ohne Cover (z. B. über Bluetooth), wird es bei MusicBrainz und im Cover Art Archive gesucht, sonst bei iTunes oder Deezer. Gesendet werden nur Titel und Interpret
+Delete saved album art	Gespeicherte Cover löschen
+Covers downloaded from the internet and saved on this unit	Aus dem Internet geladene und auf dem Gerät gespeicherte Cover
+Album art deleted	Cover gelöscht
+Testing…	Wird getestet…
+Test the album art search	Cover-Suche testen
+Tests each server with the song that's playing and shows the exact error	Testet jeden Server mit dem laufenden Titel und zeigt den genauen Fehler
+Album art test	Cover-Test
+Saved to StradaDiag/caratulas.txt	Gespeichert in StradaDiag/caratulas.txt
+Navigate here	Hierhin navigieren
+Car position	Position des Autos
+Bottom: while navigating, see more of the road ahead (with the map in direction of travel)	Unten: beim Navigieren mehr Straße voraus sehen (mit der Karte in Fahrtrichtung)
+Center	Mitte
+Bottom	Unten
+Welcome at startup	Begrüßung beim Einschalten
+A light glides behind the logo and the name, everything lights up and it greets you (about 7 seconds). Tap it to skip	Ein Licht gleitet hinter Logo und Namen vorbei, alles leuchtet auf und du wirst begrüßt (etwa 7 Sekunden). Tippen zum Überspringen
+Voice greeting	Sprachbegrüßung
+Uses the screen's voice, no internet needed. If there's no voice for your language, only the text appears	Mit der Stimme des Displays, ohne Internet. Gibt es keine Stimme für deine Sprache, erscheint nur der Text
+Watch the welcome	Begrüßung ansehen
+To be greeted by name, enter it in Your vehicle → Your name	Damit du mit Namen begrüßt wirst, trage ihn unter Dein Fahrzeug → Dein Name ein
+No voice was found on this screen	Auf diesem Display wurde keine Stimme gefunden
+There's no voice for this language on this screen: only the text is shown	Für diese Sprache gibt es auf diesem Display keine Stimme: Es wird nur der Text angezeigt
+Export the factory Bluetooth app	Bluetooth-App ab Werk exportieren
+If Bluetooth music doesn't show on the home screen: save that app to a .zip file (on the screen or a USB drive) so you can send it and Crux can learn to read it. No ADB needed	Wenn die Bluetooth-Musik nicht auf dem Startbildschirm erscheint: Speichere diese App als .zip-Datei (auf dem Display oder einem USB-Stick), damit du sie schicken kannst und Crux lernt, sie zu lesen. Ohne ADB
+Export Bluetooth app	Bluetooth-App exportieren
+No factory Bluetooth apps were found	Keine Bluetooth-Apps ab Werk gefunden
+All factory Bluetooth and music apps (recommended)	Alle Bluetooth- und Musik-Apps ab Werk (empfohlen)
+detected	erkannt
+Which app should be exported?	Welche App exportieren?
+Where should the file be saved?	Wo soll die Datei gespeichert werden?
+Couldn't export	Export fehlgeschlagen
+Couldn't save the file	Die Datei konnte nicht gespeichert werden
+Attach that .zip file to your GitHub report (or to the message where you were asked for it). If it's larger than 25 MB, upload it to Google Drive and share the link.	Hänge diese .zip-Datei an deine Meldung auf GitHub an (oder an die Nachricht, in der sie angefragt wurde). Ist sie größer als 25 MB, lade sie bei Google Drive hoch und teile den Link.
+Export ready	Export fertig
+Clean cards in three columns with your accent color: a tall player with big cover art (it slides away to one side and the map grows), the map with your city, a large clock, the weather for the coming days and your next maintenance with three app shortcuts. The app bar goes at the bottom or on one side.	Schlichte Karten in drei Spalten in deiner Akzentfarbe: der hohe Player mit großem Cover (er lässt sich zur Seite schieben und die Karte wird größer), die Karte mit deiner Stadt, die Uhrzeit groß, das Wetter der nächsten Tage und die nächste Wartung mit drei App-Verknüpfungen. Die App-Leiste sitzt unten oder seitlich.
+Shortcut	Verknüpfung
+Change app	App ändern
+Remove shortcut	Verknüpfung entfernen
+Couldn't open the app. Long-press it to choose another one.	Die App ließ sich nicht öffnen. Gedrückt halten, um eine andere zu wählen.
+It's hidden in App bar → Bar layout. On the sides, the cards reach all the way down.	Sie ist unter App-Leiste → Leistenlayout ausgeblendet. Seitlich reichen die Karten bis ganz nach unten.
+On the sides, the cards reach all the way down.	Seitlich reichen die Karten bis ganz nach unten.
+A pill-shaped dashboard with your accent color: the sporty speedometer and the map in circles with the logo in the middle, plus the time, weather and date on its tab. Swipe the pill to enlarge the map or watch a video. Below, the player with round cover art and your upcoming maintenance (swap their sides). The app bar goes on one side or at the bottom.	Ein Cockpit in Pillenform in deiner Akzentfarbe: der sportliche Tacho und die Karte in Kreisen mit dem Logo in der Mitte, dazu Uhrzeit, Wetter und Datum in seinem Reiter. Wische über die Pille, um die Karte zu vergrößern oder ein Video anzusehen. Darunter der Player mit rundem Cover und deine nächsten Wartungen (Seiten tauschbar). Die App-Leiste kommt an eine Seite oder nach unten.
+Upcoming maintenance	Nächste Wartungen
+Maintenance goes on the other side.	Die Wartungen kommen auf die andere Seite.
+On one side or along the bottom.	An einer Seite oder ganz unten.
+It's hidden in App bar → Bar layout.	Sie ist unter App-Leiste → Leistenlayout ausgeblendet.
+Edit icon	Symbol bearbeiten
+Same for both themes	Gleich in beiden Designs
+One for each theme	Eines pro Design
+Tap an icon to change it. A square PNG with a transparent background works best	Tippe auf ein Symbol, um es zu ändern. Am besten ein quadratisches PNG mit transparentem Hintergrund
+Icon for both themes	Symbol für beide Designs
+Icon for the light theme	Symbol für das helle Design
+Icon for the dark theme	Symbol für das dunkle Design
+Original icon	Originalsymbol
+Choose the image	Wähle das Bild
+Looking for images…	Bilder werden gesucht…
+Opening the image…	Bild wird geöffnet…
+No images found (.png/.jpg). Copy them to the USB drive or to Download.	Keine Bilder gefunden (.png/.jpg). Kopiere sie auf den USB-Stick oder nach Download.
+Couldn't save the icon	Symbol konnte nicht gespeichert werden
+Map mode	Kartenmodus
+Separate from the interface theme. Auto: by schedule. System: follows the screen's dark mode	Getrennt vom Design der Oberfläche. Auto: nach Uhrzeit. System: folgt dem Dunkelmodus des Bildschirms
+Same as the interface	Wie die Oberfläche
+Dark map from	Dunkle Karte ab
+Light map from	Helle Karte ab
+Your dashboard's unit, for oil and maintenance (e.g. an imported car that shows miles)	Die Einheit deines Tachos, für Öl und Wartung (z. B. ein Importauto, das Meilen anzeigt)
+Same as speed	Wie die Geschwindigkeit
+Play when opened	Beim Öffnen abspielen
+Asks the app to start playing. Almost all music apps accept it; some factory radios don't	Bittet die App, mit der Wiedergabe zu beginnen. Fast alle Musik-Apps machen das; manche Werksradios nicht
+You didn't choose an image: the icon stays as it was. Tap Light or Dark to choose one	Du hast kein Bild gewählt: das Symbol bleibt, wie es war. Tippe auf Hell oder Dunkel, um eins zu wählen
+Beware of scams	Vorsicht vor Betrug
+Crux is free and not for sale. stradaos.com and similar sites are not ours: don't pay or download anything there. The only official sources are:	Crux ist kostenlos und wird nicht verkauft. stradaos.com und ähnliche Seiten gehören nicht uns: Bezahle dort nichts und lade nichts herunter. Die einzigen offiziellen Quellen sind:
+If there is ever a new website, we'll announce it here and wherever we've always promoted Crux.	Falls es einmal eine neue Website gibt, kündigen wir sie hier an und dort, wo wir Crux immer vorgestellt haben.
+Official download	Offizieller Download
+Crux is free. Only download it from GitHub or from our website	Crux ist kostenlos. Lade es nur von GitHub oder von unserer Website herunter
+Crux is free and not for sale. The only official sources are GitHub (github.com/lordnordic-debug/Crux) and our website:	Crux ist kostenlos und wird nicht verkauft. Die einzigen offiziellen Quellen sind GitHub (github.com/lordnordic-debug/Crux) und unsere Website:
+In {} the player sits on the map	Bei {} liegt der Player auf der Karte
+In {} the cards have a fixed place	Bei {} haben die Karten einen festen Platz
+{} always shows your vehicle	{} zeigt immer dein Fahrzeug
+{} has no vehicle card	{} hat keine Fahrzeugkarte
+{} has its own speedometer	{} hat einen eigenen Tacho
+In {} you navigate with “Go to…” on the map	Bei {} navigierst du mit „Ziel…“ auf der Karte
+The {} bar has no room for names	Die Leiste von {} hat keinen Platz für Namen
+{} has its own maintenance card	{} hat eine eigene Wartungskarte
+Theme in use: {}	Aktives Design: {}
+Dimmed options don't change anything with this theme. They work again if you change themes.	Abgeblendete Optionen ändern bei diesem Design nichts. Sie funktionieren wieder, wenn du das Design wechselst.
+Change theme	Design wechseln
+With a premium theme, the bar is either shown or hidden. Its side is below if the theme allows it	Bei einem Premium-Design wird die Leiste angezeigt oder ausgeblendet. Die Seite steht darunter, wenn das Design es erlaubt
+Shown	Sichtbar
+Bar position	Seite der Leiste
+On the driver's side (right-hand drive: Right)	Auf der Fahrerseite (Rechtslenker: Rechts)
+In {}, Extra large and Huge look like Large	Bei {} sehen Sehr groß und Riesig wie Groß aus
+Map buttons	Kartentasten
+{} settings	Einstellungen von {}
+Display	Anzeige
+Your car	Dein Auto
+Aurora and Cobalto are free. The others are unlocked with a donation of 5 USD, or 8 USD for two themes. All Crux features remain free.	Aurora und Cobalto sind kostenlos. Die anderen werden mit einer Spende von 5 USD freigeschaltet, oder 8 USD für zwei Designs. Alle Funktionen von Crux bleiben kostenlos.
+Aurora and Cobalto are free. The others are unlocked with a donation. All Crux features remain free.	Aurora und Cobalto sind kostenlos. Die anderen werden mit einer Spende freigeschaltet. Alle Funktionen von Crux bleiben kostenlos.
+Remove	Entfernen
+Map view	Kartenansicht
+3D: the map tilts so you see more road ahead (best with «Direction of travel»). If the screen gets slow, go back to 2D	3D: Die Karte kippt nach hinten und du siehst mehr Straße voraus (am besten mit «Fahrtrichtung»). Wird der Bildschirm langsam, zurück zu 2D
+Street name	Straßenname
+Below the car, like in Waze. With the offline map it comes from the .map file; otherwise it is looked up online	Unter dem Auto, wie bei Waze. Mit der Offline-Karte kommt er aus der .map-Datei, sonst wird er online abgefragt
+3D (tilted) map and street name	3D-Karte (geneigt) und Straßenname
+street name from the offline map	Straßenname aus der Offline-Karte
+street name online (Photon)	Straßenname online (Photon)
+Phone screen	Handybildschirm
+Enlarge	Vergrößern
+Phone screen settings	Einstellungen Handybildschirm
+Off in Settings → Connection	Aus unter Einstellungen → Verbindung
+Looking for phones on the network…	Suche nach Handys im Netzwerk…
+This screen: %s	Dieser Bildschirm: %s
+See and use your phone here: maps, music or any app you like	Sieh und nutze dein Handy hier: Karten, Musik oder jede App
+No network: connect the screen to Wi-Fi	Kein Netzwerk: verbinde den Bildschirm mit WLAN
+iPhone: not for now. With iPhone use CarPlay (adapter); with Android you can also use Android Auto.	iPhone: vorerst nicht. Mit iPhone nutze CarPlay (Adapter); mit Android geht auch Android Auto.
+Install Crux Link	Installiere Crux Link
+On your Android phone (5 or newer): scan the code or go to the Crux website.	Auf deinem Android-Handy (5 oder neuer): scanne den Code oder öffne die Crux-Seite.
+Connect both to the same network	Verbinde beide mit demselben Netzwerk
+Easiest: the screen connects to the phone's hotspot.	Am einfachsten: der Bildschirm verbindet sich mit dem Hotspot des Handys.
+Tap “Cast” on the phone	Tippe auf dem Handy auf „Übertragen“
+Android asks for permission every time. Sound keeps going through the car's Bluetooth.	Android fragt jedes Mal nach der Erlaubnis. Der Ton läuft weiter über das Bluetooth des Autos.
+Different Crux Link version: update both apps	Andere Crux-Link-Version: aktualisiere beide Apps
+That app is not the official Crux Link	Diese App ist nicht das offizielle Crux Link
+See your Android phone here with the Crux Link app, over Wi-Fi	Sieh dein Android-Handy hier mit der App Crux Link, über WLAN
+Open the phone panel	Handy-Panel öffnen
+Also with the edge tab or a “Phone” button on the bar	Auch über den Randreiter oder eine Taste „Handy“ in der Leiste
+On the side opposite the vehicle panel	Auf der dem Fahrzeug-Panel gegenüberliegenden Seite
+This screen's address	Adresse dieses Bildschirms
+In case the phone doesn't find it by itself: type it in Crux Link	Falls das Handy ihn nicht selbst findet: in Crux Link eintippen
+No network	Kein Netzwerk
+Download Crux Link	Crux Link herunterladen
+The free app for your phone (Android 5 or newer)	Die kostenlose App fürs Handy (Android 5 oder neuer)
+Install Crux Link on your Android phone to see its screen here.	Installiere Crux Link auf deinem Android-Handy, um seinen Bildschirm hier zu sehen.
+Phone connected: open it with the edge tab	Handy verbunden: öffne es über den Randreiter
+Turn on “Phone screen” to use Crux Link	Schalte „Handybildschirm“ ein, um Crux Link zu nutzen
+Cards next to the phone	Karten neben dem Handy
+Weather, speed and shortcuts next to the video	Wetter, Geschwindigkeit und Verknüpfungen neben dem Video
+Switch sound to Bluetooth	Ton auf Bluetooth umschalten
+When the phone connects, briefly opens “Bluetooth Audio” so the sound plays through the car	Beim Verbinden des Handys wird kurz „Bluetooth-Audio“ geöffnet, damit der Ton über das Auto läuft
+While driving, use the phone screen only for maps, music and calls. Don't watch videos or play games: it's dangerous and illegal in many countries.	Nutze den Handybildschirm während der Fahrt nur für Karten, Musik und Anrufe. Schau keine Videos und spiele nicht: Das ist gefährlich und in vielen Ländern verboten.
+Recents	Letzte Apps
+Update Crux Link to control your phone from here	Aktualisiere Crux Link, um das Handy von hier aus zu bedienen
+Your phone needs Android 7 or newer to be controlled from here	Dein Handy braucht Android 7 oder neuer, um von hier aus bedient zu werden
+To control your phone from here, turn on touch control in Crux Link	Um das Handy von hier aus zu bedienen, schalte in Crux Link die Touch-Steuerung ein
+Rotate phone	Handy drehen
+To rotate your phone from here, allow “Display over other apps” in Crux Link	Um das Handy von hier aus zu drehen, erlaube in Crux Link „Über anderen Apps einblenden“
+Phone in landscape: apps that only work in portrait may look odd	Handy im Querformat: Apps, die nur im Hochformat funktionieren, können seltsam aussehen
+Phone back to normal	Handy wie vorher
+No phone	Kein Handy
+Mirage Glass wallpaper	Hintergrund von Mirage Glass
+It shows behind the glass. Pick one of ours or your own image.	Er erscheint hinter dem Glas. Wähle einen mitgelieferten oder ein eigenes Bild.
+Liquid	Flüssig
+Boreal	Nordlicht
+Ocean	Ozean
+Dunes	Dünen
+Neon	Neon
+Forest	Wald
+Your image	Dein Bild
+Storage or USB	Speicher oder USB
+Choose image…	Bild wählen…
+Glass	Glas
+Soft	Leicht
+Strong	Stark
+Darken the wallpaper	Hintergrund abdunkeln
+A little	Etwas
+Wallpaper	Hintergrund
+Behind the glass. Also by long-pressing an empty spot on the home screen	Hinter dem Glas. Auch durch langes Drücken auf eine freie Stelle des Startbildschirms
+Phone window	Handy-Fenster
+With no phone connected it shows the live map	Ohne verbundenes Handy zeigt es die Live-Karte
+In {} the window shows the map or your phone	Bei {} zeigt das Fenster die Karte oder dein Handy
+Glass cards over the wallpaper you choose (9 included or your own image). The Crux Link phone window sits on one side and, with no phone, shows the live map. The time, the weather, the speedometer in its three styles and the player with the album art behind the glass. Long-press an empty spot of the wallpaper to change it.	Glaskarten über dem Hintergrund deiner Wahl (9 mitgeliefert oder ein eigenes Bild). Das Handy-Fenster von Crux Link sitzt an einer Seite und zeigt ohne Handy die Live-Karte. Uhrzeit, Wetter, der Tacho in seinen drei Stilen und der Player mit dem Cover hinter dem Glas. Lange auf eine freie Stelle des Hintergrunds drücken, um ihn zu ändern.
+Aurora and Cobalto are free. The others are a one-time purchase on Google Play. All Crux features stay free.	Aurora und Cobalto sind kostenlos. Die anderen kaufst du einmalig bei Google Play. Alle Funktionen von Crux bleiben kostenlos.
+Crux is free. Download it only from Google Play, GitHub or our website	Crux ist kostenlos. Lade es nur von Google Play, GitHub oder unserer Website herunter
+The only official sources of Crux are Google Play, GitHub (github.com/lordnordic-debug/Crux) and our website. This is Crux on Google Play:	Die einzigen offiziellen Quellen für Crux sind Google Play, GitHub (github.com/lordnordic-debug/Crux) und unsere Website. Das ist Crux bei Google Play:
+If you enjoy Crux, give it a star on GitHub.	Wenn dir Crux gefällt, gib ihm einen Stern auf GitHub.
+To install it, open “{}” with the screen's file manager.	Zum Installieren öffne „{}“ mit dem Dateimanager des Bildschirms.
+Add folder…	Ordner hinzufügen…
+Choose your videos folder (in the memory or on a USB drive) in Settings → Map & weather → Video folder.	Wähle den Ordner mit deinen Videos (im Speicher oder auf einem USB-Stick) unter Einstellungen → Karte & Wetter → Videoordner.
+Tap to choose your videos folder (in the memory or on a USB drive)	Tippen, um den Ordner mit deinen Videos zu wählen (im Speicher oder auf einem USB-Stick)
+Couldn't open the folder	Der Ordner konnte nicht geöffnet werden
+Restore Google Play purchases	Google-Play-Käufe wiederherstellen
+Your payment is pending. When Google confirms it, the theme unlocks by itself.	Deine Zahlung ist ausstehend. Sobald Google sie bestätigt, wird das Design automatisch freigeschaltet.
+Check now	Jetzt prüfen
+Connecting to Google Play…	Verbindung zu Google Play…
+Buy {} once with Google Play. It's yours forever on every screen and phone with your Google account.	Kaufe {} einmalig über Google Play. Es gehört dir für immer auf allen Bildschirmen und Handys mit deinem Google-Konto.
+All Crux features are still free.	Alle Funktionen von Crux bleiben kostenlos.
+Buy · {}	Kaufen · {}
+Buy	Kaufen
+Restore purchases	Käufe wiederherstellen
+Payment pending	Zahlung ausstehend
+{} is yours. Thanks for supporting Crux.	{} gehört dir. Danke, dass du Crux unterstützt.
+Looking for your purchases on Google Play…	Suche deine Käufe bei Google Play…
+We didn't find any themes bought with this Google account.	Mit diesem Google-Konto wurden keine Designs gekauft.
+Done: you have 1 theme purchased.	Fertig: Du hast 1 Design gekauft.
+Done: you have {} themes purchased.	Fertig: Du hast {} Designs gekauft.
+This theme isn't on sale on Google Play yet. Try again later.	Dieses Design ist noch nicht bei Google Play erhältlich. Versuche es später erneut.
+No connection to Google Play. Check the internet and try again.	Keine Verbindung zu Google Play. Prüfe das Internet und versuche es erneut.
+Google Play isn't available on this device or account. Open Play Store, sign in and try again.	Google Play ist auf diesem Gerät oder Konto nicht verfügbar. Öffne den Play Store, melde dich an und versuche es erneut.
+Google Play couldn't complete the purchase. Try again; you weren't charged.	Google Play konnte den Kauf nicht abschließen. Versuche es erneut; dir wurde nichts berechnet.
+ADAS Vision	ADAS-Ansicht
+ADAS (Driver Assistance)	ADAS (Fahrerassistenz)
+Enable ADAS	ADAS aktivieren
+Forward collision, lane departure, pedestrian & traffic alerts	Frontkollisions-, Spurhalte-, FuÃŸgÃ¤nger- und Verkehrswarnungen
+Open ADAS Vision	ADAS-Ansicht Ã¶ffnen
+Fullscreen camera, 3D road & reality modes	Vollbild-Kamera, 3D-StraÃŸe & Reality-Modus
+ADAS settings	ADAS-Einstellungen
+Mode, camera source, calibration, alerts & neural pack	Modus, Kameraquelle, Kalibrierung, Warnungen & Neural-Paket
+3D Road	3D-StraÃŸe
+Reality	Reality
+ADAS Â· Assist Only	ADAS Â· Nur Assistenz
+BRAKE!	BREMSEN!
+Brake! Vehicle ahead	Bremsen! Fahrzeug voraus
+Pedestrian ahead	FuÃŸgÃ¤nger voraus
+Lead vehicle moving	Vordermann fÃ¤hrt an
+Horizon	Horizont
+Hood	Motorhaube
+Horizon updated	Horizont aktualisiert
+Horizon drift Â· Tap to calibrate	Horizont verschoben Â· Tippen zum Kalibrieren
+Drag horizon, hood & center to align	Horizont, Haube & Mitte zum Ausrichten ziehen
+Camera Source	Kameraquelle
+Camera source	Kameraquelle
+Default mode	Standardmodus
+Open ADAS Fullscreen	ADAS im Vollbild Ã¶ffnen
+Calibrate horizon & hood	Horizont & Haube kalibrieren
+ADAS on home map card	ADAS auf Start-Kartenkachel
+Forward collision warning	Frontkollisionswarnung
+Lane departure warning	Spurverlassenswarnung
+Pedestrian & cyclist alert	FuÃŸgÃ¤nger- & Radfahrerwarnung
+Lead vehicle departure	Anfahrhinweis Vordermann
+Tier 2 Neural Pack	Tier-2-Neuralpaket
+Neural model pack	Neural-Modellpaket
+Companion engine	Companion-Engine
+Offline map & GPS needed for 3D buildings	Offline-Karte & GPS fÃ¼r 3D-GebÃ¤ude nÃ¶tig
+ADAS paused: head unit hot	ADAS pausiert: GerÃ¤t zu heiÃŸ
+ADAS alerts muted	ADAS-Warnungen stumm
+ADAS alerts active	ADAS-Warnungen aktiv
+ADAS is a driving aid only. Camera vision may miss vehicles, lanes, or pedestrians in poor weather, glare, or night conditions. Always keep your eyes on the road and stay in full control of your vehicle.	ADAS ist nur ein Fahrassistent. Bei schlechtem Wetter, Blendung oder Nacht kann die Kamera Fahrzeuge, Spuren oder FuÃŸgÃ¤nger Ã¼bersehen. Behalten Sie stets die StraÃŸe im Blick und die volle Kontrolle.
+I Understand	Verstanden
+Demo Simulation	Demo-Simulation
+USB UVC	USB-UVC
+System Camera	Systemkamera
+USB camera unplugged	USB-Kamera getrennt
+Companion app not installed	Companion-App nicht installiert
+Requires Android 5.0+	Erfordert Android 5.0+
+Not downloaded	Nicht heruntergeladen
+Enable Tier 2 neural detector	Tier-2-Neuraldetektor aktivieren

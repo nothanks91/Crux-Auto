@@ -1,0 +1,2363 @@
+﻿# Crux · tr translation. Format: english<TAB>translation. See I18n.java.
+Radio	Radyo
+Camera	Kamera
+Files	Dosyalar
+Settings	Ayarlar
+Music	Müzik
+Navigation	Navigasyon
+Browser	Tarayıcı
+Web browser	Web tarayıcı
+Head unit	Ünite
+First choose the Bluetooth music app	Önce Bluetooth müzik uygulamasını seçin
+Bluetooth music	Bluetooth müziği
+Couldn't open the app	Uygulama açılamadı
+My app	Uygulamam
+My vehicle	Aracım
+Tap to add a photo of your vehicle	Araç fotoğrafınızı eklemek için dokunun
+Speed	Hız
+Map diagnostics	Harita teşhisi
+Searching for GPS…	GPS aranıyor…
+Searching GPS	GPS aranıyor
+Live · offline	Canlı · internetsiz
+Last position · offline	Son konum · internetsiz
+Live map	Canlı harita
+Last known position	Bilinen son konum
+Nothing playing	Çalan bir şey yok
+Radio, Bluetooth or USB	Radyo, Bluetooth veya USB
+Internet on the screen	Ekrandan internet
+Couldn't open “{}”. Long-press it to choose another app.	«{}» açılamadı. Başka bir uygulama seçmek için basılı tutun.
+Button {} · {}	Düğme {} · {}
+Change app or function	Uygulamayı veya işlevi değiştir
+Rename	Yeniden adlandır
+Reset ({})	Sıfırla ({})
+Button reset	Düğme sıfırlandı
+Close	Kapat
+Close  ✕	Kapat  ✕
+★  Crux functions (Music, Navigation, Android Auto…)	★  Crux işlevleri (Müzik, Navigasyon, Android Auto…)
+What does button {} open?	{} düğmesi ne açıyor?
+Button {} function	{} düğmesinin işlevi
+Button {} name (empty = the app's name)	{} düğmesinin adı (boş = uygulamanın adı)
+Save	Kaydet
+Cancel	İptal
+Saved: {}	Kaydedildi: {}
+Choose your music app	Müzik uygulamanızı seçin
+Choose your navigation app	Navigasyon uygulamanızı seçin
+Automatic · {}	Otomatik · {}
+{}\n    → {}	{}\n    → {}
+Good morning	Günaydın
+Good afternoon	İyi günler
+Good evening	İyi akşamlar
+Player diagnostics	Oynatıcı teşhisi
+Accessibility	Erişilebilirlik
+Turn on “Android Auto album art” (Crux)	«Android Auto albüm kapağı»nı açın (Crux)
+Couldn't open Accessibility	Erişilebilirlik açılamadı
+Turn on “AA current track” in Open Headunit	Open Headunit'te «AA geçerli parça»yı açın
+“No installed apps work with this USB accessory”	«Bu USB aksesuarıyla hiçbir uygulama çalışmıyor»
+That message is caused by a factory mirroring app (EasyConnection/CarbitLink) that grabs the USB before the app you chose.\n\n1. Unplug the phone.\n2. Settings → Apps → EasyConnection → “Clear data”.\n3. Turn the car off and on.\n4. In Open Headunit → USB, if your phone shows as “Ignored”, tap it to allow it.	Bu uyarıya, USB'yi seçtiğiniz uygulamadan önce tutan fabrika yansıtma uygulaması (EasyConnection/CarbitLink) neden olur.\n\n1. Telefonun bağlantısını kesin.\n2. Ayarlar → Uygulamalar → EasyConnection → «Verileri sil».\n3. Aracı kapatıp açın.\n4. Open Headunit → USB bölümünde telefonunuz «Yoksayıldı» görünüyorsa izin vermek için dokunun.
+Open EasyConnection	EasyConnection'ı aç
+No mirroring apps installed	Yansıtma uygulaması yüklü değil
+Exporting… this can take a minute	Dışa aktarılıyor… bir dakika sürebilir
+Diagnostics ready	Teşhis hazır
+Saved to:\n{}\n\nCopy the CruxDiag folder to a USB drive and attach it to an issue in the Crux repository on GitHub.	Şuraya kaydedildi:\n{}\n\nCruxDiag klasörünü bir USB belleğe kopyalayın ve GitHub'daki Crux deposunda bir «issue»ya ekleyin.
+12 hours	12 saat
+24 hours	24 saat
+Automatic	Otomatik
+Auto	Oto
+12 hours (a.m./p.m.)	12 saat (öö/ös)
+Time format	Saat biçimi
+Applies when Crux restarts	Crux yeniden başlatılınca uygulanır
+Red	Kırmızı
+Orange	Turuncu
+Yellow	Sarı
+Green	Yeşil
+Teal	Turkuaz
+Blue	Mavi
+Purple	Mor
+Pink	Pembe
+Silver	Gümüş
+Welcome to Crux	Crux'a hoş geldiniz
+Let's set up the launcher your way: your name, your vehicle, the color and the photo. It takes less than a minute and you can change it later with the gear ⚙.	Başlatıcıyı size göre ayarlayalım: adınız, aracınız, renk ve fotoğraf. Bir dakikadan kısa sürer ve sonra dişli ⚙ simgesinden değiştirebilirsiniz.
+Start	Başla
+What's your name?	Adınız nedir?
+Vehicle name (e.g. Mazda 2, Spark GT)	Araç adı (örn.: Mazda 2, Spark GT)
+Short tag (trim or plate). Leave it empty if you don't want one	Kısa etiket (donanım veya plaka). İstemiyorsanız boş bırakın
+Later	Daha sonra
+Not found	Bulunamadı
+Which app does each button open?	Her düğme hangi uygulamayı açar?
+Looks good	Uygun
+Next	İleri
+Accent color	Vurgu rengi
+Choose another photo	Başka fotoğraf seç
+Remove the photo	Fotoğrafı kaldır
+Choose photo	Fotoğraf seç
+Vehicle photo	Araç fotoğrafı
+Where should we get the photo from?	Fotoğrafı nereden alalım?
+Tip: use a side or front photo of the car on a plain background (white, gray or sky). The background is removed automatically.	İpucu: aracın yandan veya önden, düz fonlu (beyaz, gri veya gökyüzü) bir fotoğrafını kullanın. Fon kendiliğinden kaldırılır.
+Storage / USB	Depolama / USB
+Gallery	Galeri
+Choose the photo	Fotoğrafı seçin
+Looking for photos…	Fotoğraflar aranıyor…
+No photos found (.jpg/.png). Copy them to the USB drive or to Download.	Fotoğraf bulunamadı (.jpg/.png). Bunları USB belleğe veya Download klasörüne kopyalayın.
+Removing the background…	Fon kaldırılıyor…
+Couldn't open the image	Görsel açılamadı
+Couldn't open the image: {}	Görsel açılamadı: {}
+The photo already has a transparent background	Fotoğrafın fonu zaten saydam
+No plain background detected (it will be used as is)	Düz fon algılanmadı (olduğu gibi kullanılacak)
+Preview · level {} of 4	Önizleme · 4 üzerinden {} düzeyi
+Preview · level {} of 4 (also removes the floor reflection)	Önizleme · 4 üzerinden {} düzeyi (zemin yansımasını da kaldırır)
+Use this one	Bunu kullan
+Photo saved	Fotoğraf kaydedildi
+Couldn't save the photo	Fotoğraf kaydedilemedi
+Remove more background	Daha fazla fon kaldır
+Removing more background…	Daha fazla fon kaldırılıyor…
+Not a valid image	Geçerli bir görsel değil
+Chosen app	Seçilen uygulama
+CarPlay needs an Apple authentication chip inside the head unit, so it can't be enabled with an app alone.\n\n• If your screen has built-in CarPlay, long-press this button and choose its app (ZLink, CarLink, TLink…).\n• If not, you can use a USB CarPlay adapter for Android screens (Carlinkit/AutoKit style): install its app and this button will open it.	CarPlay, ünitenin içinde Apple kimlik doğrulama çipi gerektirir; bu yüzden yalnızca bir uygulamayla etkinleştirilemez.\n\n• Ekranınızda yerleşik CarPlay varsa bu düğmeyi basılı tutun ve uygulamasını seçin (ZLink, CarLink, TLink…).\n• Yoksa Android ekranlar için bir USB CarPlay adaptörü kullanabilirsiniz (Carlinkit/AutoKit türü): uygulamasını kurun, bu düğme onu açacaktır.
+Got it	Anladım
+Choose app	Uygulama seç
+Back to home	Ana ekrana dön
+Your vehicle	Aracınız
+Appearance	Görünüm
+Connection	Bağlantı
+Shortcuts & apps	Kısayollar ve uygulamalar
+Map & weather	Harita ve hava durumu
+System	Sistem
+About	Hakkında
+Details	Bilgiler
+Your name	Adınız
+Shown in the home screen greeting	Ana ekrandaki karşılamada görünür
+Vehicle name	Araç adı
+Tag	Etiket
+Trim or plate. Leave it empty to hide it	Donanım veya plaka. Gizlemek için boş bırakın
+Tag (empty to hide it)	Etiket (gizlemek için boş)
+Photo	Fotoğraf
+It's cropped and its background removed automatically	Otomatik olarak kırpılır ve fonu kaldırılır
+Set	Ayarlı
+No photo	Fotoğraf yok
+Language	Dil
+Automatic: the system's language	Otomatik: sistemin dili
+Theme	Tema
+Mode	Mod
+Automatic: light from 6 a.m. to 6 p.m.	Otomatik: 06.00-18.00 arası açık
+Dark	Koyu
+Light	Açık
+Color	Renk
+Buttons, player ring, route and tags	Düğmeler, oynatıcı halkası, rota ve etiketler
+Clock	Saat
+Phone	Telefon
+How to connect the phone	Telefon nasıl bağlanır
+The app that opens when connecting via USB	USB ile bağlanınca açılan uygulama
+Ask	Sor
+Android Auto app	Android Auto uygulaması
+Orange button on the center card	Orta karttaki turuncu düğme
+CarPlay app	CarPlay uygulaması
+Needs a screen with CarPlay or an adapter	CarPlay'li bir ekran veya adaptör gerekir
+None	Hiçbiri
+Help	Yardım
+The phone says “No installed apps work…”	Telefon «Hiçbir uygulama çalışmıyor…» diyor
+How to stop EasyConnection from grabbing the USB	EasyConnection'ın USB'yi alması nasıl önlenir
+Bottom bar (long-press them on the home screen to change them)	Alt çubuk (değiştirmek için ana ekranda basılı tutun)
+App: {}	Uygulama: {}
+Function: {}	İşlev: {}
+Preferred apps	Tercih edilen uygulamalar
+Opens when you tap the player	Oynatıcıya dokununca açılır
+Tap to choose	Seçmek için dokunun
+Opens with the map button	Harita düğmesiyle açılır
+App for each function	Her işlevin uygulaması
+The app that plays Bluetooth audio (used to switch the sound)	Bluetooth sesini çalan uygulama (sesi geçirmek için kullanılır)
+Review all buttons	Tüm düğmeleri gözden geçir
+Quick list of what each one opens, like in the setup wizard	Kurulum sihirbazındaki gibi, her birinin ne açtığının hızlı listesi
+Reset	Sıfırlandı
+Reset shortcuts	Kısayolları sıfırla
+The bar goes back to default and factory apps are searched again	Çubuk varsayılana döner ve fabrika uygulamaları yeniden aranır
+Shortcuts reset	Kısayollar sıfırlandı
+Weather	Hava durumu
+Show the weather	Hava durumunu göster
+At the top, next to the greeting (needs internet)	Üstte, karşılamanın yanında (internet gerekir)
+Unit	Birim
+City	Şehir
+Empty = automatic via GPS	Boş = GPS ile otomatik
+{} (GPS)	{} (GPS)
+City (empty = automatic via GPS)	Şehir (boş = GPS ile otomatik)
+Preferred navigation app	Tercih edilen navigasyon uygulaması
+Opens with the map button (Waze, Maps, OsmAnd…)	Harita düğmesiyle açılır (Waze, Maps, OsmAnd…)
+Map	Harita
+Map brightness	Harita parlaklığı
+Dark mode only	Yalnızca koyu modda
+Low	Düşük
+Medium	Orta
+High	Yüksek
+Sources tried and errors	Denenen kaynaklar ve hatalar
+Map unavailable	Harita kullanılamıyor
+Map source (advanced)	Harita kaynağı (gelişmiş)
+Custom URL with {z}/{x}/{y}	{z}/{x}/{y} ile özel URL
+Custom	Özel
+Tile URL {z}/{x}/{y} (empty = automatic)	Döşeme URL'si {z}/{x}/{y} (boş = otomatik)
+© OpenStreetMap contributors	© OpenStreetMap katkıcıları
+Music app	Müzik uygulaması
+Preferred music app	Tercih edilen müzik uygulaması
+Opens when you tap the player on the home screen	Ana ekrandaki oynatıcıya dokununca açılır
+Now playing	Çalan parça
+Android Auto album art	Android Auto albüm kapağı
+Reads the Open Headunit notification (accessibility)	Open Headunit bildirimini okur (erişilebilirlik)
+On	Açık
+Off	Kapalı
+Music from any app	Herhangi bir uygulamadan müzik
+Android 5+: notification access	Android 5+: bildirim erişimi
+Couldn't open the setting	Ayar açılamadı
+Active source, notification reader and Bluetooth	Etkin kaynak, bildirim okuyucu ve Bluetooth
+Bluetooth audio	Bluetooth sesi
+Back to Bluetooth when Android Auto disconnects	Android Auto bağlantısı kesilince Bluetooth'a dön
+When the cable is unplugged, briefly opens the Bluetooth music app so the sound keeps playing over Bluetooth	Kablo çıkarıldığında sesin Bluetooth üzerinden devam etmesi için Bluetooth müzik uygulamasını bir an açar
+Listen to Bluetooth	Bluetooth'u dinle
+On this screen, tap ▶ on the home screen: Crux switches the sound to Bluetooth (for example, coming from the radio)	Bu ekranda ana ekrandaki ▶ simgesine dokunun: Crux sesi Bluetooth'a geçirir (örneğin radyodan geliyorsanız)
+Switch to Bluetooth when you press play on the phone (beta)	Telefonda oynat'a basınca Bluetooth'a geç (deneme)
+Briefly opens “Bluetooth audio” and comes back. Some screens don't detect play from the phone	«Bluetooth sesi»ni bir an açar ve geri döner. Bazı ekranlarda telefondan gelen oynat'ı algılamaz
+Try now	Şimdi dene
+Briefly opens “Bluetooth audio” and returns home	«Bluetooth sesi»ni bir an açar ve ana ekrana döner
+Open the Bluetooth music app when the phone connects	Telefon bağlanınca Bluetooth müzik uygulamasını aç
+For screens that only play Bluetooth with their app open: opens it for a moment and returns home	Bluetooth'u yalnızca kendi uygulaması açıkken çalan ekranlar için: uygulamayı bir an açar ve ana ekrana döner
+Bluetooth music app	Bluetooth müzik uygulaması
+The one that plays Bluetooth on this screen	Bu ekranda Bluetooth sesini çalan uygulama
+Time before returning home	Ana ekrana dönmeden önceki süre
+Raise it if the audio cuts out when returning	Dönerken ses kesiliyorsa artırın
+Opens the Bluetooth music app and returns home	Bluetooth müzik uygulamasını açar ve ana ekrana döner
+Advanced	Gelişmiş
+Extra music broadcasts	Ek müzik bildirimleri
+Broadcast names from other head units	Diğer ünitelerin yayın (broadcast) adları
+Extra broadcast actions (comma separated)	Ek yayın eylemleri (virgülle ayrılmış)
+Head unit settings	Ünite ayarları
+The screen's settings (the brand's own, if any)	Ekranın ayarları (varsa markanın kendi ayarları)
+Setup wizard	İlk kurulum sihirbazı
+Name, vehicle, color and photo	Ad, araç, renk ve fotoğraf
+Compatibility	Uyumluluk
+What works on this screen	Bu ekranda neler çalışıyor
+Each feature, the Android version it needs and its status here	Her işlev, hangi Android sürümünden itibaren çalıştığı ve buradaki durumu
+Support	Destek
+Export diagnostics	Teşhisi dışa aktar
+Saves information about the audio apps to internal storage	Ses uygulamalarının bilgilerini dahili belleğe kaydeder
+This screen:	Bu ekran:
+Note: the screen says Android {}, but inside it's {}.	Dikkat: ekran Android {} diyor, ama içinde aslında {} var.
+Requires:	Gerekli:
+Here:	Burada:
+Home, map, weather, speedometer	Ana ekran, harita, hava durumu, hız göstergesi
+Track and album art over Bluetooth	Bluetooth ile parça ve albüm kapağı
+factory Bluetooth app detected	fabrika Bluetooth uygulaması bulundu
+depends on the brand	markaya bağlı
+Home ▶ button switches the sound to Bluetooth	Ana ekrandaki ▶ düğmesi sesi Bluetooth'a geçirir
+Clinkway / Autochips screens	Clinkway / Autochips ekranlar
+works even coming from the radio	radyodan geliyor olsanız da çalışır
+on other brands: “Open the Bluetooth music app when the phone connects”	diğer markalarda: «Telefon bağlanınca Bluetooth müzik uygulamasını aç»
+on	açık
+off; some screens don't detect play from the phone	kapalı; bazı ekranlarda telefondan gelen oynat'ı algılamaz
+Android Auto album art (Open Headunit)	Android Auto albüm kapağı (Open Headunit)
+Android 4.1+ · accessibility	Android 4.1+ · erişilebilirlik
+accessibility not turned on yet	erişilebilirlik henüz açılmadı
+Music from any app (Spotify, YouTube…)	Herhangi bir uygulamadan müzik (Spotify, YouTube…)
+notification access not granted yet	bildirim erişimi henüz verilmedi
+not available on {}	{} üzerinde kullanılamıyor
+Android Auto with Open Headunit	Open Headunit ile Android Auto
+Android 4.1+ · USB cable	Android 4.1+ · USB kablosu
+Open Headunit installed	Open Headunit kurulu
+Open Headunit not installed yet	Open Headunit henüz kurulmadı
+Screen's own Android Auto / CarPlay	Ekranın kendi Android Auto / CarPlay'i
+If the screen has it	Ekranda varsa
+not detected	algılanmadı
+Screen with CarPlay or USB adapter	CarPlay'li ekran veya USB adaptör
+Map with secure internet (TLS 1.2)	Güvenli internete sahip harita (TLS 1.2)
+Android 4.1+ (Crux enables it)	Android 4.1+ (Crux etkinleştirir)
+on Android 4.x only some map servers respond	Android 4.x'te yalnızca bazı harita sunucuları yanıt verir
+Install updates from the app	Güncellemeleri uygulamadan kur
+asks for “Install unknown apps” permission	«Bilinmeyen uygulamaları yükle» izni ister
+No crashes logged	Kayıtlı çökme yok
+Crash log	Çökme kaydı
+Clear	Açık
+Log cleared	Kayıt temizlendi
+Free and open source. A new life for Android car screens.	Ücretsiz ve açık kaynak. Arabanın Android ekranlarına yeni bir hayat.
+Version	Sürüm
+Screen's Android	Ekranın Android sürümü
+Actual: {} · see what works here	Gerçek: {} · burada nelerin çalıştığını gör
+Unexpected crashes or freezes of Crux on this screen	Bu ekranda Crux'un beklenmedik çökmeleri veya donmaları
+No crashes	Çökme yok
+View	Gör
+Updates	Güncellemeler
+Installed from {}	{} üzerinden kuruldu
+Updates arrive through that app	Güncellemeler o uygulama üzerinden gelir
+Also notify about versions on GitHub	GitHub'daki sürümleri de bildir
+Check for updates automatically	Güncellemeleri otomatik denetle
+Optional: GitHub downloads don't go through the store's review	İsteğe bağlı: GitHub indirmeleri mağaza denetiminden geçmez
+When Crux opens with internet, once a day	Crux internetle açıldığında, günde bir kez
+Updates from GitHub	GitHub'dan güncellemeler
+You installed Crux from {}. If you turn this on, Crux will check the versions published at github.com/{} once a day and offer to download them from there.\n\nThose downloads don't go through the store's review. GitHub may have a version a little before the store.	Crux'u {} üzerinden kurdunuz. Bunu açarsanız Crux günde bir kez github.com/{} adresinde yayımlanan sürümleri denetler ve oradan indirmeyi önerir.\n\nBu indirmeler mağaza denetiminden geçmez. GitHub'da bir sürüm mağazadan biraz önce olabilir.
+Turn on	Aç
+Update channel	Güncelleme kanalı
+Check for updates	Güncellemeleri denetle
+Not checked yet	Henüz denetlenmedi
+Last checked: {}	Son denetim: {}
+Community	Topluluk
+Star it on GitHub	GitHub'da yıldız ver
+Helps more people find Crux	Daha fazla kişinin Crux'u bulmasına yardımcı olur
+Give it a star ⭐	Yıldız ver ⭐
+Open the repository and tap “Star”. Thanks!	Depoyu açın ve «Star»a dokunun. Teşekkürler!
+Donate	Bağış yap
+If Crux brought your screen back to life, buy me a coffee	Crux ekranınızı hayata döndürdüyse bana bir kahve ısmarlayın
+Support the project ☕	Projeyi destekle ☕
+Crux is free. Donations help maintain it and test it on more screens.	Crux ücretsizdir. Bağışlar onu sürdürmeye ve daha fazla ekranda test etmeye yardımcı olur.
+Report a problem or suggest something	Sorun bildir veya öneri sun
+Create an issue on GitHub (attach the diagnostics)	GitHub'da bir «issue» oluşturun (teşhisi ekleyin)
+Report a problem	Sorun bildir
+Tell us your screen model and its Android version. You can attach the CruxDiag folder (System → Export diagnostics).	Ekran modelinizi ve Android sürümünü yazın. CruxDiag klasörünü ekleyebilirsiniz (Sistem → Teşhisi dışa aktar).
+Source code	Kaynak kodu
+GPL-3.0 license	GPL-3.0 lisansı
+Credits & licenses	Katkılar ve lisanslar
+License	Lisans
+Maps	Haritalar
+© OpenStreetMap contributors, OpenTopoMap, Esri	© OpenStreetMap katkıcıları, OpenTopoMap, Esri
+Open Headunit (GPL-3.0) · Android Auto is a Google trademark	Open Headunit (GPL-3.0) · Android Auto, Google'ın ticari markasıdır
+QR codes	QR kodları
+Icons	Simgeler
+Root certificates	Kök sertifikalar
+Checking for updates…	Güncellemeler denetleniyor…
+Couldn't check	Denetlenemedi
+This screen couldn't connect to GitHub ({}). You can check the versions from your phone:	Bu ekran GitHub'a bağlanamadı ({}). Sürümleri telefonunuzdan denetleyebilirsiniz:
+You have the latest version ({})	En son sürüme sahipsiniz ({})
+Sources checked:\n{}	Denetlenen kaynaklar:\n{}
+incompatible encryption	şifreleme desteklenmiyor
+no internet	internet yok
+no internet / DNS	internet yok / DNS
+timed out	zaman aşımı
+network error	ağ hatası
+your app store	uygulama mağazanız
+You have {} · new: {}	Sizde {} var · yeni: {}
+Improvements and fixes.	İyileştirmeler ve düzeltmeler.
+New Crux version	Yeni Crux sürümü
+You have {} · on GitHub: {}\nUpdate from {} when it arrives. Downloading from GitHub skips the store's review.	Sizde {} var · GitHub'da: {}\nGeldiğinde {} üzerinden güncelleyin. GitHub'dan indirmek mağaza denetimini atlar.
+View on GitHub	GitHub'da gör
+Download from GitHub:	GitHub'dan indir:
+Download and install	İndir ve kur
+Download the new version from:	Yeni sürümü şuradan indirin:
+Skip this version	Bu sürümü atla
+Downloading Crux {}…	Crux {} indiriliyor…
+Download it from your phone	Telefonunuzdan indirin
+This screen couldn't download the file. Scan the code, download the APK and copy it via USB.	Bu ekran dosyayı indiremedi. Kodu tarayın, APK'yı indirin ve USB ile aktarın.
+Enjoying Crux?	Crux'u beğendiniz mi?
+If you like using Crux, give it a star on GitHub. And if it brought your screen back to life, consider buying me a coffee ☕	Crux'u kullanmayı seviyorsanız GitHub'da bir yıldız verin. Ekranınızı hayata döndürdüyse bir kahve ısmarlamayı düşünün ☕
+Give a star	Yıldız ver
+Crux is free. Donations help maintain it.	Crux ücretsizdir. Bağışlar onu sürdürmeye yardımcı olur.
+Scan it with your phone's camera or go to:	Telefonunuzun kamerasıyla tarayın veya şuraya gidin:
+Open here	Burada aç
+No browser available	Kullanılabilir tarayıcı yok
+Open Headunit · USB	Open Headunit · USB
+Tap to install	Kurmak için dokunun
+Screen or adapter	Ekran veya adaptör
+Choose your screen's settings app	Ekranınızın ayarlar uygulamasını seçin
+Couldn't open settings	Ayarlar açılamadı
+Couldn't find the {} app. Choose it from the list.	{} uygulamasını bulamadım. Listeden seçin.
+↺  Automatic (default)	↺  Otomatik (varsayılan)
+Which app opens “{}”?	«{}» hangi uygulamayı açar?
+This screen doesn't have built-in Android Auto.\n\nInstall the free app “Open Headunit” (github.com/andreknieriem/headunit-revived): copy its APK to the USB drive or to Download and tap the button again. Then connect the phone with a USB cable.	Bu ekranda yerleşik Android Auto yok.\n\nÜcretsiz «Open Headunit» uygulamasını kurun (github.com/andreknieriem/headunit-revived): APK'sını USB belleğe veya Download klasörüne kopyalayın ve düğmeye yeniden dokunun. Sonra telefonu USB kablosuyla bağlayın.
+Android Auto via USB cable (needs the Android Auto app on the phone)	USB kablosuyla Android Auto (telefonda Android Auto uygulaması gerekir)
+Screen mirroring (needs the CarbitLink app on the phone)	Ekran yansıtma (telefonda CarbitLink uygulaması gerekir)
+Android Auto / CarPlay built into the screen	Ekranda yerleşik Android Auto / CarPlay
+Another app…	Başka uygulama…
+How do you want to connect your phone?	Telefonunuzu nasıl bağlamak istersiniz?
+Connection: {}. Change it by long-pressing the button.	Bağlantı: {}. Düğmeyi basılı tutarak değiştirin.
+the browser	tarayıcı
+“{}” needs a newer Android than this screen has. Opening the factory browser.	«{}» bu ekrandakinden daha yeni bir Android gerektiriyor. Fabrika tarayıcısını açıyorum.
+No browser found. Long-press it to choose one.	Tarayıcı bulunamadı. Birini seçmek için basılı tutun.
+Allow “Install unknown apps” for Crux and tap again.	Crux için «Bilinmeyen uygulamaları yükle»ye izin verin ve yeniden dokunun.
+Turn on “Unknown sources” and tap again.	«Bilinmeyen kaynaklar»ı açın ve yeniden dokunun.
+Couldn't prepare {}	{} hazırlanamadı
+Couldn't open the installer for {}	{} için yükleyici açılamadı
+Apps  ·  Android {} (API {})	Uygulamalar  ·  Android {} (API {})
+Partly cloudy	Parçalı bulutlu
+Cloudy	Bulutlu
+Fog	Sisli
+Drizzle	Çisenti
+Rain	Yağmurlu
+Snow	Kar
+Storm	Fırtına
+Live map off	Canlı harita kapalı
+Performance	Performans
+Turn it off if the screen is slow: a decorative map stays and the speedometer keeps working	Ekran yavaşsa kapatın: süs amaçlı bir harita kalır ve hız göstergesi çalışmaya devam eder
+Crux isn't your home screen yet	Crux henüz ana ekranınız değil
+That's why the factory menu shows up when you start the car or tap Home.\n\nTap “Set now”, choose Crux and then “Always”.	Bu yüzden arabayı çalıştırınca veya Ana ekran'a dokununca fabrika menüsü görünür.\n\n«Şimdi ayarla»ya dokunun, Crux'u seçin ve ardından «Her zaman»ı seçin.
+Set now	Şimdi ayarla
+Not now	Şimdi değil
+Don't ask again	Bir daha sorma
+Choose Crux and tap “Always”	Crux'u seçin ve «Her zaman»a dokunun
+Done: Crux is your home screen	Tamam: Crux artık ana ekranınız
+Set Crux manually	Crux'u elle ayarla
+Some screens don't show the list to choose from. Try this:\n\n1. Tap the screen's Home button (the house). If it asks which app to use, choose Crux → Always.\n2. If it doesn't ask: in the screen's settings look for Apps → Default apps → Home app and choose Crux.\n3. On Android 10 or newer, don't choose it from the screen's factory mode (“Launcher”, “Interface” or “UI”): on some brands that leaves other apps unable to open. On Android 4 to 9 you can use that option.\n\nIf your screen always goes back to its factory menu when it starts, turn on “Open Crux at startup” in Settings → System.	Bazı ekranlar seçim listesini göstermez. Şöyle deneyin:\n\n1. Ekranın Ana ekran düğmesine (ev simgesi) dokunun. Hangi uygulamanın kullanılacağını sorarsa Crux → Her zaman seçin.\n2. Sormuyorsa: ekranın ayarlarında Uygulamalar → Varsayılan uygulamalar → Ana ekran (veya «Ana uygulama») bölümünü bulun ve Crux'u seçin.\n3. Android 10 veya daha yenide, ekranın fabrika modundan («Launcher», «Arayüz» veya «UI») seçmeyin: bazı markalarda bu, diğer uygulamaların açılamamasına yol açar. Android 4 ile 9 arasında bu seçeneği kullanabilirsiniz.\n\nEkranınız açılışta her zaman fabrika menüsüne dönüyorsa Ayarlar → Sistem bölümünde «Crux'u açılışta aç»ı etkinleştirin.
+Home screen	Ana ekran
+The one that shows at startup and when you tap Home	Açılışta ve Ana ekran'a dokununca görünen ekran
+Crux ✓	Crux ✓
+Another · tap to change	Başka · değiştirmek için dokunun
+Open Crux at startup	Crux'u açılışta aç
+For screens that always start on their factory menu (Android 4 to 9)	Her zaman fabrika menüsünde başlayan ekranlar için (Android 4-9)
+Bluetooth music cuts out or doesn't show?	Bluetooth müziği kesiliyor veya görünmüyor mu?
+What to do in each case	Her durumda ne yapmalı
+• It cuts out when you leave the Bluetooth app: leave with the Home button (the house), not Back. Back closes the factory app, and the music with it.\n\n• It doesn't play until you open the Bluetooth app: turn on “Open the Bluetooth music app when the phone connects” (right here). It opens the app for a moment and returns home.\n\n• The song doesn't show on the home screen (Android 5 or newer): turn on “Music from any app” above and give Crux notification access.\n\n• Check in Settings → Shortcuts & apps that “Bluetooth music” is your screen's Bluetooth app.	• Bluetooth uygulamasından çıkınca kesiliyor: Geri yerine Ana ekran düğmesiyle (ev simgesi) çıkın. Geri, fabrika uygulamasını ve onunla birlikte müziği kapatır.\n\n• Bluetooth uygulamasını açana kadar ses çıkmıyor: «Telefon bağlanınca Bluetooth müzik uygulamasını aç»ı (tam burada) etkinleştirin. Uygulamayı bir an açar ve ana ekrana döner.\n\n• Şarkı ana ekranda görünmüyor (Android 5 veya daha yeni): yukarıdaki «Herhangi bir uygulamadan müzik»i etkinleştirin ve Crux'a bildirim erişimi verin.\n\n• Ayarlar → Kısayollar ve uygulamalar bölümünde «Bluetooth müziği»nin ekranınızın Bluetooth uygulaması olduğunu kontrol edin.
+No permission	İzin yok
+GPS off	GPS kapalı
+Units	Birimler
+Automatic: mph in the US and UK	Otomatik: ABD ve Birleşik Krallık'ta mph
+Permissions → Location → Allow	İzinler → Konum → İzin ver
+Turn on location for Crux in the screen's settings	Ekranın ayarlarında Crux için konumu açın
+Turn on location (GPS)	Konumu (GPS) aç
+Turn on location (GPS) in the screen's settings	Ekranın ayarlarında konumu (GPS) açın
+No location permission · tap here	Konum izni yok · buraya dokunun
+Location off · tap here	Konum kapalı · buraya dokunun
+No GPS signal · tap here	GPS sinyali yok · buraya dokunun
+Test version	Deneme sürümü
+Simulate screen	Ekranı benzet
+To try other sizes on a tablet or phone	Tablet veya telefonda başka boyutları denemek için
+Real	Gerçek
+Oil	Yağ
+Set up	Ayarla
+Change it!	Değiştir!
+Estimated odometer	Tahmini kilometre
+Next change	Sonraki değişim
+{} to go	{} kaldı
+It's due!	Zamanı geldi!
+Oil change	Yağ değişimi
+I've done the oil change	Yağ değişimini yaptım
+Correct the current odometer	Geçerli kilometreyi düzelt
+Change how often it's done	Ne sıklıkla yapıldığını değiştir
+Turn off the reminder	Hatırlatıcıyı kapat
+Oil change reminder	Yağ değişimi hatırlatıcısı
+Crux can't read the car's dashboard odometer. Enter it once and Crux will add the distance you drive using GPS, to remind you when the change is due.\n\nNow and then you can correct it with the real dashboard reading.	Crux arabanın gösterge panelindeki kilometreyi okuyamaz. Bir kez girin; Crux GPS ile kat ettiğiniz mesafeyi ekleyerek değişim zamanı geldiğinde sizi uyarır.\n\nAra sıra gösterge panelindeki gerçek değerle düzeltebilirsiniz.
+Odometer at the last oil change ({})	Son yağ değişimi kaç {}de yapıldı?
+Current dashboard odometer	Gösterge panelindeki geçerli kilometre
+How many {} between oil changes?	Yağı kaç {}de bir değiştiriyorsunuz?
+Enter a valid number	Geçerli bir sayı girin
+Dashboard odometer at the change	Değişim sırasında gösterge panelindeki kilometre
+Time for an oil change	Yağ değişimi zamanı
+The estimated odometer is ≈ {} and the oil change is due (every {}).	Tahmini kilometre ≈ {} ve yağ değişiminin zamanı geldi (her {}).
+Have you done it?	Yaptınız mı?
+Done	Yaptım
+Not yet	Henüz değil
+Shown next to the speed; alerts you when it's due	Hızın yanında gösterilir ve zamanı gelince uyarır
+Current odometer	Geçerli kilometre
+Estimated with GPS. Correct it with the dashboard reading anytime	GPS ile tahmin edilir. İstediğiniz zaman gösterge panelindeki değerle düzeltin
+How often	Ne sıklıkla
+Map orientation	Harita yönü
+Map points	Harita yönü
+Direction of travel: turns with the car while you drive	Gidiş yönünüze göre: sürerken arabayla birlikte döner
+North up	Kuzey yukarı
+Direction of travel	Gidiş yönü
+Last change	Son değişim
+Correct the last change	Son değişimi düzelt
+Does your dashboard show kilometers or miles?	Gösterge paneliniz kilometre mi mil mi gösteriyor?
+Kilometers (km)	Kilometre (km)
+Miles (mi)	Mil (mi)
+Check the last change	Son değişimi kontrol et
+The last change ({}) is higher than the current odometer ({}). Did you type it in a different unit?	Son değişim ({}) geçerli kilometrenin ({}) üzerinde kalıyor. Farklı bir birimde mi yazdınız?
+Correct	Düzelt
+Save anyway	Yine de kaydet
+Dashboard odometer when it was done	Yapıldığında gösterge panelindeki kilometre
+Hidden: {}	Gizli: {}
+Hide from the drawer	Uygulama çekmecesinden gizle
+App info	Uygulama bilgisi
+Hidden. To show it again: Settings → Shortcuts & apps → Hidden apps	Gizli. Yeniden görmek için: Ayarlar → Kısayollar ve uygulamalar → Gizli uygulamalar
+App drawer	Uygulama çekmecesi
+Hidden apps	Gizli uygulamalar
+Not shown in the drawer, but still installed and available for the buttons	Çekmecede görünmezler ama kurulu kalırlar ve düğmelere atanabilirler
+Search apps	Uygulama ara
+Apps hidden from the drawer	Çekmecede gizlenen uygulamalar
+All apps are shown	Tüm uygulamalar gösteriliyor
+Hidden apps: {}	Gizli uygulamalar: {}
+Uninstall	Kaldır
+Leave Crux	Crux'tan çık
+Open the factory launcher	Fabrika başlatıcısını aç
+Leaves Crux without uninstalling it	Crux'u kaldırmadan ondan çıkar
+Disable Crux	Crux'u devre dışı bırak
+If the screen got stuck on Crux: it turns itself off, with no Android pop-ups	Ekran Crux'ta kilitli kaldıysa: Android pencereleri olmadan kendini kapatır
+Uninstall Crux	Crux'u kaldır
+Android asks for confirmation	Android onay ister
+I couldn't find another home screen on this device	Bu cihazda başka bir ana ekran bulamadım
+Which one is the factory launcher?	Hangisi fabrika başlatıcısı?
+Couldn't open it	Açılamadı
+I couldn't find another home screen: Crux can't be disabled on this device	Başka bir ana ekran bulamadım: Crux bu cihazda devre dışı bırakılamaz
+Disable Crux?	Crux devre dışı bırakılsın mı?
+Crux stops being the home screen, no longer opens at startup and the factory launcher comes back. It doesn't need Android confirmations, so it works even if the screen got stuck.\n\nTo use it again later: uninstall it from the screen's settings and install it again.	Crux artık ana ekran olmaz, açılışta açılmaz ve fabrika başlatıcısı geri gelir. Android onayı istemez, bu yüzden ekran kilitli kalsa bile işe yarar.\n\nDaha sonra yeniden kullanmak için: ekranın ayarlarından kaldırın ve tekrar kurun.
+Disable	Devre dışı bırak
+Home layout	Ana ekran düzeni
+Music player	Müzik oynatıcı
+Put it on the driver's side to keep it within reach	Elinizin altında olsun diye sürücü tarafına koyun
+Right	Sağ
+Left	Sol
+Vehicle card	Araç kartı
+If you hide it, the speed moves to the top and the map and player get more room	Gizlerseniz hız yukarı taşınır, harita ve oynatıcı daha fazla yer kazanır
+Button bar	Düğme çubuğu
+Side: the buttons go to the side and everything looks bigger on short screens like 1280×480	Yan: düğmeler yana geçer ve 1280×480 gibi kısa ekranlarda her şey daha büyük görünür
+Normal	Normal
+Compact	Kompakt
+Side	Yan
+Oil: set up	Yağ: ayarla
+Change the oil!	Yağı değiştir!
+Oil: {}	Yağ: {}
+Offline map	Çevrimdışı harita
+Map file	Harita dosyası
+A .map file (e.g. colombia.map) in the screen's storage or on a USB drive: the map works without internet	Ekranın belleğinde veya bir USB'de .map dosyası (örn. colombia.map): harita internetsiz çalışır
+Error	Hata
+Couldn't open: {}	Açılamadı: {}
+Tap to stop using it	Kullanmayı bırakmak için dokun
+Offline map removed	Çevrimdışı harita kaldırıldı
+Where do I get the map?	Haritayı nereden alabilirim?
+Free OpenStreetMap maps by country	Ülkeye göre ücretsiz OpenStreetMap haritaları
+Looking for maps…	Haritalar aranıyor
+No map found	Harita bulunamadı
+There are no .map files in the screen's storage or on connected USB drives. Tap “How to get it” to see where to download one.	Ekranın belleğinde veya bağlı USB sürücülerde .map dosyası yok. Nereden indireceğini görmek için "Nasıl alınır" seçeneğine dokun.
+How to get it	Nasıl alınır
+Choose the map	Haritayı seç
+This file can't be used	Bu dosya kullanılamıyor
+It must be a mapsforge map (.map), copied completely.	Eksiksiz kopyalanmış bir mapsforge haritası (.map) olmalı.
+Offline map ready: {}	Çevrimdışı harita hazır: {}
+Without storage permission, maps can't be searched	Depolama izni olmadan harita aranamaz
+Last position · offline map	Son konum • çevrimdışı harita
+file not found	dosya bulunamadı
+no permission to read the file	dosyayı okuma izni yok
+not a mapsforge map (.map)	mapsforge haritası (.map) değil
+the file is incomplete (was it copied completely?)	dosya eksik (tamamen kopyalandı mı?)
+1. On a computer or phone, download your country's map (mapsforge format, free):\ndownload.mapsforge.org/maps/v5\n\nColombia:\ndownload.mapsforge.org/maps/v5/south-america/colombia.map\n\n2. Copy it to a USB drive or to the screen's Download folder.\n\n3. In Settings → Map & weather → Offline map, tap “Map file” and choose it.\n\nThe map is used on the home screen even with internet. To update it, download a new one and replace the file.	1. Bir bilgisayarda veya telefonda ülkenin haritasını indir (mapsforge biçimi, ücretsiz):\ndownload.mapsforge.org/maps/v5\n\nKolombiya:\ndownload.mapsforge.org/maps/v5/south-america/colombia.map\n\n2. Bir USB belleğe veya ekranın Download klasörüne kopyala.\n\n3. Ayarlar → Harita ve hava durumu → Çevrimdışı harita bölümünde "Harita dosyası"na dokunup seç.\n\nHarita internete bağlıyken bile ana ekranda kullanılır. Güncellemek için yenisini indir ve dosyayı değiştir.
+Tap to stop using or delete it	Kullanmayı bırakmak veya silmek için dokun
+Download a map	Harita indir
+Choose your country: it downloads free from OpenStreetMap (mapsforge) and works without internet	Ülkeni seç: OpenStreetMap'ten (mapsforge) ücretsiz indirilir ve internetsiz çalışır
+Loading the list of maps…	Harita listesi yükleniyor
+Couldn't load the list of maps	Harita listesi yüklenemedi
+Check your internet connection and try again.	İnternet bağlantını kontrol edip tekrar dene.
+by region	bölgeye göre
+Choose the continent	Kıtayı seç
+Size	Boyut
+Saved to	Kaydedileceği yer
+Free space	Boş alan
+storage	bellek
+Uses data: best on WiFi or a generous plan. You can keep using the screen; if the signal drops or you turn it off, the download resumes later.	Veri kullanır: en iyisi WiFi veya geniş bir tarife. Ekranı kullanmaya devam edebilirsin; sinyal kesilirse veya kapatırsan indirme sonra devam eder.
+There isn't enough free storage.	Bellekte yeterli boş alan yok.
+Download	İndir
+Downloading the map… you can keep using the screen	Harita indiriliyor, ekranı kullanmaya devam edebilirsin
+Download in progress	İndirme sürüyor
+Download paused	İndirme duraklatıldı
+Pause	Duraklat
+Resume	Devam et
+Cancel download	İndirmeyi iptal et
+Download canceled	İndirme iptal edildi
+Crux downloaded this map. You can stop using it or delete it to free up space.	Bu haritayı Crux indirdi. Alan açmak için kullanmayı bırakabilir veya silebilirsin.
+You can stop using this map (the file isn't deleted).	Bu haritayı kullanmayı bırakabilirsin (dosya silinmez).
+Stop using it	Kullanmayı bırak
+Delete the file	Dosyayı sil
+Map deleted	Harita silindi
+Map downloaded and ready: {}	Harita indirildi ve hazır: {}
+Downloading	İndiriliyor
+Africa	Afrika
+Australia & Oceania	Avustralya ve Okyanusya
+Central America & Caribbean	Orta Amerika ve Karayipler
+Europe	Avrupa
+North America	Kuzey Amerika
+Russia	Rusya
+South America	Güney Amerika
+no connection, retrying…	bağlantı yok, tekrar deneniyor
+the file is incomplete	dosya eksik
+couldn't save the file	dosya kaydedilemedi
+not enough space	yeterli alan yok
+the download was interrupted	indirme kesildi
+No GPS signal · offline map	GPS sinyali yok • çevrimdışı harita
+No GPS signal or internet	GPS sinyali yok veya internet yok
+No GPS signal · last position	GPS sinyali yok • son konum
+Auto: by schedule. System: follows the screen's dark mode (some switch it when you turn on the headlights)	Otomatik: zamanlamaya göre. Sistem: ekranın koyu modunu izler (bazıları farları açınca değiştirir)
+Dark from	Koyu mod başlangıcı
+Light from	Açık mod başlangıcı
+Wi-Fi and Bluetooth icons	Wi-Fi ve Bluetooth simgeleri
+At the top, next to the weather. Tap to turn on or off; press and hold to open its settings	Üstte, hava durumunun yanında. Açmak veya kapatmak için dokunun; ayarlarını açmak için basılı tutun
+Turn off Wi-Fi?	Wi-Fi kapatılsın mı?
+The screen will lose internet (live map, weather and updates).	Ekran internetsiz kalır (canlı harita, hava durumu ve güncellemeler).
+Turn off	Kapat
+This screen doesn't let other apps change Wi-Fi: opening its settings	Bu ekran, Wi-Fi'nin başka uygulamadan değiştirilmesine izin vermiyor: ayarlarını açar
+Turning on Wi-Fi…	Wi-Fi açılıyor…
+Wi-Fi off	Wi-Fi kapalı
+Turn off Bluetooth?	Bluetooth kapatılsın mı?
+Your phone will disconnect (music and calls).	Telefonun bağlantısı kesilir (müzik ve aramalar).
+This screen doesn't let other apps change Bluetooth: opening its settings	Bu ekran, Bluetooth'un başka uygulamadan değiştirilmesine izin vermiyor: ayarlarını açar
+Turning on Bluetooth…	Bluetooth açılıyor…
+Bluetooth off	Bluetooth kapalı
+Side bar position	Kenar çubuğu konumu
+Automatic: on the player's side	Otomatik: oynatıcının bulunduğu taraf
+Button names	Düğme adları
+Under each icon in the bar	Çubuktaki her simgenin altında
+Location permission: {}	Konum izni: {}
+NO (tap the map label)	HAYIR (harita etiketine dokunun)
+yes	evet
+Head unit GPS: {} · network location: {}	Cihaz GPS'i: {} · ağ konumu: {}
+not found	bulunamadı
+off	kapalı
+Last signal: {}	Son sinyal: {}
+none since Crux opened	Crux açıldığından beri yok
+{} s ago	{} sn önce
+{} min ago	{} dk önce
+Searching for {} min	{} dk'dır arıyor
+Position: {}	Konum: {}
+no GPS	GPS yok
+Zoom: {}	Yakınlaştırma: {}
+Offline map: {}	Çevrimdışı harita: {}
+none	yok
+error: {}	hata: {}
+{} · in use	{} · kullanımda
+{} · outside the file's area	{} · dosya alanının dışında
+Tiles drawn from the file: {} · {} ms each	Dosyadan çizilen döşemeler: {} · her biri {} ms
+Provider: {}	Sağlayıcı: {}
+{} · no source answered ({} rounds)	{} · hiçbir kaynak yanıt vermedi ({} tur)
+Tiles downloaded: {} · cached: {}	İndirilen döşemeler: {} · önbellekte: {}
+Errors in a row: {}	Üst üste hatalar: {}
+Last error: {}	Son hata: {}
+Sources tried:	Denenen kaynaklar:
+• {}: {}	• {}: {}
+not tried	denenmedi
+certificate	sertifika
+OSM Germany	OSM Almanya
+OSM France	OSM Fransa
+OSM Humanitarian	OSM İnsani
+Esri dark gray	Esri koyu gri
+not started	başlatılmadı
+TLS ready ({}), {} roots	TLS hazır ({}), {} kök
+TLS ready ({}), {} roots, {} skipped	TLS hazır ({}), {} kök, {} atlandı
+TLS not available: {}	TLS kullanılamıyor: {}
+Wi-Fi and Bluetooth icons at the top	Wi-Fi ve Bluetooth simgeleri üstte
+Bluetooth: phone status from the factory app; tap to open it	Bluetooth: telefon durumu fabrika uygulamasından; açmak için dokunun
+Theme that follows the system dark mode	Sistemin koyu modunu izleyen tema
+Screens that switch it (e.g. with the headlights)	Onu değiştiren ekranlar (ör. farlarla)
+the system is in dark mode	sistem koyu modda
+the system is in light mode	sistem açık modda
+Loading…	Yükleniyor…
+Waiting for location…	Konum bekleniyor…
+High {} · Low {}	En yüksek {} · En düşük {}
+Feels like {}	Hissedilen {}
+Humidity {}	Nem {}
+Wind {}	Rüzgâr {}
+NEXT HOURS	SONRAKİ SAATLER
+NEXT DAYS	SONRAKİ GÜNLER
+Now	Şimdi
+Today	Bugün
+Weather is off in Settings → Map & weather	Hava durumu Ayarlar → Harita ve hava durumu bölümünde kapalı
+Waiting for location to get the weather…	Hava durumu için konum bekleniyor…
+Loading the weather…	Hava durumu yükleniyor…
+Speed and service	Hız ve servis
+On the vehicle card (or at the top if you hide it). Turn it off if your car or screen has no GPS: the photo takes that space	Araç kartında (gizlerseniz üstte). Arabanızda veya ekranda GPS yoksa kapatın: fotoğraf o alanı kaplar
+Oil on the home screen	Ana ekranda yağ durumu
+Next to the speed. Even if you hide it, the oil change alert still shows up	Hızın yanında. Gizleseniz bile yağ değişimi uyarısı çıkmaya devam eder
+Player card	Oynatıcı kartı
+If you hide it, the map gets more space	Gizlerseniz harita daha fazla yer kaplar
+Connection buttons	Bağlantı düğmeleri
+With one or none, the weather fills the free space on the map	Bir veya hiç yoksa hava durumu haritanın boş alanını kaplar
+Android Auto and CarPlay	Android Auto ve CarPlay
+Android Auto only	Yalnızca Android Auto
+CarPlay only	Yalnızca CarPlay
+Navigation button	Navigasyon düğmesi
+The round map button that opens your navigation app	Navigasyon uygulamanızı açan yuvarlak harita düğmesi
+Large	Büyük
+Extra large	Çok büyük
+Hidden	Gizli
+Navigation button side	Navigasyon düğmesi tarafı
+Automatic: on the player's side (the driver's side)	Otomatik: oynatıcının tarafında (sürücü tarafı)
+Use the original photo, without cropping or removing the background	Orijinal fotoğrafı kullanın, kırpmadan ve arka planı kaldırmadan
+The background is removed automatically, or you can use it as is	Arka planı otomatik kaldırılır veya olduğu gibi kullanabilirsiniz
+Rain {}	Yağmur {}
+Opening the photo…	Fotoğraf açılıyor…
+Preview	Önizleme
+Background removed · level {} of 4	Arka plansız · seviye {}/4
+Background removed · level {} of 4 (also removes the floor reflection)	Arka plansız · seviye {}/4 (zemin yansımasını da kaldırır)
+Use the original photo, with background	Orijinal fotoğrafı arka planıyla kullan
+Remove background	Arka planı kaldır
+No plain background found: the photo is used as is	Düz bir arka plan bulunamadı: fotoğraf olduğu gibi kullanılır
+Used as is; you can remove the background if you want	Olduğu gibi kullanılır; isterseniz arka planını kaldırabilirsiniz
+Number of buttons	Düğme sayısı
+"Apps" always stays last	«Apps» her zaman sonda kalır
+Icon size	Simge boyutu
+Small	Küçük
+Bar icons	Çubuk simgeleri
+Apps: the icon of the app each button opens (radio, camera…)	Apps: her düğmenin açtığı uygulamanın simgesi (radyo, kamera…)
+Icon pack	Simge paketi
+Install one (Nova or ADW packs work) and pick it here	Bir tane kurun (Nova veya ADW paketleri olur) ve burada seçin
+Changes the icons of the bar and the app drawer	Çubuğun ve uygulama çekmecesinin simgelerini değiştirir
+None (default icons)	Hiçbiri (varsayılan simgeler)
+No icon packs installed	Kurulu simge paketi yok
+That pack has no icon list (appfilter)	Bu pakette simge listesi (appfilter) yok
+Pack ready: {} icons	Paket hazır: {} simge
+Side: buttons go on the side and everything looks bigger on short screens like 1280×480. Hidden: the Apps button goes at the top	Yan: düğmeler yana gider ve 1280×480 gibi alçak ekranlarda her şey daha büyük görünür. Gizli: Apps düğmesi üste gider
+Text size	Yazı boyutu
+To read better from afar or fit more	Uzaktan daha iyi okumak veya daha fazlasını sığdırmak için
+Speedometer	Hız göstergesi
+On the vehicle card. Uses the accent color	Araç kartında. Vurgu rengini alır
+Digital	Dijital
+Analog	Analog
+Mixed	Karma
+Speedometer on the map	Harita üzerinde hız göstergesi
+Round, in a corner of the map (instead of the speed at the top)	Yuvarlak, haritanın bir köşesinde (üstteki hız yerine)
+Maintenance	Bakımlar
+Other maintenance	Diğer bakımlar
+Add maintenance	Bakım ekle
+Filters, spark plugs, brakes, belt, insurance… Reminds you by distance, by time or whichever comes first	Filtreler, bujiler, frenler, kayış, zorunlu sigorta… Kilometreye, zamana veya önce hangisi gelirse ona göre uyarır
+Air filter	Hava filtresi
+Spark plugs	Bujiler
+Brake pads	Fren balataları
+Brake fluid	Fren hidroliği
+Coolant	Antifriz
+Timing belt	Triger kayışı
+Tire rotation	Lastik rotasyonu
+Alignment and balancing	Rot ayarı ve balans
+Battery check	Akü kontrolü
+Mandatory insurance	Zorunlu trafik sigortası
+Vehicle inspection	Araç muayenesi
+Other (type the name)	Diğer (adı yazın)
+Maintenance name	Bakım adı
+By distance	Kilometreye göre
+By time	Zamana göre
+Whichever comes first	Önce hangisi gelirse
+Every how many months?	Kaç ayda bir?
+Every how many {}?	Kaç {}de bir?
+At how many {} was the last time?	Son sefer kaç {}de yapıldı?
+When was the last time?	Son sefer ne zaman yapıldı?
+Dashboard odometer	Gösterge paneli kilometresi
+Crux can't read the car's odometer. Type it once and Crux adds what you drive using GPS.	Crux arabanın kilometresini okuyamaz. Bir kez yazın, Crux GPS ile gittiğiniz mesafeyi ekler.
+Type it	Yaz
+Last time	Son sefer
+Change how often	Sıklığı değiştir
+Fix the last time	Son seferi düzelt
+Delete "{}"?	«{}» silinsin mi?
+Dashboard odometer when done	Yapıldığındaki gösterge kilometresi
+Time for: {}	Zamanı geldi: {}
+Due: {}!	Sıra: {}!
+Every {}	Her {}
+every {} month	her {} ay
+every {} months	her {} ay
+How often?	Ne sıklıkla?
+Days	Gün
+Weeks	Hafta
+Months	Ay
+every day	her gün
+every week	her hafta
+every month	her ay
+every {} days	her {} günde bir
+every {} weeks	her {} haftada bir
+(whichever first)	(önce hangisi gelirse)
+{} months	{} ay
+{} day	{} gün
+{} days	{} gün
+App bar	Uygulama çubuğu
+Cards	Kartlar
+Top bar	Üst çubuk
+Bar layout	Çubuk düzeni
+Buttons (press and hold them on the home screen to change them)	Düğmeler (değiştirmek için ana ekranda basılı tutun)
+Text	Metin
+Odometer	Kilometre
+Type it once and Crux adds what you drive using GPS	Bir kez yazın, Crux GPS ile gittiğiniz mesafeyi ekler
+Reminds you when the change is due	Değişim zamanı gelince uyarır
+On the home screen	Ana ekranda
+Maintenance on the home screen	Ana ekranda bakım
+Next to the speed you see the closest one (oil or another). Alerts still show up even if you hide it	Hızın yanında en yakın olan görünür (yağ veya başka). Gizleseniz bile uyarılar çıkmaya devam eder
+Shown next to the speed: turn on "Speed and service" in Home screen	Hızın yanında gösterilir: Ana ekran bölümünde «Hız ve servis»i açın
+Oil, filters, insurance and more	Yağ, filtreler, zorunlu sigorta ve daha fazlası
+They now have their own section	Artık kendi bölümlerinde
+At startup	Açılışta
+Default launcher	Varsayılan başlatıcı
+Speedometer corner	Hız göstergesi köşesi
+Automatic: top, opposite the navigation button	Otomatik: üstte, navigasyon düğmesinin karşı tarafında
+Top left	Sol üst
+Top right	Sağ üst
+Bottom left	Sol alt
+Bottom right	Sağ alt
+Speedometer size	Hız göstergesi boyutu
+On short screens it's limited so it doesn't cover the map	Alçak ekranlarda haritayı kapatmamak için sınırlanır
+Choose an icon	Bir simge seçin
+Change the icon	Simgeyi değiştir
+Fuel filter	Yakıt filtresi
+Air conditioning	Klima
+Car wash	Yıkama
+Source: {}	Kaynak: {}
+Track: {}	Parça: {}
+Album art: {}	Albüm kapağı: {}
+Notification reader (accessibility): {}	Bildirim okuyucu (erişilebilirlik): {}
+ACTIVE	ETKİN
+Last Open Headunit notification: {}	Son Open Headunit bildirimi: {}
+{} s, album art {}, texts {}	{} sn, albüm kapağı {}, metinler {}
+Open Headunit running: {} · phone on USB in Android Auto mode: {}	Open Headunit çalışıyor: {} · telefon USB ile Android Auto modunda: {}
+unknown	bilinmiyor
+Android Auto connected (for Crux): {}	Android Auto bağlı (Crux için): {}
+Bluetooth app connected: {}	Bluetooth uygulaması bağlı: {}
+Automatic Bluetooth audio: {}	Otomatik Bluetooth sesi: {}
+not applicable (other brand)	geçerli değil (başka marka)
+Bluetooth music app: {} · open on connect: {}	Bluetooth müzik uygulaması: {} · bağlanınca aç: {}
+Sound on Bluetooth (estimated): {} · app in front: {}	Ses Bluetooth'ta (tahmini): {} · öndeki uygulama: {}
+Activations: {}	Etkinleştirmeler: {}
+Bluetooth events:	Bluetooth olayları:
+(no events)	(olay yok)
+no	hayır
+connected to the Bluetooth app	Bluetooth uygulamasına bağlandı
+the Bluetooth app closed	Bluetooth uygulaması kapandı
+it restarts too often: pausing for 15 min	çok sık yeniden başlıyor: 15 dk ara
+enable audio: the phone isn't connected over Bluetooth	sesi etkinleştir: telefon Bluetooth ile bağlı değil
+enable audio: the phone is paused	sesi etkinleştir: telefon duraklatılmış
+Bluetooth audio mode requested	Bluetooth ses modu istendi
+enabling audio failed: {}	ses etkinleştirilemedi: {}
+the phone started playing	telefon çalmaya başladı
+check failed: {}	kontrol başarısız: {}
+another source in front: {}	önde başka bir kaynak var: {}
+not switched: Crux has just started	değiştirilmedi: Crux yeni başladı
+not switched: call in progress	değiştirilmedi: arama sürüyor
+not switched: Android Auto has the sound	değiştirilmedi: ses Android Auto'da
+the sound is already on Bluetooth	ses zaten Bluetooth'ta
+phone connected over Bluetooth	telefon Bluetooth ile bağlandı
+BT app not opened: reverse camera in front	BT uygulaması açılmadı: geri görüş kamerası önde
+BT app not opened: can't tell which app is in front	BT uygulaması açılmadı: önde hangi uygulamanın olduğu bilinmiyor
+BT app not opened: settings are open	BT uygulaması açılmadı: ayarlar açık
+opened {} to take the sound (then back to {})	sesi almak için {} açıldı (sonra {} uygulamasına döner)
+opened {} to take the sound	sesi almak için {} açıldı
+didn't return: the user opened {}	geri dönülmedi: kullanıcı {} uygulamasını açtı
+Android Auto disconnected	Android Auto bağlantısı kesildi
+Preparing {}…	{} hazırlanıyor…
+Backup	Yedekleme
+Save a backup	Yedek kaydet
+Settings, maintenance, odometer and the vehicle photo in one file, on the screen or on a USB drive. Nothing is uploaded to the internet	Ayarlar, bakımlar, kilometre ve araç fotoğrafı tek bir dosyada, ekranda veya USB bellekte. İnternete hiçbir şey yüklenmez
+Restore a backup	Yedeği geri yükle
+Get everything back after resetting the screen, or move it to another screen	Ekranı sıfırladıktan sonra her şeyi geri al veya başka bir ekrana taşı
+Automatic backup	Otomatik yedekleme
+Every time you change something, a backup is updated on the screen and on the connected USB drive	Bir şeyi her değiştirdiğinde, ekranda ve bağlı USB bellekte bir yedek güncellenir
+Screen storage	Ekranın belleği
+USB drive	USB bellek
+Choose another folder…	Başka klasör seç…
+Where should the backup be saved?	Yedek nereye kaydedilsin?
+Couldn't open the file picker	Dosya seçici açılamadı
+Couldn't save the backup	Yedek kaydedilemedi
+That storage didn't allow writing the file. Try another one or “Choose another folder…”.	Bu bellek dosyanın yazılmasına izin vermedi. Başka bir bellek veya «Başka klasör seç…» seçeneğini dene.
+Backup saved	Yedek kaydedildi
+Saved to:	Şuraya kaydedildi:
+A factory reset of the screen can also erase its storage: keep another backup on a USB drive to be safe.	Ekranı fabrika ayarlarına sıfırlamak belleğini de silebilir: güvende olmak için bir yedeği de USB bellekte sakla.
+Couldn't read the file	Dosya okunamadı
+Looking for backups…	Yedekler aranıyor…
+No backup found	Yedek bulunamadı
+There are no Crux backups in the screen's storage or on connected USB drives. The file is called “Crux-backup” and ends in .json.	Ekranın belleğinde veya bağlı USB belleklerde Crux yedeği yok. Dosyanın adı «Crux-backup» ile başlar ve .json ile biter.
+automatic	otomatik
+Browse for the file…	Dosyayı bul…
+Choose the backup	Yedeği seç
+Couldn't restore	Geri yüklenemedi
+This file is not a Crux backup	Bu dosya bir Crux yedeği değil
+Backup from	Yedek tarihi:
+Screen:	Ekran:
+Settings saved:	Kaydedilen ayarlar:
+with the vehicle photo	araç fotoğrafıyla birlikte
+All current Crux settings are replaced with the ones in the backup.	Crux'un mevcut tüm ayarları yedektekilerle değiştirilir.
+Restore this backup?	Bu yedek geri yüklensin mi?
+Restore	Geri yükle
+Backup restored	Yedek geri yüklendi
+This backup was made with a newer version of Crux. Update Crux and try again	Bu yedek Crux'un daha yeni bir sürümüyle alınmış. Crux'u güncelleyip tekrar dene
+Couldn't save the settings	Ayarlar kaydedilemedi
+The backup is damaged or incomplete	Yedek bozuk veya eksik
+Open an app at startup	Açılışta bir uygulama aç
+Crux opens it for a moment when it starts (for example the radio, so it starts playing) and returns home	Crux açılışta onu kısa süreliğine açar (örneğin radyoyu, çalmaya başlasın diye) ve ana ekrana döner
+Backup to a file (screen or USB)	Dosyaya yedekleme (ekran veya USB)
+on Android 10+ you choose the folder with the file picker	Android 10+ sürümlerinde klasör dosya seçiciyle seçilir
+Portrait layout	Dikey düzen
+Portrait screens (Tesla style)	Dikey ekranlar (Tesla tarzı)
+in use	kullanımda
+this screen is landscape	bu ekran yatay
+Full screen	Tam ekran
+Hide the system bar	Sistem çubuğunu gizle
+Also hides your screen's navigation bar (bottom or side). Swipe from the edge to see it for a moment	Ekranınızın gezinme çubuğunu da gizler (altta veya yanda). Kısa süre görmek için kenardan kaydırın
+Speedometer correction	Hız göstergesi düzeltmesi
+Adds or subtracts from the GPS speed so it matches your car's dashboard	GPS hızına ekleme veya çıkarma yaparak aracınızın göstergesiyle eşleşmesini sağlar
+Go to…	Şuraya git…
+Rerouting…	Rota yeniden hesaplanıyor…
+You have arrived at your destination	Hedefinize ulaştınız
+Turn on Live map in Settings → Map & weather	Ayarlar → Harita ve hava durumu'ndan Canlı haritayı açın
+Type an address or place	Bir adres veya yer yazın
+RECENTS	SON ARANANLAR
+Where to?	Nereye?
+Search	Ara
+Searching…	Aranıyor…
+Couldn't search	Arama yapılamadı
+No results found	Sonuç bulunamadı
+Results	Sonuçlar
+Waiting for GPS signal to calculate the route	Rota hesaplamak için GPS sinyali bekleniyor
+Calculating route…	Rota hesaplanıyor…
+Couldn't calculate route	Rota hesaplanamadı
+Change destination	Hedefi değiştir
+Mute voice guidance	Sesli yönlendirmeyi kapat
+Turn on voice guidance	Sesli yönlendirmeyi aç
+North up view	Kuzey yukarı görünümü
+Direction of travel view	Gidiş yönü görünümü
+Open in another app	Başka uygulamada aç
+Stop navigation	Navigasyonu durdur
+Map navigation	Harita navigasyonu
+Voice on	Ses açık
+Voice muted	Ses kapalı
+On Crux map	Crux haritasında
+Opens with the map button (Waze, Maps, OsmAnd… or built-in on map)	Harita düğmesiyle açılır (Waze, Maps, OsmAnd… veya dahili)
+Navigation voice	Navigasyon sesi
+Spoken turn-by-turn directions during the trip	Yolculuk sırasında sesli adım adım yönlendirme
+★  On Crux map (built-in)	★  Crux haritasında (dahili)
+Coordinates	Koordinatlar
+No route found	Rota bulunamadı
+Route recalculated	Rota yeniden hesaplandı
+Start on {}	{} üzerinden başlayın
+Start driving	Sürüşe başlayın
+At the roundabout, take exit {} onto {}	Kavşakta {}. çıkıştan {} yönüne girin
+At the roundabout, take exit {}	Kavşakta {}. çıkışı alın
+At the roundabout, continue onto {}	Kavşakta {} yönüne devam edin
+At the roundabout, take the exit	Kavşaktan çıkın
+Make a U-turn onto {}	{} üzerine U dönüşü yapın
+Make a U-turn	U dönüşü yapın
+Turn slight right onto {}	{} yönüne hafif sağa dönün
+Turn slight right	Hafif sağa dönün
+Turn right onto {}	{} yönüne sağa dönün
+Turn right	Sağa dönün
+Turn sharp right onto {}	{} yönüne keskin sağa dönün
+Turn sharp right	Keskin sağa dönün
+Turn slight left onto {}	{} yönüne hafif sola dönün
+Turn slight left	Hafif sola dönün
+Turn left onto {}	{} yönüne sola dönün
+Turn left	Sola dönün
+Turn sharp left onto {}	{} yönüne keskin sola dönün
+Turn sharp left	Keskin sola dönün
+Merge onto {}	{} yoluna katılın
+Take the ramp	Rampayı kullanın
+Continue on {}	{} üzerinden devam edin
+Go straight	Düz gidin
+In 500 meters	500 metre sonra
+In 150 meters	150 metre sonra
+In 500 feet	500 fit sonra
+In a quarter mile	Çeyrek mil sonra
+In {}	{} sonra
+Offline · return to route	Çevrimdışı · rotaya dönün
+Home	Ev
+Work	İş
+Tap to save current GPS	Mevcut GPS'i kaydetmek için dokunun
+Go now	Şimdi git
+Update with current GPS	Mevcut GPS ile güncelle
+Removed	Kaldırıldı
+Waiting for GPS signal to save location	Konum kaydetmek için GPS bekleniyor
+Saved as Home	Ev olarak kaydedildi
+Saved as Work	İş olarak kaydedildi
+Fuel	Yakıt
+Health	Sağlık
+Parking	Otopark
+Food	Yemek
+FAVORITES	FAVORİLER
+Remove from favorites	Favorilerden kaldır
+Add to favorites	Favorilere ekle
+Save as Home	Ev olarak kaydet
+Save as Work	İş olarak kaydet
+Added to favorites	Favorilere eklendi
+Approximate route (local offline map)	Yaklaşık rota (yerel çevrimdışı harita)
+Saved route (offline)	Kayıtlı rota (çevrimdışı)
+Recalculate route	Rotayı yeniden hesapla
+saved route	kayıtlı rota
+offline · approximate	çevrimdışı · yaklaşık
+approximate	yaklaşık
+Internet is required for long routes or without a local map	Uzun rotalar için veya yerel harita yoksa internet gerekir
+Local map	Yerel harita
+Town	Kasaba
+Neighborhood	Mahalle
+Street	Sokak
+Gas station	Benzinlik
+Clinic	Klinik
+Pharmacy	Eczane
+Restaurant	Restoran
+Cafe	Kafe
+Supermarket	Süpermarket
+Airport	Havalimanı
+Station	İstasyon
+Place	Yer
+with traffic	trafikli
+Live traffic enabled	Canlı trafik etkin
+Live traffic	Canlı trafik
+Shows road congestion on the map and avoids jams (uses free TomTom key)	Haritada yoğunluğu gösterir ve trafikten kaçar (ücretsiz TomTom anahtarı)
+Free TomTom key	Ücretsiz TomTom anahtarı
+For live traffic layers and traffic-aware routes (free sign-up at developer.tomtom.com)	Canlı trafik ve rotalar için (developer.tomtom.com ücretsiz kayıt)
+Free TomTom API key	Ücretsiz TomTom API anahtarı
+Custom traffic layer (advanced)	Özel trafik katmanı (gelişmiş)
+Transparent traffic tile URL with {z}/{x}/{y}	{z}/{x}/{y} ile şeffaf trafik karo URL'si
+Traffic layer URL {z}/{x}/{y} (empty = automatic)	Trafik katmanı URL'si {z}/{x}/{y} (boş = otomatik)
+OSRM routing server (advanced)	OSRM yönlendirme sunucusu (gelişmiş)
+Custom OSRM-compatible URL (empty = automatic)	Özel OSRM uyumlu URL (boş = otomatik)
+OSRM server URL (empty = automatic)	OSRM sunucu URL'si (boş = otomatik)
+TLS compatibility for routing	Rota için TLS uyumluluğu
+For older head units where HTTPS routing or search fails	HTTPS rota veya aramanın başarısız olduğu eski ekranlar için
+Showing arrival time	Varış saati gösteriliyor
+Showing remaining time	Kalan süre gösteriliyor
+Speed camera	Hız kamerası
+Navigate Home	Eve git
+Navigate Work	İşe git
+Volume	Ses
+Set up “{}” first in Navigation	Önce Navigasyon'da “{}” ayarını yapın
+Audio unavailable	Ses kullanılamıyor
+Media volume	Medya sesi
+Muted	Sessiz
+Unmute	Sesi aç
+Mute	Sessize al
+Trip distance	Yolculuk mesafesi
+Driving time	Sürüş süresi
+Average speed	Ortalama hız
+Top speed	En yüksek hız
+Total distance	Toplam mesafe
+Trip computer	Yol bilgisayarı
+GPS trip distance, driving time, and speeds	GPS yolculuk mesafesi, sürüş süresi ve hızlar
+Trip	Yolculuk
+Reset trip	Yolculuğu sıfırla
+Trip reset	Yolculuk sıfırlandı
+STOPS	DURAKLAR
++ Add stop along route	+ Rota üzerine durak ekle
+Stop mode active: pick a stop	Durak modu etkin: bir durak seçin
+Search stop along route	Rota üzerinde durak ara
+Add stop along route	Rota üzerine durak ekle
+Choose final destination	Son varış noktasını seçin
+Parked car	Park edilmiş araç
+Saved at	Kaydedilme saati
+Add as stop	Durak olarak ekle
+Stop added	Durak eklendi
+Pick a stop	Bir durak seçin
+Choose route	Rota seçin
+Route	Rota
+Fastest	En hızlı
+incident	olay
+incidents	olay
+incident on route	rotada olay
+incidents on route	rotada olaylar
+Route incidents	Rota olayları
+Sun	Güneş
+Auto: fixed schedule. Sun: sunrise/sunset from GPS. System: follows headlights or display theme	Otomatik: sabit saat. Güneş: GPS gün doğumu/batımı. Sistem: farlar veya tema
+Sunrise	Gün doğumu
+Sunset	Gün batımı
+No GPS fix yet (using fixed hours until signal)	Henüz GPS yok (sinyal gelene kadar sabit saatler)
+Today's solar schedule	Bugünün güneş takvimi
+Map card	Harita kartı
+When hidden, next turn appears in top bar and other cards expand	Gizlendiğinde sıradaki dönüş üstte görünür ve diğer kartlar genişler
+Navigation & alerts	Navigasyon ve uyarılar
+Avoid tolls	Ücretli yollardan kaçın
+Try to avoid toll roads when routing	Rota oluştururken ücretli yollardan kaçınmaya çalışır
+Avoid highways	Otoyollardan kaçın
+Try to avoid motorways or freeways	Otoyollardan kaçınmaya çalışır
+Alternative routes	Alternatif rotalar
+Show 2 or 3 route options before starting	Başlamadan önce 2 veya 3 rota seçeneği gösterir
+Show estimated arrival clock time instead of remaining duration	Kalan süre yerine tahmini varış saatini gösterir
+Check closures or accidents once when routing (TomTom)	Rota oluştururken kapanma ve kazaları kontrol eder (TomTom)
+Speed limit & alert	Hız sınırı ve uyarı
+Show speed limit sign on the map and alert when exceeding it	Haritada hız sınırı tabelasını gösterir ve aşılınca uyarır
+Overspeed threshold	Hız aşımı eşiği
+Margin above speed limit before triggering alert	Uyarı vermeden önce hız sınırının üzerindeki pay
+Speeding alert sound	Hız aşımı uyarı sesi
+Play a beep when exceeding the threshold	Eşik aşıldığında uyarı sesi çalar
+Offline speed camera alerts	Çevrimdışı hız kamerası uyarıları
+Alert when approaching speed cameras in the local .map file	Yerel .map dosyasındaki kameralara yaklaşırken uyarır
+Road closed	Yol kapalı
+Lane closed	Şerit kapalı
+Accident	Kaza
+Roadworks	Yol çalışması
+Stopped traffic	Durmuş trafik
+Road incident	Yol olayı
+Speed camera ahead	İleride hız kamerası var
+Afnon (Islamic)	Afnon (İslami)
+Afnon (Islamic Dashboard)	Afnon (İslami Panel)
+Afnon (Emerald)	Afnon (Zümrüt)
+Afnon Gold	Afnon Altın
+Emerald	Zümrüt
+Countdown in top bar or card, calculation, Qibla, and Quran Radio	Üstte veya kartta geri sayım, hesaplama, Kıble ve Kur'an Radyosu
+Top bar only	Yalnızca üst çubuk
+Hijri date in top bar	Üst çubukta Hicri tarih
+Hijri date adjustment	Hicri tarih ayarı
+-2 days	-2 gün
+-1 day	-1 gün
+0 (Standard)	0 (Standart)
++1 day	+1 gün
++2 days	+2 gün
+Ramadan & Jumu'ah badges	Ramazan ve Cuma bildirimleri
+Calculation method	Hesaplama yöntemi
+100% offline astronomical calculation	%100 çevrimdışı astronomik hesaplama
+Muslim World League (MWL)	Dünya İslam Birliği (MWL)
+ISNA (North America)	ISNA (Kuzey Amerika)
+Egyptian General Authority	Mısır Genel Kurumu
+Umm al-Qura (Makkah)	Ümmü'l-Kura (Mekke)
+Karachi (Univ. of Islamic Sciences)	Karaçi (İslami İlimler Üni.)
+Gulf / UAE / Qatar	Körfez / BAE / Katar
+Tehran	Tahran
+Standard	Standart
+Tone	Zil
+Voice	Ses
+Minutes before each prayer	Her namazdan önceki dakika
+Traveler mode (Qasr > 80 km)	Seferi modu (Kasr > 80 km)
+Travel prayer (Du'a al-Safar)	Yolculuk duası (Sefer Duası)
+Prayer · GPS…	Namaz · GPS…
+Waiting for GPS signal	GPS sinyali bekleniyor
+N	K
+NE	KD
+E	D
+SE	GD
+S	G
+SW	GB
+W	B
+NW	KB
+Companion	Yol Arkadaşı
+Faith Companion	İnanç Arkadaşı
+Schedule & Compass	Vakitler ve Pusula
+Schedule & compass	Vakitler ve pusula
+Devotional Radio	İlahi Radyo
+Nearest Worship	En Yakın İbadethane
+Nearest Place of Worship	En Yakın İbadethane
+Worship	İbadet
+Crux · Auto Head Unit UI	Crux · Araç Multimedya Arayüzü
+Free and open source. A new life for Android car head units.	Ücretsiz ve açık kaynak. Android araç ekranları için yeni bir hayat.
+Based on StradaOS	StradaOS tabanlı
+Upstream project by lordnordic-debug (GPL-3.0)	Ana proje: lordnordic-debug (GPL-3.0)
+StradaOS by lordnordic-debug (GPL-3.0)	lordnordic-debug yapımı StradaOS (GPL-3.0)
+Crux builds on StradaOS by lordnordic-debug, licensed under GNU GPL-3.0.	Crux, GNU GPL-3.0 lisanslı lordnordic-debug StradaOS üzerine kuruludur.
+Upstream	Ana proje
+Head unit Android version	Ekran Android sürümü
+Technical log to send to the developer (saved in English).	Geliştiriciye gönderilecek teknik günlük (İngilizce kaydedilir).
+Exit Crux	Crux'tan Çık
+Also notify about GitHub releases	GitHub sürümlerini de bildir
+Optional: GitHub downloads do not go through store review	İsteğe bağlı: GitHub indirmeleri mağaza incelemesinden geçmez
+You installed Crux from {}. If you turn this on, Crux will check releases at github.com/{} once a day and offer to download them directly.\n\nThose downloads bypass store review and may be available earlier than the store.	Crux'u {} üzerinden yüklediniz. Bunu açarsanız Crux günde bir kez github.com/{} sürümlerini denetler ve doğrudan indirme sunar.\n\nBu indirmeler mağaza incelemesinden geçmez ve mağazadan önce yayınlanabilir.
+Enable	Etkinleştir
+Star on GitHub	GitHub'da yıldız ver
+Help more drivers discover Crux	Daha fazla sürücünün Crux'u keşfetmesine yardımcı olun
+Star on GitHub ⭐	GitHub'da Yıldız Ver ⭐
+Open the repository and tap Star. Thank you!	Depoyu açın ve Star'a dokunun. Teşekkürler!
+Report a bug or suggest a feature	Hata bildir veya özellik öner
+Open a GitHub issue (attach diagnostics)	GitHub sorunu açın (tanılamayı ekleyin)
+Report an issue	Sorun bildir
+Share your head unit model and Android version. You can attach the CruxDiag folder (System → Export diagnostics).	Ekran modelinizi ve Android sürümünü paylaşın. CruxDiag klasörünü ekleyebilirsiniz (Sistem → Tanılamayı dışa aktar).
+Asia	Asya
+empty index	boş dizin
+offline, retrying…	çevrimdışı, yeniden deneniyor…
+file is incomplete	dosya eksik
+could not save file	dosya kaydedilemedi
+not enough storage space	yeterli depolama alanı yok
+download interrupted	indirme kesildi
+Prayer/devotion schedules, sacred calendars, direction compass, travel prayer, and live radio	Namaz/ibadet vakitleri, kutsal takvimler, pusula, yolculuk duası ve canlı radyo
+Companion settings	Yol Arkadaşı Ayarları
+Countdown placement, calculation options, compass, and radio	Geri sayım konumu, hesaplama, pusula ve radyo
+Active tradition	Etkin inanç
+Schedule countdown	Vakit geri sayımı
+Show in the top bar, on the home card, or both	Üst çubukta, ana kartta veya her ikisinde göster
+Top bar and home card	Üst çubuk ve ana kart
+Home card only	Yalnızca ana kart
+Travel prayer on departure	Yola çıkarken yolculuk duası
+Announces the travel prayer when driving faster than 15 km/h	15 km/sa hızın üzerine çıkınca yolculuk duasını okur
+Displays the Islamic calendar beside the date	Tarihin yanında Hicri takvimi gösterir
+Match your local lunar sighting	Yerel hilal gözlemine göre ayarla
+Shows Iftar/Suhoor during Ramadan and Friday reminder	Ramazan'da İftar/Sahur ve Cuma hatırlatmasını gösterir
+Prayer calculation & alerts	Namaz hesaplama ve uyarılar
+Asr juristic school	İkindi mezhebi
+Alert at prayer time	Namaz vaktinde uyarı
+Briefly ducks music for the chime or voice	Ses veya zil için müziği kısaca kısar
+Advance reminder	Önceden hatırlatma
+Travel (Safar)	Yolculuk (Sefer)
+Detects long routes or distance from Home	Uzun rotaları veya Evden uzaklığı algılar
+Active	Etkin
+Tools	Araçlar
+Daily schedule	Günlük program
+View times and direction to {}	Vakitleri ve {} yönünü gör
+View daily schedule and sacred calendar	Günlük programı ve kutsal takvimi gör
+Sacred text, translation, and voice playback	Kutsal metin, çeviri ve sesli okuma
+{} live devotional stations	{} canlı manevi radyo istasyonu
+Offline (.map) or online search	Çevrimdışı (.map) veya çevrimiçi arama
+Islam	İslam
+Christianity	Hristiyanlık
+Judaism	Yahudilik
+Hinduism	Hinduizm
+Sikhism	Sihizm
+Christian Radio	Hristiyan Radyosu
+Jewish Radio	Yahudi Radyosu
+Gurbani Radio	Gurbani Radyosu
+Prayer	Dua
+Tap for details	Detaylar için dokunun
+Waiting for GPS signal to calculate local times.	Yerel vakitleri hesaplamak için GPS sinyali bekleniyor.
+Arrow points relative to the vehicle heading	Ok, aracın ön yönüne göre gösterir
+Arrow points relative to North (drive to calibrate heading)	Ok Kuzey'e göre gösterir (kalibre etmek için sürün)
+Listen (Voice)	Dinle (Ses)
+Kaaba	Kabe
+Church	Kilise
+Synagogue	Sinagog
+Temple	Tapınak
+Gurdwara	Gurdwara
+Nearest Church	En Yakın Kilise
+Nearest Synagogue	En Yakın Sinagog
+Nearest Temple	En Yakın Tapınak
+Nearest Gurdwara	En Yakın Gurdwara
+Nearest {}	En Yakın {}
+Sunday Worship	Pazar İbadeti
+Devotion · GPS…	İbadet · GPS…
+Morning Prayer	Sabah Duası
+Midday Prayer	Öğle Duası
+Evening Vespers	Akşam Duası
+Night Compline	Gece Duası
+Traveler's Safe Driving Prayer	Güvenli Yolculuk Duası
+Christmas Day	Noel
+Easter Sunday	Paskalya Pazarı
+Good Friday	Kutsal Cuma
+Lent	Büyük Perhiz
+Advent	Advent Dönemi
+Mizrach (Jerusalem)	Mizrach (Kudüs)
+Jerusalem	Kudüs
+Wayfarer's Prayer (Tefilat HaDerech)	Yolcu Duası (Tefilat HaDerech)
+Zmanim · GPS…	Zmanim · GPS…
+Shabbat	Şabat
+Safe Journey Mantra (Shubh Yatra)	Güvenli Yolculuk Mantrası (Shubh Yatra)
+Panchang · GPS…	Panchang · GPS…
+Travel Prayer (Ardas Shabad)	Yolculuk Duası (Ardas Şabad)
+Nitnem · GPS…	Nitnem · GPS…
+Stop	Durdur
+Safar	Sefer
+Quran	Kur'an
+Masjid	Cami
+Nearest Masjid	En Yakın Cami
+Iftar	İftar
+Suhoor	Sahur
+Qasr	Seferi (Kasr)
+Travel (Qasr)	Yolculuk (Kasr)
+Prayer time	Namaz vakti
+in %d min	%d dk sonra
+Quran Radio	Kur'an Radyosu
+Qibla	Kıble
+Qibla direction	Kıble yönü
+Distance to Kaaba	Kabe'ye uzaklık
+Connecting…	Bağlanıyor…
+LIVE	CANLI
+Paused	Duraklatıldı
+2 rak'ahs (Qasr)	2 rekât (Kasr)
+3 rak'ahs	3 rekât
+2 rak'ahs	2 rekât
+Ramadan	Ramazan
+Jumu'ah	Cuma
+Day of Arafah	Arefe Günü
+White Days	Eyyam-ı Biyd
+Eid al-Fitr	Ramazan Bayramı
+Eid al-Adha	Kurban Bayramı
+Ashura	Aşure
+Tefilah	Tefila
+Yatra	Yatra
+Bhajans	Bhajanlar
+Ardas	Ardas
+Gurbani	Gurbani
+Panchang	Panchang
+Nitnem	Nitnem
+Safar active (>80 km): Dhuhr + Asr and Maghrib + Isha may be combined (Jam').	Sefer aktif (>80 km): Öğle + İkindi ve Akşam + Yatsı birleştirilebilir (Cem).
+Christmastide	Noel Dönemi
+Epiphany	Epifani
+Palm Sunday	Dallar Pazarı
+Eastertide	Paskalya Dönemi
+Pentecost	Pentekost
+Ordinary Time	Olağan Dönem
+Rosh Hashanah	Roş Aşana
+Yom Kippur	Yom Kipur
+Hanukkah	Hanuka
+Passover	Pesah
+Ekadashi	Ekadashi
+Purnima	Purnima
+Amavasya	Amavasya
+Rahu Kaal	Rahu Kaal
+Daily window	Günlük pencere
+Tithi	Tithi
+Shukla Paksha	Şukla Pakşa
+Krishna Paksha	Krişna Pakşa
+Vaisakhi	Vaisakhi
+Erev Shabbat	Şabat Arifesi
+Sukkot	Sukot
+Purim	Purim
+Alot HaShachar	Alot HaŞahar
+Netz HaHamah (Sunrise)	Netz HaHamah (Gün doğumu)
+Sof Zman Shema	Sof Zman Şema
+Chatzot	Hatsot (Öğle)
+Mincha Gedolah	Minha Gedola
+Plag HaMincha	Plag HaMinha
+Candle Lighting	Mum Yakma
+Shkiah (Sunset)	Şkia (Gün batımı)
+Havdalah (Tzeit)	Havdala (Tzeit)
+Tzeit HaKochavim	Tzeit HaKohavim
+Brahma Muhurta	Brahma Muhurta
+Suryodaya (Sunrise)	Suryodaya (Gün doğumu)
+Abhijit Muhurta	Abhijit Muhurta
+Sandhya (Sunset)	Sandhya (Gün batımı)
+Amrit Vela	Amrit Vela
+Sunrise (Asa Di Var)	Gün doğumu (Asa Di Var)
+Rehras Sahib	Rehras Sahib
+Kirtan Sohila	Kirtan Sohila
+The Lord will watch over your coming and going both now and forevermore.	Rab gidişini ve gelişini şimdiden sonsuza dek koruyacaktır.
+Heavenly Father, grant me wisdom, alertness, and patience on the road. Watch over every passenger and fellow traveler, and bring us safely to our destination. Amen.	Yüce Babamız, bana yolda bilgelik, dikkat ve sabır ver. Her yolcuyu koru ve bizi gideceğimiz yere güvenle ulaştır. Amin.
+Travel prayer	Yolculuk duası
+Nearest	En yakın
+Saved: Map navigation	Kaydedildi: Harita navigasyonu
+Removed from favorites	Favorilerden kaldırıldı
+Show remaining time	Kalan süreyi göster
+Show arrival time	Varış saatini göster
+Afnon: emerald night. Auto: fixed hours. Sun: sunrise/sunset from GPS. System: headlights or display	Afnon: zümrüt gece. Oto: sabit saatler. Güneş: GPS. Sistem: farlar veya ekran
+Hospital	Hastane
+Hotel	Otel
+Saved to:\n{}\n\nCopy the StradaDiag folder to a USB drive and attach it to an issue in the Crux repository on GitHub.	Şuraya kaydedildi:\n{}\n\nStradaDiag klasörünü bir USB belleğe kopyalayın ve GitHub'daki Crux deposunda bir «issue»ya ekleyin.
+Tell us your screen model and its Android version. You can attach the StradaDiag folder (System → Export diagnostics).	Ekran modelinizi ve Android sürümünü yazın. StradaDiag klasörünü ekleyebilirsiniz (Sistem → Teşhisi dışa aktar).
+Technical log to send to the developer (it is kept in Spanish).	Geliştiriciye gönderilecek teknik kayıt (İspanyolca tutulur).
+Layout	Düzen
+Screen layout	Ekran düzeni
+Automatic: based on the screen's shape. Choose Vertical if your screen is vertical and looks small in the middle	Otomatik: ekranın şekline göre. Ekranınız dikeyse ve ortada küçük görünüyorsa Dikey'i seçin
+Horizontal	Yatay
+Vertical	Dikey
+you can choose it in Settings → Home screen → Layout	Ayarlar → Ana ekran → Düzen'den seçilebilir
+Usable screen area:	Kullanılabilir ekran alanı:
+Schedule	Zamanlama
+Sunrise and sunset: calculated with GPS, no internet	Gün doğumu ve batımı: GPS ile, internetsiz hesaplanır
+Fixed hours	Sabit saatler
+Sunrise and sunset	Gün doğumu ve batımı
+dark from sunset to sunrise	gün batımından gün doğumuna kadar koyu
+Waiting for GPS location	GPS konumu bekleniyor
+Uses the fixed hours in the meantime	Bu arada sabit saatler kullanılır
+Order	Sıralama
+Recently used	Son kullanılanlar
+Recently installed	Son yüklenenler
+Manual	Elle
+App order	Uygulama sırası
+Long-press an app and choose “Move” to change its place	Yerini değiştirmek için bir uygulamaya basılı tutun ve «Taşı»yı seçin
+Move	Taşı
+Tap the spot where you want to put “{}”	«{}» uygulamasını koymak istediğiniz yere dokunun
+Idle screen	Bekleme ekranı
+If you don't touch the screen for a while, it turns black with the time, date and speed. One tap brings it back	Ekrana bir süre dokunmazsanız saat, tarih ve hızla siyah olur. Bir dokunuş kapatır
+1 minute	1 dakika
+{} minutes	{} dakika
+After	Şu süreden sonra
+Time without touching the screen	Ekrana dokunulmayan süre
+With the speedometer style you prefer	Tercih ettiğiniz hız göstergesi stiliyle
+No speed	Hız yok
+Text color	Yazı rengi
+White	Beyaz
+Soft gray	Yumuşak gri
+Amber	Kehribar
+Preview now	Şimdi göster
+Tap the screen to go back	Geri dönmek için ekrana dokunun
+Stopover	Ara durak
+Personalization	Kişiselleştirme
+Change the look of the home screen with one tap. You can still fine-tune every detail in the other sections.	Ana ekranın görünümünü tek dokunuşla değiştirin. Her ayrıntıyı diğer bölümlerde ayarlamaya devam edebilirsiniz.
+Free themes	Ücretsiz temalar
+Premium themes	Premium temalar
+Coming soon	Yakında
+Exclusive themes for those who support Crux with a donation. Every feature stays free.	Crux'u bağışla destekleyenlere özel temalar. Tüm özellikler ücretsiz kalır.
+In use	Kullanımda
+Theme applied:	Tema uygulandı:
+Classic	Klasik
+Music on the left	Müzik solda
+Wide map	Geniş harita
+Minimal	Sade
+Vehicle on the left, map in the middle and music on the right	Araç solda, harita ortada ve müzik sağda
+Map on top; below, vehicle on the left and music on the right	Harita üstte; altta araç solda ve müzik sağda
+Music on the left, map in the middle and vehicle on the right	Müzik solda, harita ortada ve araç sağda
+Map on top; below, music on the left and vehicle on the right	Harita üstte; altta müzik solda ve araç sağda
+No vehicle card: wider map, speedometer bottom left and music on the right	Araç kartı yok: daha geniş harita, hız göstergesi sol altta ve müzik sağda
+No vehicle card: taller map with the speedometer bottom left and full-width music	Araç kartı yok: hız göstergesi sol altta olan daha uzun harita ve tam genişlikte müzik
+Music on the left, speedometer bottom right, connection panel folded and compact bar	Müzik solda, hız göstergesi sağ altta, bağlantı paneli kapalı ve kompakt çubuk
+Almost full map: speedometer bottom right, connection panel folded, full-width music and compact bar	Neredeyse tam harita: hız göstergesi sağ altta, bağlantı paneli kapalı, tam genişlikte müzik ve kompakt çubuk
+Each theme adapts on its own to the screen orientation.	Her tema ekran yönüne kendiliğinden uyum sağlar.
+Premium theme	Premium tema
+Aurora in use	Aurora kullanımda
+The theme lays out the home screen. The cards, bar and speedometer here are used again when you remove it in Personalization.	Tema ana ekranı düzenler. Buradaki kartlar, çubuk ve hız göstergesi, Kişiselleştirme'den kaldırınca yeniden kullanılır.
+Premium theme removed	Premium tema kaldırıldı
+Premium	Premium
+Background with a soft, grainy color arc, translucent cards, a big clock with music, vehicle and weather on top, a full-width map and a pill-shaped bar. The «Map only» button enlarges the map.	Yumuşak ve grenli renk yayı olan arka plan, yarı saydam kartlar, üstte müzik, araç ve hava durumuyla büyük saat, tam genişlikte harita ve hap şeklinde çubuk. «Yalnızca harita» düğmesi haritayı büyütür.
+Follows the light or dark mode from Appearance.	Görünüm'deki açık veya koyu modu izler.
+Remove the premium theme	Premium temayı kaldır
+Apply	Uygula
+Test version: can be applied without a code.	Test sürümü: kod olmadan uygulanabilir.
+Coming soon with a donation. All features stay free.	Yakında bağışla. Tüm özellikler ücretsiz kalır.
+Cobalt	Kobalt
+Night blue in three columns: the map fades into the player with a round cover, and your vehicle shows the speedometer on top, its photo in the middle and maintenance below. The temperature sits above the map.	Üç sütunda gece mavisi: harita yuvarlak kapaklı oynatıcıya doğru solar; aracın üstte hız göstergesini, ortada fotoğrafını ve altta bakımı gösterir. Sıcaklık haritanın üstündedir.
+Free	Ücretsiz
+Free for everyone. Upcoming premium themes will be unlocked with a donation.	Herkes için ücretsiz. Sonraki premium temaların kilidi bağışla açılacak.
+Screen brightness	Ekran parlaklığı
+Sunrise and sunset: calculated with GPS, no internet. Brightness: for screens that dim when you turn on the lights	Gün doğumu ve batımı: GPS ile, internetsiz hesaplanır. Parlaklık: farlar açılınca kararan ekranlar için
+Current brightness	Mevcut parlaklık
+Turn the car lights on and off to see how much it changes	Ne kadar değiştiğini görmek için aracın farlarını açıp kapatın
+Dark when brightness is below	Parlaklık şunun altındaysa koyu
+Pick a level between your daytime and nighttime brightness	Gündüz ve gece parlaklığı arasında bir seviye seçin
+This screen doesn't report its brightness	Bu ekran parlaklığını bildirmiyor
+Gulf countries	Körfez ülkeleri
+Northern Ireland	Kuzey İrlanda
+Canary Islands	Kanarya Adaları
+Time in Crux: {}	Crux'taki süre: {}
+Last time from Bluetooth: {}	Bluetooth'tan son süre: {}
+Charcoal background (pearl in light mode) with a diagonal beam of light. On the left, the speedometer and a top-down car that turns its headlights on at night; in the center, the map blended into the background; on the right, the hourly weather and your upcoming maintenance, with the player and the app bar below.	Diyagonal bir ışık huzmesiyle kömür rengi arka plan (açık modda inci). Solda hız göstergesi ve gece farlarını yakan, yukarıdan görülen bir araba; ortada arka plana kaynaşan harita; sağda saatlik hava durumu ve yaklaşan bakımların, altında da oynatıcı ve uygulama çubuğu.
+Car color	Araba rengi
+The car in the Faro theme, seen from above. You can also change it by long-pressing the car.	Faro temasındaki araba, yukarıdan görünüm. Arabaya uzun basarak da değiştirebilirsin.
+Map intensity	Harita yoğunluğu
+How visible the map is over the background. Auto makes it stronger on the simple screens of car radios and softer on high-end screens. Turn it up if it's hard to see in the sun.	Haritanın arka plan üzerinde ne kadar görüneceği. Otomatik, araç radyolarının basit ekranlarında daha belirgin, üst seviye ekranlarda daha yumuşak yapar. Güneşte zor görünüyorsa artır.
+Black	Siyah
+No maintenance scheduled	Planlanmış bakım yok
+Tap to add one	Eklemek için dokun
+Navigate	Yol tarifi
+Music playing	Müzik çalıyor
+Tap to see the song	Şarkıyı görmek için dokun
+See the song from your apps	Uygulamalarının şarkısını gör
+To show the song, artist and cover from Spotify, YouTube Music and other apps, Crux needs “Notification access”. It only uses it to read what's playing: nothing is stored or sent.	Spotify, YouTube Music ve diğer uygulamaların şarkı, sanatçı ve kapağını göstermek için Crux'un «Bildirim erişimi»ne ihtiyacı var. Sadece çalanı okumak için kullanır: hiçbir şey kaydetmez veya göndermez.
+Don't show again	Bir daha gösterme
+This screen doesn't have the “Notification access” setting. You can turn it on once from a computer with ADB:	Bu ekranda «Bildirim erişimi» ayarı yok. ADB'li bir bilgisayardan bir kez açılabilir:
+Spotify, YouTube Music and other apps on the screen (notification access)	Ekrandaki Spotify, YouTube Music ve diğer uygulamalar (bildirim erişimi)
+Delay before switching to dark	Koyuya geçmeden önce bekleme
+How long the change (lights on, low brightness…) must last before going dark	Koyulaşmadan önce değişikliğin (farlar açık, düşük parlaklık…) ne kadar sürmesi gerektiği
+Delay before switching to light	Açığa geçmeden önce bekleme
+Useful if, when you turn off the car at night, the lights go off and the screen suddenly turns light	Gece arabayı kapatınca farlar sönüp ekran birden açık temaya geçiyorsa işe yarar
+No delay	Beklemesiz
+Head unit brand	Ekran markası
+Generic	Genel
+Detected:	Algılandı:
+No brand with its own features was detected	Kendi işlevleri olan bir marka algılanmadı
+Car data	Araç verileri
+Current reading	Güncel okuma
+com.syu.ms service:	com.syu.ms hizmeti:
+no CAN box	CAN kutusu yok
+Waiting for data	Veri bekleniyor
+Car lights	Araç farları
+No data	Veri yok
+not connected	bağlı değil
+connecting	bağlanıyor
+connected	bağlı
+disconnected	bağlantı kesildi
+com.syu.ms not found	com.syu.ms bulunamadı
+com.syu.ms didn't respond	com.syu.ms yanıt vermedi
+com.syu.ms restarted	com.syu.ms yeniden başladı
+Theme by the lights, battery and outside temperature	Farlara göre tema, akü ve dış sıcaklık
+FYT head units (com.syu.ms)	FYT ekranlar (com.syu.ms)
+lights detected	farlar algılandı
+Auto: by schedule. System: follows the car's lights (FYT head unit)	Otomatik: zamanlamaya göre. Sistem: araç farlarını izler (FYT ekran)
+Delay theme changes	Tema değişiminde bekleme
+Avoids sudden changes, e.g. when turning off the car at night	Ani değişiklikleri önler, ör. gece arabayı kapatırken
+To follow them, choose Appearance → Theme → Mode → System	İzlemek için Görünüm → Tema → Mod → Sistem seçin
+Choose which car data appears at the top, next to Wi-Fi	Üstte, Wi-Fi'nin yanında hangi araç verilerinin görüneceğini seçin
+Battery voltage	Akü voltajı
+Measured by the head unit; doesn't need the CAN box	Ekran ölçer; CAN kutusu gerekmez
+Outside temperature	Dış sıcaklık
+From the car's sensor; needs the CAN box	Araç sensöründen; CAN kutusu gerekir
+FYT screen detected: choose it in Your vehicle → Head unit	FYT ekran algılandı: Aracınız → Ünite bölümünden seçin
+this screen doesn't report the lights	bu ekran far bilgisini vermiyor
+OBD-II scanner	OBD-II tarayıcı
+Turn on the engine monitor in “OBD-II scanner”	«OBD-II tarayıcı» bölümünde motor monitörünü açın
+Engine monitor	Motor monitörü
+It's off: turn it on to connect the scanner	Kapalı: tarayıcıyı bağlamak için açın
+Status	Durum
+Open the vehicle panel	Araç panelini aç
+Gauges, alerts and codes on top of your theme	Temanızın üzerinde göstergeler, uyarılar ve kodlar
+Diagnostics	Teşhis
+What Crux watches and when it speaks up	Crux neyi izler ve ne zaman sesli uyarır
+All normal	Her şey normal
+What they mean and what to do; clear them with the engine off	Anlamları ve yapılacaklar; motor kapalıyken silin
+Every value your car provides, with charts	Aracınızın verdiği her veri, grafiklerle
+More	Daha fazla
+Optional: explains codes for your specific car	İsteğe bağlı: kodları aracınıza göre açıklar
+Engine, protocol, panel and full scan	Motor, protokol, panel ve tam tarama
+Paired Bluetooth, Wi-Fi (IP and port) or a simulated car for testing	Eşleşmiş Bluetooth, Wi-Fi (IP ve port) veya denemek için sanal araç
+Pair the scanner without leaving Crux (PIN 1234 or 0000)	Tarayıcıyı Crux'tan çıkmadan eşleştirin (PIN 1234 veya 0000)
+Reconnect	Yeniden bağlan
+Connect when Crux starts	Crux başlarken bağlan
+Alerts work even while you're in another app (with a persistent notification)	Uyarılar başka bir uygulamadayken de çalışır (kalıcı bildirimle)
+How to connect the scanner	Tarayıcı nasıl bağlanır
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. Bluetooth: pair it with PIN 1234 or 0000. Wi-Fi: connect the head unit to the scanner's network and enter its IP and port (almost always 192.168.0.10:35000).\n3. Choose it above in “Scanner”.	1. ELM327 tarayıcıyı OBD soketine (direksiyonun altında) takın ve kontağı açın.\n2. Bluetooth: 1234 veya 0000 PIN ile eşleştirin. Wi-Fi: üniteyi tarayıcının ağına bağlayın ve IP ile portu yazın (neredeyse her zaman 192.168.0.10:35000).\n3. Yukarıda «Tarayıcı» bölümünden seçin.
+What the scanner replied (to report a problem)	Tarayıcının verdiği yanıt (sorun bildirmek için)
+All normal for now	Şimdilik her şey normal
+Alert	Alarm
+Warning	Uyarı
+Notices	Uyarılar
+Speaks even while you're in Waze or playing music	Waze'deyken veya müzik çalarken de konuşur
+Open the panel on a serious alert	Ciddi bir alarmda paneli aç
+For example, the engine very hot or the battery not charging	Örneğin motor çok sıcak veya akü şarj olmuyor
+More than 4 °C per minute with the engine warm	Motor sıcakken dakikada 4 °C'den fazla
+When each value alerts	Her veri ne zaman uyarır
+Codes stored in the car	Araçta kayıtlı kodlar
+The car has no stored codes	Araçta kayıtlı kod yok
+Checked when connecting and every 30 seconds	Bağlanırken ve her 30 saniyede bir kontrol edilir
+Check engine light on	Motor arıza lambası yanıyor
+The engine computer confirmed a fault	Motor beyni bir arızayı doğruladı
+With the engine off and the ignition on. Write the codes down first: it can't be undone	Motor kapalı ve kontak açıkken. Önce kodları not edin: geri alınamaz
+Connect the scanner to see the data	Verileri görmek için tarayıcıyı bağlayın
+Charts	Grafikler
+Up to 3 values at a time, from 1 to 30 minutes	Aynı anda en fazla 3 veri, 1 ile 30 dakika arası
+Your own: each request is billed by your provider	Sizin anahtarınız: her sorgu sağlayıcınız tarafından ücretlendirilir
+Privacy	Gizlilik
+What is sent	Ne gönderilir
+Only the code, the vehicle you enter and the engine data at that moment; never your location. Answers are saved on the head unit	Yalnızca kod, yazdığınız araç ve o andaki motor verileri; asla konumunuz değil. Yanıtlar ünitede saklanır
+Your vehicle (for the AI)	Aracınız (yapay zekâ için)
+Make, model, year, engine and transmission	Marka, model, yıl, motor ve şanzıman
+Uniquely identifies your car. Off by default	Aracınızı benzersiz şekilde tanımlar. Varsayılan olarak kapalı
+Test	Dene
+Asks about a sample code	Örnek bir kodu sorar
+Engine	Motor
+To calculate fuel consumption on engines without a MAF sensor	MAF sensörü olmayan motorlarda tüketimi hesaplamak için
+Automatic almost always; force one if the scanner doesn't detect it	Neredeyse her zaman otomatik; tarayıcı algılamazsa birini zorlayın
+Vehicle panel	Araç paneli
+Panel side	Panelin tarafı
+Edge tab	Kenardaki sekme
+Tap or swipe the tab to open the panel. Without it, open it with a bar button	Paneli açmak için sekmeye dokunun veya kaydırın. Sekme olmadan çubuktaki bir düğmeyle açın
+Report of every standard value and the manufacturer's own. Read-only	Her standart verinin ve markaya özel verilerin raporu. Yalnızca okur
+View the last report	Son raporu gör
+With an ELM327 scanner over Wi-Fi or Bluetooth: temperature, battery, voice alerts and trouble codes	Wi-Fi veya Bluetooth ELM327 tarayıcıyla: sıcaklık, akü, sesli uyarılar ve arıza kodları
+Also with the edge tab or a bar button	Kenardaki sekmeyle veya çubuktaki bir düğmeyle de
+Vehicle (OBD-II)	Araç (OBD-II)
+Not chosen	Seçilmedi
+Alert above	Şunun üstünde alarm
+Alert below	Şunun altında alarm
+Alert above ±	Şunun üstünde alarm ±
+No	Hayır
+For an AI to explain the codes, enter your API key (Claude, Groq, Gemini or another) in Settings → Your vehicle → OBD-II scanner → Artificial intelligence. Explanations are saved on the device and then work offline.	Yapay zekânın kodları açıklaması için API anahtarınızı (Claude, Groq, Gemini veya başka) Ayarlar → Aracınız → OBD-II tarayıcı → Yapay zekâ bölümüne girin. Açıklamalar cihazda saklanır ve sonra internetsiz çalışır.
+The check engine light turns off and the data the garage uses for diagnosis is erased; emission monitors are reset too. It can't be undone and, if the fault persists, the code will come back. Write the codes down first.	Motor arıza lambası söner ve servisin teşhis için kullandığı veriler silinir; emisyon monitörleri de sıfırlanır. Geri alınamaz ve arıza sürerse kod yeniden çıkar. Önce kodları not edin.
+E.g.: Kia Picanto 2019 1.2 petrol manual	Örn.: Kia Picanto 2019 1.2 benzinli manuel
+Not set	Ayarlanmadı
+Scanning… progress shows in the scanner status	Taranıyor… ilerleme tarayıcı durumunda görünür
+There's no report yet	Henüz rapor yok
+No active monitor	Etkin monitör yok
+No stored codes	Kayıtlı kod yok
+Checked when connecting	Bağlanırken kontrol edilir
+See all	Tümünü gör
+1 active	1 etkin
+{} active	{} etkin
+Vehicle	Araç
+Vehicle monitor	Araç monitörü
+Battery	Akü
+Engine load	Motor yükü
+Throttle	Gaz kelebeği
+Intake air	Emme havası
+Short fuel trim	Kısa yakıt düzeltmesi
+Long fuel trim	Uzun yakıt düzeltmesi
+Air flow	Hava akışı
+Manifold pressure	Manifold basıncı
+Engine fuel rate	Motor tüketimi
+Fuel rate	Saatlik tüketim
+Engine oil	Motor yağı
+Engine data	Motor verileri
+Engine displacement	Motor hacmi
+Engine displacement (liters)	Motor hacmi (litre)
+Protocol	Protokol
+CAN 11-bit · 500 kbps	CAN 11 bit · 500 kbps
+CAN 29-bit · 500 kbps	CAN 29 bit · 500 kbps
+CAN 11-bit · 250 kbps	CAN 11 bit · 250 kbps
+CAN 29-bit · 250 kbps	CAN 29 bit · 250 kbps
+Enter a number between 0.5 and 8	0,5 ile 8 arasında bir sayı yazın
+Connecting to the scanner…	Tarayıcıya bağlanıyor…
+Connected	Bağlandı
+Waiting for the car (ignition off?)	Araç bekleniyor (kontak kapalı mı?)
+Scanner connected. Watching the engine.	Tarayıcı bağlandı. Motor izleniyor.
+Lost connection to the scanner.	Tarayıcıyla bağlantı kesildi.
+Codes cleared.	Kodlar silindi.
+The car didn't accept clearing the codes.	Araç kodların silinmesini kabul etmedi.
+The scanner can't talk to the car. Is the ignition on?	Tarayıcı araçla konuşamıyor. Kontak açık mı?
+The scanner isn't responding	Tarayıcı yanıt vermiyor
+The scanner closed the connection	Tarayıcı bağlantıyı kapattı
+Bluetooth is off	Bluetooth kapalı
+This device has no Bluetooth	Bu cihazda Bluetooth yok
+Couldn't connect	Bağlanılamadı
+Engine overheating: {}	Motor aşırı ısındı: {}
+Coolant high: {}	Soğutma suyu yüksek: {}
+Coolant rising fast: {} °C	Soğutma suyu hızla yükseliyor: {} °C
+Voltage high: {}	Voltaj yüksek: {}
+Voltage low: {}	Voltaj düşük: {}
+RPM very high: {}	Devir çok yüksek: {}
+Engine working very hard: {}	Motor çok zorlanıyor: {}
+Intake air very hot: {}	Emme havası çok sıcak: {}
+Low fuel: {}	Yakıt az: {}
+Engine oil very hot: {}	Motor yağı çok sıcak: {}
+Trouble code {}	Arıza kodu {}
+Pending code {}	Bekleyen kod {}
+check the details on the screen	ekrandaki ayrıntılara bakın
+Stop somewhere safe and turn off the engine. Don't open the radiator cap while hot. Let it cool, then check the coolant level, the radiator fan and the belt.	Güvenli bir yerde durun ve motoru kapatın. Sıcakken radyatör kapağını açmayın. Soğumasını bekleyin, sonra soğutma suyu seviyesini, fanı ve kayışı kontrol edin.
+Ease off: use a lower gear, turn off the A/C and, if it keeps rising, set the heater to maximum and find a place to stop.	Yükü azaltın: daha düşük vites kullanın, klimayı kapatın ve yükselmeye devam ederse kaloriferi sonuna açıp duracak yer arayın.
+Ease off: use a lower gear, turn off the A/C and check that the radiator fan turns on.	Yükü azaltın: daha düşük vites kullanın, klimayı kapatın ve radyatör fanının çalıştığını kontrol edin.
+The alternator is overcharging and may damage the battery. Have it checked soon.	Alternatör fazla şarj ediyor ve aküye zarar verebilir. Yakında kontrol ettirin.
+The alternator isn't charging properly: turn off what you don't need (A/C, extra lights) and get to a garage before the battery runs flat. Check the belt.	Alternatör düzgün şarj etmiyor: gereksiz olanları kapatın (klima, ek farlar) ve akü bitmeden servise gidin. Kayışı kontrol edin.
+Slow down or use a higher gear. On descents, engine-brake without entering the red zone.	Yavaşlayın veya daha yüksek vites kullanın. Yokuş aşağı kırmızı bölgeye girmeden motor freni yapın.
+The engine has been at full load for a while. On long climbs use a lower gear and let the engine and transmission rest.	Motor bir süredir tam yükte. Uzun yokuşlarda daha düşük vites kullanın ve motorla şanzımanı dinlendirin.
+The air entering the engine is very hot, so it loses power. If you're stopped, move so air can flow.	Motora giren hava çok sıcak, bu yüzden güç kaybediyor. Duruyorsanız havanın dolaştığı bir yere geçin.
+Refuel at the next station. In the mountains there may be none further on.	Bir sonraki istasyonda yakıt alın. Dağlık bölgede başka istasyon olmayabilir.
+The engine is getting less fuel than it needs: it could be a vacuum leak, the fuel filter or the MAF sensor. It may lose power on climbs.	Motor gerekenden az yakıt alıyor: vakum kaçağı, yakıt filtresi veya MAF sensörü olabilir. Yokuşlarda güç kaybedebilir.
+The engine is getting more fuel than it needs: check the air filter, the MAF sensor or a leaking injector.	Motor gerekenden fazla yakıt alıyor: hava filtresini, MAF sensörünü veya kaçıran bir enjektörü kontrol edin.
+Ease off and check the oil level when you can stop.	Yükü azaltın ve durabildiğinizde yağ seviyesini kontrol edin.
+code	kod
+codes	kod
+Body (airbag, seat belts, lights, locks…)	Gövde (hava yastığı, emniyet kemerleri, farlar, kilitler…)
+Chassis (ABS brakes, steering, suspension, 4x4)	Şasi (ABS frenler, direksiyon, süspansiyon, 4x4)
+Communication between the car's computers	Araç beyinleri arasındaki iletişim
+Engine: air and fuel mixture	Motor: hava ve yakıt karışımı
+Engine: ignition and misfires	Motor: ateşleme ve tekleme
+Emission control	Emisyon kontrolü
+Speed, idle and auxiliary inputs	Hız, rölanti ve yardımcı girişler
+Engine computer and its outputs	Motor beyni ve çıkışları
+Transmission	Şanzıman
+Engine or transmission (hybrid or other)	Motor veya şanzıman (hibrit veya diğer)
+manufacturer-specific code	üreticiye özel kod
+The API key isn't valid	API anahtarı geçerli değil
+The AI is busy or out of credit. Try again later.	Yapay zekâ meşgul veya kredisi yok. Daha sonra tekrar deneyin.
+The AI declined to answer	Yapay zekâ yanıt vermeyi reddetti
+The AI returned an empty answer	Yapay zekâ boş yanıt döndürdü
+Check engine	Motor arıza lambası
+Connect	Bağlan
+Simulated car	Sanal araç
+Live	Canlı
+Alerts	Uyarılar
+Trouble codes	Arıza kodları
+Pending	Bekleyen
+Serious	Ciddi
+Minor	Hafif
+Check	Kontrol et
+Clear codes	Kodları sil
+What to do	Ne yapmalı
+AI explanation	Yapay zekâ açıklaması
+This code isn't in the offline table: it's usually a manufacturer-specific code. The AI can explain it.	Bu kod çevrimdışı tabloda yok: genellikle üreticiye özel bir koddur. Yapay zekâ açıklayabilir.
+Note: airbag, ABS and body codes usually can't be read with generic OBD-II; if it shows here, the car reports it to the engine computer.	Not: hava yastığı, ABS ve gövde kodları genel OBD-II ile genellikle okunamaz; burada görünüyorsa araç bunu motor beynine bildiriyordur.
+Ask the AI again	Yapay zekâya tekrar sor
+Explain with AI	Yapay zekâ ile açıkla
+Asking the AI…	Yapay zekâya soruluyor…
+Couldn't reach the AI	Yapay zekâya ulaşılamadı
+Turn off the engine and leave only the ignition on to clear the codes.	Kodları silmek için motoru kapatın ve yalnızca kontağı açık bırakın.
+Clear the trouble codes?	Arıza kodları silinsin mi?
+Scanner	Tarayıcı
+Artificial intelligence	Yapay zekâ
+Not set up	Ayarlanmadı
+Voice alerts	Sesli uyarılar
+Yes	Evet
+Connection log	Bağlantı günlüğü
+Vehicle settings	Araç ayarları
+Your vehicle: make, model, year, engine and transmission	Aracınız: marka, model, yıl, motor ve şanzıman
+Wi-Fi scanner (enter IP and port)	Wi-Fi tarayıcı (IP ve port yazın)
+Simulated car (for testing)	Sanal araç (denemek için)
+No paired Bluetooth scanners: pair it in the head unit's settings	Eşleşmiş Bluetooth tarayıcı yok: ünitenin ayarlarından eşleştirin
+Choose your scanner	Tarayıcınızı seçin
+Wi-Fi scanner IP and port	Wi-Fi tarayıcının IP ve portu
+Enter IP:port, for example 192.168.0.10:35000	IP:port yazın, örneğin 192.168.0.10:35000
+Provider	Sağlayıcı
+Model	Model
+API address	API adresi
+Delete the API key	API anahtarını sil
+Warning above	Şunun üstünde uyarı
+Warning below	Şunun altında uyarı
+Warning above ±	Şunun üstünde uyarı ±
+Other OpenAI-compatible	OpenAI uyumlu başka
+choose…	seç…
+Test the AI	Yapay zekâyı dene
+Enter the API key first	Önce API anahtarını yazın
+Fetching the provider's models…	Sağlayıcının modelleri aranıyor…
+recommended	önerilen
+Type another…	Başka yaz…
+Asking about sample code P0711…	Örnek kod P0711 soruluyor…
+The AI works · sample P0711	Yapay zekâ çalışıyor · örnek P0711
+Back	Geri
+Choose the AI model in the settings	Yapay zekâ modelini ayarlardan seçin
+Enter the API address in the settings	API adresini ayarlara yazın
+Scanning	Taranıyor
+Scan finished.	Tarama bitti.
+The scan was interrupted	Tarama yarıda kesildi
+Scan everything the car provides	Aracın verdiği her şeyi tara
+Connect the scanner with the ignition on (ideally with the engine running) and try again.	Tarayıcıyı kontak açıkken bağlayın (tercihen motor çalışırken) ve tekrar deneyin.
+Asks the car for every standard value and for the manufacturer's own engine and transmission data. Takes up to 2 minutes and alerts pause meanwhile, so do it while stopped. It only reads; it changes nothing in the car.	Araca her standart veriyi ve markaya özel motor ve şanzıman verilerini sorar. 2 dakikaya kadar sürer ve bu sırada uyarılar duraklar: dururken yapın. Yalnızca okur, araçta hiçbir şeyi değiştirmez.
+Scan	Tara
+What your car provides	Aracınızın verdikleri
+Fuel consumption	Yakıt tüketimi
+calculated	hesaplanan
+Dashboard	Gösterge paneli
+All data	Tüm veriler
+Live data	Canlı veriler
+Emission monitors	Emisyon monitörleri
+✓ ready · ✗ test not finished yet (normal after clearing codes or disconnecting the battery).	✓ hazır · ✗ test henüz bitmedi (kodları sildikten veya aküyü söktükten sonra normaldir).
+Catalyst	Katalizör
+Ask the AI	Yapay zekâya sor
+Adjust this alert	Bu uyarıyı ayarla
+Alerts to watch	İzlenecek uyarılar
+Fast coolant rise	Soğutma suyunun hızlı yükselmesi
+New trouble codes (voice alert)	Yeni arıza kodları (sesli uyarı)
+warning	uyarı
+alert	alarm
+low	düşük
+Watch	İzle
+Factory values	Fabrika değerleri
+Enter a number	Bir sayı yazın
+Engine data when the fault was recorded	Arıza kaydedildiğindeki motor verileri
+Search for nearby Bluetooth scanners	Yakındaki Bluetooth tarayıcıları ara
+Paired	Eşleşti
+paired	eşleşmiş
+Couldn't pair. Try PIN 1234 or 0000.	Eşleştirilemedi. 1234 veya 0000 PIN'ini deneyin.
+Without location permission Android won't allow searching for Bluetooth devices	Konum izni olmadan Android Bluetooth cihazı aramaya izin vermez
+No devices found. Is the scanner plugged in and the ignition on?	Cihaz bulunamadı. Tarayıcı takılı ve kontak açık mı?
+Searching… (plug in the scanner and turn the ignition on)	Aranıyor… (tarayıcıyı takın ve kontağı açın)
+Pairing… if asked for a PIN, enter 1234 or 0000	Eşleştiriliyor… PIN isterse 1234 veya 0000 yazın
+Pair it in the head unit's Bluetooth settings	Ünitenin Bluetooth ayarlarından eşleştirin
+Scanners are usually called OBDII, OBD2, V-LINK or Vgate.	Tarayıcıların adı genellikle OBDII, OBD2, V-LINK veya Vgate'tir.
+Search again	Tekrar ara
+Live charts	Canlı grafikler
+Slide your finger over a chart to see the value at each moment. Tap the items above to compare up to 3.	Her anın değerini görmek için parmağınızı grafiğin üzerinde kaydırın. 3'e kadar karşılaştırmak için yukarıdaki verilere dokunun.
+min	min
+max	maks
+avg	ort
+now	şimdi
+ago	önce
+Waiting for data…	Veri bekleniyor…
+Monitor off · tap to connect	Monitör kapalı · bağlanmak için dokunun
+monitor off	monitör kapalı
+Monitor off	Monitör kapalı
+limit	sınır
+width	genişlik
+APPS	UYGULAMALAR
+normal	normal
+Ignition timing	Ateşleme avansı
+O2 sensor bank 1	O2 sensörü sıra 1
+O2 sensor bank 1 sensor 2	O2 sensörü sıra 1 sensör 2
+Run time	Çalışma süresi
+Distance with check engine light	Arıza lambasıyla mesafe
+Commanded EGR	Komut edilen EGR
+Warm-ups since codes cleared	Silmeden beri ısınma sayısı
+Distance since codes cleared	Silmeden beri mesafe
+Barometric pressure	Barometrik basınç
+Catalyst bank 1	Katalizör sıra 1
+Catalyst bank 1 sensor 2	Katalizör sıra 1 sensör 2
+Absolute load	Mutlak yük
+Commanded equivalence ratio	Komut edilen eşdeğerlik oranı
+Relative throttle	Bağıl gaz kelebeği
+Throttle B	Gaz kelebeği B
+Pedal D	Pedal D
+Pedal E	Pedal E
+Commanded throttle	Komut edilen gaz kelebeği
+Time with check engine light	Arıza lambasıyla süre
+Time since codes cleared	Silmeden beri süre
+O2 trim bank 1	O2 düzeltmesi sıra 1
+O2 trim bank 1 sensor 2	O2 düzeltmesi sıra 1 sensör 2
+API key	API anahtarı
+Send the VIN to the AI	VIN'i yapay zekâya gönder
+RPM	Devir
+Lean mixture ({}): {}	Fakir karışım ({}): {}
+Rich mixture ({}): {}	Zengin karışım ({}): {}
+Intake camshaft more advanced than expected (CVVT phaser).	Emme eksantrik mili beklenenden fazla avansta (CVVT değişkeni).
+Check the oil level and condition: the phaser works on oil pressure. If the oil is fine, check the OCV solenoid valve.	Yağ seviyesini ve durumunu kontrol edin: değişken yağ basıncıyla çalışır. Yağ iyiyse OCV solenoid valfini kontrol edin.
+Intake camshaft more retarded than expected (CVVT phaser).	Emme eksantrik mili beklenenden fazla rötarda (CVVT değişkeni).
+Check the oil level and condition. If it persists, check the OCV valve and the timing chain.	Yağ seviyesini ve durumunu kontrol edin. Devam ederse OCV valfini ve triger zincirini kontrol edin.
+Exhaust camshaft more advanced than expected.	Egzoz eksantrik mili beklenenden fazla avansta.
+Check the oil level and condition. If it persists, check the exhaust OCV valve.	Yağ seviyesini ve durumunu kontrol edin. Devam ederse egzoz OCV valfini kontrol edin.
+Crankshaft and camshaft positions don't match.	Krank mili ve eksantrik mili konumları uyuşmuyor.
+The timing chain may be stretched or have jumped a tooth. Avoid pushing the engine and take it to a shop soon.	Triger zinciri uzamış veya diş atlamış olabilir. Motoru zorlamayın ve kısa sürede servise götürün.
+The mass air flow sensor (MAF) reads out of range.	Hava akış sensörü (MAF) beklenmeyen değer gösteriyor.
+Check the air filter and look for loose hoses after the sensor. Clean the MAF with a dedicated cleaner.	Hava filtresini ve sensörden sonra gevşek hortum olmadığını kontrol edin. MAF'ı özel temizleyiciyle temizleyin.
+Mass air flow sensor (MAF) signal low.	Hava akış sensörü (MAF) sinyali düşük.
+Check the MAF connector and wiring.	MAF soketini ve kablolarını kontrol edin.
+Mass air flow sensor (MAF) signal high.	Hava akış sensörü (MAF) sinyali yüksek.
+The manifold pressure sensor (MAP) reads out of range.	Manifold basınç sensörü (MAP) beklenmeyen değer gösteriyor.
+Check the vacuum hoses and the MAP sensor connector.	Vakum hortumlarını ve MAP sensörü soketini kontrol edin.
+The intake air temperature sensor reads out of range.	Emme havası sıcaklık sensörü beklenmeyen değer gösteriyor.
+Check the sensor connector. It rarely leaves you stranded.	Sensör soketini kontrol edin. Genelde yolda bırakmaz.
+Intake air temperature sensor signal low.	Emme havası sıcaklık sensörü sinyali düşük.
+Check the sensor connector and wiring.	Sensörün soketini ve kablolarını kontrol edin.
+Intake air temperature sensor signal high.	Emme havası sıcaklık sensörü sinyali yüksek.
+The coolant temperature sensor reads out of range.	Soğutma suyu sıcaklık sensörü beklenmeyen değer gösteriyor.
+Don't trust the temperature gauge until it's checked. Make sure the radiator fan turns on.	Kontrol edilene kadar sıcaklık göstergesine güvenmeyin. Radyatör fanının çalıştığından emin olun.
+Coolant temperature sensor signal low.	Soğutma suyu sıcaklık sensörü sinyali düşük.
+Without this reading the engine can overheat without warning. Check the coolant level and the sensor connector.	Bu veri olmadan motor uyarı vermeden hararet yapabilir. Antifriz seviyesini ve sensör soketini kontrol edin.
+Coolant temperature sensor signal high.	Soğutma suyu sıcaklık sensörü sinyali yüksek.
+The throttle position sensor reads out of range.	Gaz kelebeği konum sensörü beklenmeyen değer gösteriyor.
+The engine may go into limp mode (low power). Check the throttle body and its connector.	Motor acil durum moduna geçebilir (düşük güç). Gaz kelebeği gövdesini ve soketini kontrol edin.
+Throttle position sensor signal low.	Gaz kelebeği konum sensörü sinyali düşük.
+It may go into limp mode. Check the throttle body connector.	Acil durum moduna geçebilir. Gaz kelebeği gövdesinin soketini kontrol edin.
+Throttle position sensor signal high.	Gaz kelebeği konum sensörü sinyali yüksek.
+The engine takes too long to warm up for fuel control.	Motor karışım kontrolü için gereken sıcaklığa çok geç ulaşıyor.
+Usually a thermostat stuck open or the temperature sensor. Have it checked at a shop.	Genelde açık kalmış termostat veya sıcaklık sensörüdür. Serviste kontrol ettirin.
+The coolant doesn't reach thermostat temperature.	Soğutma suyu termostat sıcaklığına ulaşmıyor.
+Almost always a thermostat stuck open. It uses more fuel and heats the cabin poorly; replace it when you can.	Neredeyse her zaman açık kalmış termostattır. Daha çok yakıt harcar ve kabini az ısıtır; fırsat bulunca değiştirin.
+Front oxygen sensor circuit fault (bank 1).	Ön oksijen sensörü devresinde arıza (1. sıra).
+Check the sensor connector. Fuel use will be a bit higher.	Sensör soketini kontrol edin. Yakıt tüketimi biraz artar.
+The front oxygen sensor responds slowly.	Ön oksijen sensörü yavaş tepki veriyor.
+The sensor is worn out. Replace it when you can.	Sensör eskimiş. Fırsat bulunca değiştirin.
+Front oxygen sensor heater fault.	Ön oksijen sensörü ısıtıcısında arıza.
+Check the fuse and the sensor connector. You can keep driving.	Sigortayı ve sensör soketini kontrol edin. Yola devam edebilirsiniz.
+Rear oxygen sensor heater fault.	Arka oksijen sensörü ısıtıcısında arıza.
+Lean mixture: more air is getting in or less fuel is arriving than it should.	Fakir karışım: olması gerekenden fazla hava giriyor veya az yakıt geliyor.
+Look for vacuum leaks (hoses, intake gasket), check the MAF, fuel pressure and filter. It may lose power on long climbs.	Vakum kaçağı arayın (hortumlar, emme contası), MAF'ı, yakıt basıncını ve filtreyi kontrol edin. Uzun yokuşlarda güç kaybedebilir.
+Rich mixture: more fuel is arriving than it should.	Zengin karışım: olması gerekenden fazla yakıt geliyor.
+Check the air filter, the MAF, leaking injectors and the pressure regulator.	Hava filtresini, MAF'ı, damlatan enjektörleri ve basınç regülatörünü kontrol edin.
+Engine temperature too high.	Motor sıcaklığı aşırı yüksek.
+Stop in a safe place and turn off the engine. Don't open the radiator cap while hot. Check the coolant, fan and belt.	Güvenli bir yerde durun ve motoru kapatın. Sıcakken radyatör kapağını açmayın. Antifrizi, fanı ve kayışı kontrol edin.
+Fuel pump relay circuit fault.	Yakıt pompası rölesi devresinde arıza.
+The engine may stall without warning. Check the pump relay and fuse.	Motor uyarı vermeden stop edebilir. Pompa rölesini ve sigortasını kontrol edin.
+Cylinder {} injector fault.	{}. silindir enjektöründe arıza.
+Cylinder {} may misfire. Check the injector connector.	{}. silindir tekleyebilir. Enjektör soketini kontrol edin.
+Misfires in several cylinders.	Birden fazla silindirde ateşleme hatası.
+If the engine light is flashing, slow down and don't push the engine: the catalytic converter can be damaged. Check spark plugs, coils, fuel and vacuum leaks.	Motor lambası yanıp sönüyorsa yavaşlayın ve motoru zorlamayın: katalitik konvertör zarar görebilir. Bujileri, bobinleri, yakıtı ve vakum kaçaklarını kontrol edin.
+Misfire in cylinder {}.	{}. silindirde ateşleme hatası.
+If the light is flashing, don't push the engine. Swap the cylinder {} coil with another to see if the misfire moves; check the spark plug.	Lamba yanıp sönüyorsa motoru zorlamayın. Arızanın yer değiştirip değiştirmediğini görmek için {}. silindirin bobinini başka biriyle değiştirin; bujiyi kontrol edin.
+Knock sensor circuit fault.	Vuruntu sensörü devresinde arıza.
+The engine protects itself by retarding ignition: it will have less power. Use the recommended fuel and check the sensor connector.	Motor ateşlemeyi geciktirerek kendini korur: gücü azalır. Önerilen yakıtı kullanın ve sensör soketini kontrol edin.
+Crankshaft position sensor fault.	Krank mili konum sensöründe arıza.
+The engine may stall or not restart. Avoid isolated places and check the sensor and its connector.	Motor stop edebilir veya tekrar çalışmayabilir. Issız yerlerden kaçının ve sensörü ve soketini kontrol edin.
+The crankshaft position sensor reads out of range.	Krank mili konum sensörü beklenmeyen değer gösteriyor.
+The engine may stall or not restart. Check the sensor and its connector.	Motor stop edebilir veya tekrar çalışmayabilir. Sensörü ve soketini kontrol edin.
+Camshaft position sensor fault.	Eksantrik mili konum sensöründe arıza.
+It may be hard to start or may stall. Check the sensor and its connector.	Zor çalışabilir veya stop edebilir. Sensörü ve soketini kontrol edin.
+The camshaft sensor reads out of range.	Eksantrik mili sensörü beklenmeyen değer gösteriyor.
+Check the sensor, its connector and the timing.	Sensörü, soketini ve trigeri kontrol edin.
+Cylinder {} ignition coil circuit fault.	{}. silindir bobini devresinde arıza.
+Cylinder {} may misfire. Check the coil and its connector.	{}. silindir tekleyebilir. Bobini ve soketini kontrol edin.
+The catalytic converter (bank 1) no longer cleans the exhaust as it should.	Katalitik konvertör (1. sıra) gazları artık olması gerektiği gibi temizlemiyor.
+You can keep driving. Before replacing it, rule out misfires, exhaust leaks and oxygen sensors.	Sürmeye devam edebilirsiniz. Değiştirmeden önce ateşleme hatalarını, egzoz kaçaklarını ve oksijen sensörlerini eleyin.
+Incorrect flow in the fuel vapor system (EVAP).	Yakıt buharı sisteminde (EVAP) hatalı akış.
+It doesn't affect how the car drives. Check the purge valve.	Sürüşü etkilemez. Tahliye valfini kontrol edin.
+Small leak in the fuel vapor system (EVAP).	Yakıt buharı sisteminde (EVAP) küçük kaçak.
+Make sure the fuel cap closes properly. It doesn't affect how the car drives.	Depo kapağının iyi kapandığını kontrol edin. Sürüşü etkilemez.
+Large leak in the fuel vapor system (EVAP).	Yakıt buharı sisteminde (EVAP) büyük kaçak.
+Make sure the fuel cap is on and properly closed.	Depo kapağının takılı ve iyice kapalı olduğunu kontrol edin.
+Very small leak in the fuel vapor system (EVAP).	Yakıt buharı sisteminde (EVAP) çok küçük kaçak.
+Check the fuel cap. It doesn't affect how the car drives.	Depo kapağını kontrol edin. Sürüşü etkilemez.
+Vehicle speed sensor fault.	Araç hız sensöründe arıza.
+The automatic transmission may shift badly and the speedometer may fail. Check the sensor and its connector.	Otomatik şanzıman kötü vites değiştirebilir ve hız göstergesi çalışmayabilir. Sensörü ve soketini kontrol edin.
+Idle control fault.	Rölanti kontrolünde arıza.
+The engine may idle high or stall at idle. Clean the throttle body.	Motor rölantide yüksek devirde kalabilir veya stop edebilir. Gaz kelebeği gövdesini temizleyin.
+Idle lower than expected.	Rölanti beklenenden düşük.
+Clean the throttle body and check for vacuum leaks.	Gaz kelebeği gövdesini temizleyin ve vakum kaçaklarını kontrol edin.
+Idle higher than expected.	Rölanti beklenenden yüksek.
+Usually a vacuum leak or a dirty throttle body.	Genelde vakum kaçağı veya kirli gaz kelebeği gövdesidir.
+System voltage low.	Sistem voltajı düşük.
+The alternator may not be charging. Check the belt, the battery terminals and the alternator before a long trip.	Alternatör şarj etmiyor olabilir. Uzun bir yolculuktan önce kayışı, akü kutup başlarını ve alternatörü kontrol edin.
+System voltage high.	Sistem voltajı yüksek.
+The alternator regulator may be failing and could damage the battery. Have it checked soon.	Alternatör regülatörü arızalanıyor ve aküye zarar verebilir. Kısa sürede kontrol ettirin.
+Engine computer internal communication fault.	Motor beyninde dahili iletişim arızası.
+Check the computer grounds and connectors.	Beynin şase bağlantılarını ve soketlerini kontrol edin.
+Engine computer memory fault.	Motor beyninde bellek arızası.
+Take it to a shop.	Servise götürün.
+The automatic transmission logged a fault (read the transmission computer).	Otomatik şanzıman bir arıza kaydetti (şanzıman beynini okutun).
+There is another code stored in the transmission computer. If it stays in one gear (limp mode), drive gently to a shop.	Şanzıman beyninde kayıtlı başka bir kod var. Şanzıman tek viteste kalırsa (acil durum modu) servise kadar yavaş sürün.
+Gear selector position sensor fault.	Vites kolu konum sensöründe arıza.
+It may not start in P or N or may show the wrong gear. Check the range switch.	P veya N'de çalışmayabilir veya yanlış vites gösterebilir. Vites konum anahtarını kontrol edin.
+Automatic transmission fluid temperature sensor circuit fault.	Otomatik şanzıman yağ sıcaklık sensörü devresinde arıza.
+Shifts may be harsh. Check the transmission fluid level and color and the sensor connector. Avoid towing or long steep climbs that strain the transmission.	Şanzıman sert vites değiştirebilir. Şanzıman yağının seviyesini ve rengini ve sensör soketini kontrol edin. Römork çekmekten veya şanzımanı zorlayarak uzun yokuş çıkmaktan kaçının.
+The automatic transmission fluid temperature sensor reads out of range.	Otomatik şanzıman yağ sıcaklık sensörü beklenmeyen değer gösteriyor.
+Shifts may be harsh or it may go into limp mode. Check the transmission fluid level and color (dark or a burnt smell is a bad sign) and the sensor connector. On long climbs use a low gear and let the transmission rest.	Şanzıman sert vites değiştirebilir veya acil durum moduna geçebilir. Şanzıman yağının seviyesini ve rengini (koyu renk veya yanık kokusu kötüye işarettir) ve sensör soketini kontrol edin. Uzun yokuşlarda düşük vites kullanın ve şanzımanı dinlendirin.
+Automatic transmission fluid temperature sensor signal low.	Otomatik şanzıman yağ sıcaklık sensörü sinyali düşük.
+Check the sensor connector and wiring. Shifts may be harsh.	Sensörün soketini ve kablolarını kontrol edin. Şanzıman sert vites değiştirebilir.
+Automatic transmission fluid temperature sensor signal high.	Otomatik şanzıman yağ sıcaklık sensörü sinyali yüksek.
+Transmission input speed sensor fault.	Şanzıman giriş hız sensöründe arıza.
+Shifts may be harsh or it may go into limp mode. Check the sensor and its connector.	Şanzıman sert vites değiştirebilir veya acil durum moduna geçebilir. Sensörü ve soketini kontrol edin.
+Transmission output speed sensor fault.	Şanzıman çıkış hız sensöründe arıza.
+Shifts may be harsh and the speedometer may fail. Check the sensor and its connector.	Şanzıman sert vites değiştirebilir ve hız göstergesi çalışmayabilir. Sensörü ve soketini kontrol edin.
+Incorrect gear ratio (the transmission is slipping).	Vites oranı doğru değil (şanzıman kaçırıyor).
+Check the transmission fluid level right away. Drive gently: pushing it further can damage it.	Şanzıman yağ seviyesini hemen kontrol edin. Yavaş sürün: zorlamaya devam etmek zarar verebilir.
+Incorrect ratio in 1st gear: the transmission slips in first.	1. viteste hatalı oran: şanzıman birinci viteste kaçırıyor.
+Check the transmission fluid level. Drive gently to a shop.	Şanzıman yağ seviyesini kontrol edin. Servise kadar yavaş sürün.
+Incorrect ratio in 2nd gear: the transmission slips in second.	2. viteste hatalı oran: şanzıman ikinci viteste kaçırıyor.
+Incorrect ratio in 3rd gear: the transmission slips in third.	3. viteste hatalı oran: şanzıman üçüncü viteste kaçırıyor.
+Incorrect ratio in 4th gear: the transmission slips in fourth.	4. viteste hatalı oran: şanzıman dördüncü viteste kaçırıyor.
+Torque converter clutch circuit fault.	Tork konvertörü kavraması devresinde arıza.
+It will use more fuel and the transmission will run hotter. Check the transmission fluid.	Daha çok yakıt harcar ve şanzıman daha çok ısınır. Şanzıman yağını kontrol edin.
+The torque converter clutch doesn't engage or slips.	Tork konvertörü kavraması kilitlemiyor veya kaçırıyor.
+The transmission runs hotter: avoid long demanding climbs and check the transmission fluid.	Şanzıman daha çok ısınır: uzun ve zorlu yokuşlardan kaçının ve şanzıman yağını kontrol edin.
+Torque converter clutch electrical fault.	Tork konvertörü kavramasında elektrik arızası.
+Check the transmission connector. It will use more fuel.	Şanzıman soketini kontrol edin. Daha çok yakıt harcar.
+Shift solenoid {} fault.	{} vites solenoidinde arıza.
+The transmission may stay in one gear. Drive gently to a shop.	Şanzıman tek viteste kalabilir. Servise kadar yavaş sürün.
+The rear oxygen sensor sees a lean mixture after the catalytic converter.	Arka oksijen sensörü katalitik konvertörden sonra fakir karışım görüyor.
+Check for exhaust leaks before the sensor.	Sensörden önce egzoz kaçağı arayın.
+The rear oxygen sensor sees a rich mixture after the catalytic converter.	Arka oksijen sensörü katalitik konvertörden sonra zengin karışım görüyor.
+Check the oxygen sensors and the catalytic converter.	Oksijen sensörlerini ve katalitik konvertörü kontrol edin.
+Lean mixture at idle.	Rölantide fakir karışım.
+Usually a vacuum leak. Check the hoses and the PCV valve.	Genelde vakum kaçağıdır. Hortumları ve PCV valfini kontrol edin.
+Rich mixture at idle.	Rölantide zengin karışım.
+Check the injectors and the EVAP purge valve.	Enjektörleri ve EVAP tahliye valfini kontrol edin.
+Misfire	Ateşleme hatası
+Fuel system	Yakıt sistemi
+Components	Bileşenler
+Heated catalyst	Isıtmalı katalizör
+Fuel vapor (EVAP)	Yakıt buharı (EVAP)
+Secondary air	İkincil hava
+Oxygen sensors	Oksijen sensörleri
+Oxygen sensor heater	Oksijen sensörü ısıtıcısı
+Exhaust gas recirculation (EGR)	Egzoz gazı geri dönüşümü (EGR)
+Scanning: {}	Taranıyor: {}
+Standard data (mode 01)…	Standart veriler (mod 01)…
+Vehicle information (mode 09)…	Araç bilgileri (mod 09)…
+Mode 01 · PID {}	Mod 01 · PID {}
+Not connected	Bağlantı yok
+Interrupted	Kesildi
+Invalid address: {}	Geçersiz adres: {}
+Apps	Uygulamalar
+Scanner guide	Tarayıcı rehberi
+Guide	Rehber
+What to buy, how to connect it and what everything means · works offline	Ne alınmalı, nasıl bağlanır ve her şey ne anlama gelir · internetsiz
+Unlock	Kilidi aç
+Unlocks with a donation. Every Crux feature stays free.	Bağışla açılır. Crux'un tüm özellikleri ücretsiz kalır.
+Unlocked on this screen. Thanks for your donation!	Bu ekranda açıldı. Bağışınız için teşekkürler!
+Test: apply without a code again	Test: yeniden kodsuz uygula
+Test: unlock like the regular version	Test: normal sürümdeki gibi kilidi aç
+1. Donate 5 USD on Ko-fi: scan the code with your phone or go to {}.	1. Ko-fi'de 5 USD bağışlayın: kodu telefonunuzla tarayın veya {} adresine gidin.
+2. In the donation message, write this screen's ID:	2. Bağış mesajına bu ekranın kimliğini yazın:
+3. We'll send you a code STRD-XXXX-XXXX, usually the same day. Enter it under “I have a code”.	3. Size genellikle aynı gün bir STRD-XXXX-XXXX kodu göndeririz. Bunu «Kodum var» bölümüne yazın.
+The theme stays on this screen. If you change head units or reset it, write to us with the new ID and we'll send you another code at no cost.	Tema bu ekranda kalır. Radyoyu değiştirir veya sıfırlarsanız, yeni kimlikle bize yazın, size ücretsiz yeni bir kod gönderelim.
+Unlock {}	{} kilidini aç
+I have a code	Kodum var
+File via USB	USB ile dosya
+This screen's ID: {}. You only need internet this once.	Bu ekranın kimliği: {}. İnternet yalnızca bu seferlik gerekir.
+Enter your code	Kodunuzu yazın
+The code has 8 letters or numbers after STRD, for example STRD-7KQ2-M9XA.	Kodda STRD'den sonra 8 harf veya rakam vardır, örneğin STRD-7KQ2-M9XA.
+Checking the code…	Kod kontrol ediliyor…
+No internet. Connect for a moment (for example, using your phone as a hotspot) and try again, or ask for the license file and copy it via USB.	İnternet yok. Kısa bir süre bağlanın (örneğin telefonunuzu erişim noktası yaparak) ve yeniden deneyin ya da lisans dosyasını isteyip USB ile kopyalayın.
+We couldn't find that code for this screen. Check that it's typed correctly and that the ID you sent is {}.	Bu ekran için bu kodu bulamadık. Doğru yazıldığını ve gönderdiğiniz kimliğin {} olduğunu kontrol edin.
+Couldn't unlock	Kilit açılamadı
+Try again	Yeniden dene
+Looking for the license on the screen and on USB drives…	Lisans ekranda ve USB belleklerde aranıyor…
+License not found	Lisans bulunamadı
+Copy the file we sent you (stradaos-licencia.txt) to the root of a USB drive, plug it in and try again. It has to be for the ID {}.	Gönderdiğimiz dosyayı (stradaos-licencia.txt) bir USB belleğin kök dizinine kopyalayın, takın ve yeniden deneyin. Dosya {} kimliği için olmalıdır.
+Done!	Tamam!
+{} is now unlocked on this screen. Thanks for supporting Crux.	{} bu ekranda açıldı. Crux'u desteklediğiniz için teşekkürler.
+Apply now	Şimdi uygula
+1. Donate on Ko-fi, 5 USD for one theme or 8 USD for two: scan the code with your phone or go to {}.	1. Ko-fi'de bir tema için 5 USD veya iki tema için 8 USD bağışlayın: kodu telefonunuzla tarayın veya {} adresine gidin.
+2. In the donation message, write this screen's ID and which themes you want:	2. Bağış mesajına bu ekranın kimliğini ve istediğiniz temaları yazın:
+Unlocks with a 5 USD donation, or 8 USD for two themes. Every Crux feature stays free.	5 USD bağışla açılır, iki tema için 8 USD. Crux'un tüm özellikleri ücretsiz kalır.
+Use the scanner's speed	Tarayıcının hızını kullan
+With the scanner connected, the home screen shows the car's speed instead of GPS speed: more accurate, no lag	Tarayıcı bağlıyken ana ekran GPS hızı yerine aracın hızını gösterir: daha doğru, gecikmesiz
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. Bluetooth: pair it with PIN 1234 or 0000. Wi-Fi: connect the head unit to the scanner's network and enter its IP and port (almost always 192.168.0.10:35000). USB cable: plug it into the screen and accept the permission Android asks for.\n3. Choose it above in “Scanner”.	1. ELM327 tarayıcıyı OBD soketine (direksiyonun altında) takın ve kontağı açın.\n2. Bluetooth: 1234 veya 0000 PIN ile eşleştirin. Wi-Fi: üniteyi tarayıcının ağına bağlayın ve IP ile portu yazın (neredeyse her zaman 192.168.0.10:35000). USB kablo: ekrana takın ve Android'in istediği izni onaylayın.\n3. Yukarıda «Tarayıcı» bölümünden seçin.
+USB cable scanner	USB kablolu tarayıcı
+ELM327 USB cable (CH340, FTDI, PL2303 or CP2102 chips)	ELM327 USB kablo (CH340, FTDI, PL2303 veya CP2102 çipli)
+Paired Bluetooth, Wi-Fi (IP and port), USB cable or a simulated car for testing	Eşleşmiş Bluetooth, Wi-Fi (IP ve port), USB kablo veya denemek için sanal araç
+I can't see any USB scanner connected. Plug the ELM327 USB cable into the screen (with an OTG adapter if needed), plug it into the OBD port with the ignition on and try again. Cables with a CH340, FTDI, PL2303 or CP2102 chip work.	Bağlı bir USB tarayıcı göremiyorum. ELM327 USB kabloyu ekrana takın (gerekirse OTG adaptörüyle), kontak açıkken OBD soketine takın ve tekrar deneyin. CH340, FTDI, PL2303 veya CP2102 çipli kablolar çalışır.
+I can't see the scanner's USB cable: check that it's plugged in	Tarayıcının USB kablosunu göremiyorum: takılı olduğunu kontrol edin
+Permission to use the USB cable is missing: accept it on the screen	USB kabloyu kullanma izni yok: ekranda onaylayın
+The USB cable doesn't respond like an ELM327 scanner	USB kablo bir ELM327 tarayıcı gibi yanıt vermiyor
+This USB cable doesn't look like a scanner	Bu USB kablo bir tarayıcıya benzemiyor
+Android didn't allow opening the USB cable	Android USB kablonun açılmasına izin vermedi
+This device has no USB for accessories	Bu cihazda aksesuarlar için USB yok
+Couldn't set up the USB cable	USB kablo hazırlanamadı
+The USB cable has no data channel	USB kablonun veri kanalı yok
+Another app is using the USB cable	Başka bir uygulama USB kabloyu kullanıyor
+The USB cable didn't accept the speed	USB kablo hızı kabul etmedi
+The USB cable was disconnected	USB kablonun bağlantısı kesildi
+Data panel	Veri paneli
+Panel data	Panel verileri
+Maximum 6 values	En fazla 6 veri
+Up to 6 scanner values, for example RPM, speed, coolant and fuel consumption	RPM, hız, soğutma sıvısı ve yakıt tüketimi gibi en fazla 6 tarayıcı verisi
+Connect your OBD-II scanner	OBD-II tarayıcınızı bağlayın
+1. Plug the ELM327 scanner into the OBD port (under the steering wheel) and turn the ignition on.\n2. If it's Bluetooth, pair it first in the head unit's Bluetooth settings (PIN 1234 or 0000).\n3. Tap ⚙ to choose it, then Connect.\n\nCrux watches temperature, voltage, fuel mixture and trouble codes, and warns you by voice even while you use another app.	1. ELM327 tarayıcıyı OBD soketine (direksiyonun altında) takın ve kontağı açın.\n2. Bluetooth ise önce cihazın Bluetooth ayarlarından eşleştirin (PIN 1234 veya 0000).\n3. Seçmek için ⚙ simgesine, sonra Bağlan'a dokunun.\n\nCrux sıcaklığı, voltajı, karışımı ve arıza kodlarını izler; başka bir uygulamada olsanız bile sizi sesli uyarır.
+Choose scanner	Tarayıcı seç
+Try with a simulated car	Simüle edilmiş araçla dene
+All normal for now.	Şimdilik her şey normal.
+Monitor not running.	Etkin monitör yok.
+The car has no stored codes.	Araçta kayıtlı arıza kodu yok.
+Checked on connect and every 30 seconds.	Bağlanınca ve her 30 saniyede kontrol edilir.
+Tap to see what to do	Ne yapılacağını görmek için dokunun
+To have an AI explain the codes, add your API key (Claude, Groq, Gemini or another) in ⚙ → Artificial intelligence. Explanations are saved on the device and then work offline.	Kodları bir yapay zekanın açıklaması için ⚙ → Yapay zeka bölümüne API anahtarınızı (Claude, Groq, Gemini veya başka) girin. Açıklamalar cihazda saklanır ve sonra internetsiz çalışır.
+The check-engine light turns off and the data the garage uses for diagnosis is erased. If the fault persists, the code will come back. Write the codes down first.	Motor arıza lambası söner ve servisin tanı için kullandığı veriler silinir. Arıza devam ederse kod yeniden görünür. Kodları önce not alın.
+My vehicle (for the AI)	Aracım (yapay zeka için)
+Start the monitor when Crux starts	Crux açılınca monitörü başlat
+E.g.: Kia Sorento 2010 2.4 petrol 4x4 automatic	Ör.: Kia Sorento 2010 2.4 benzinli 4x4 otomatik
+The AI only receives the code, the vehicle you entered and the engine data; never your location. Each request is billed by your provider to your API key.	Yapay zeka yalnızca kodu, girdiğiniz aracı ve motor verilerini alır; konumunuzu asla almaz. Her sorgu sağlayıcınız tarafından API anahtarınızla ücretlendirilir.
+alert above	üst sınır uyarısı
+alert below	alt sınır uyarısı
+alert above ±	± üst sınır uyarısı
+With the engine running it should be 13.5 to 14.8 V. With the engine off, 12.4 to 12.8 V is normal.	Motor çalışırken 13,5 ile 14,8 V arasında olmalıdır. Motor kapalıyken 12,4–12,8 V normaldir.
+Normal when running: 85 to 98 °C. It also warns if it rises more than 4 °C per minute above 95 °C.	Çalışırken normal: 85–98 °C. Ayrıca 95 °C üzerinde dakikada 4 °C'den fazla yükselirse uyarır.
+How much the computer corrects the mixture. Positive = short of fuel (air leak); negative = too much fuel.	Bilgisayarın karışımı ne kadar düzelttiği. Pozitif = yakıt eksik (hava kaçağı); negatif = fazla.
+Information only: this value doesn't trigger alerts.	Yalnızca bilgi amaçlı: bu veri uyarı üretmez.
+VEHICLE	ARAÇ
+What each card shows	Her kart ne gösterir
+Music, the vehicle monitor (temperature, voltage, RPM and alerts) or a live chart	Müzik, araç monitörü (sıcaklık, voltaj, RPM ve uyarılar) veya canlı grafik
+Live chart	Canlı grafik
+Player card chart	Oynatıcı grafiği
+Scanner value to chart (last 5 minutes)	Grafikte gösterilen tarayıcı verisi (son 5 dakika)
+Center card	Orta kart
+The map, the vehicle monitor or a live chart. Without the map, Android Auto and CarPlay open from the button bar	Harita, araç monitörü veya canlı grafik. Harita yoksa Android Auto ve CarPlay düğme çubuğundan açılır
+Center card chart	Orta kart grafiği
+Speed (GPS)	Hız (GPS)
+Speed box	Hız kutusu
+GPS speed or, in large type, another scanner value (for example coolant temperature)	GPS hızı veya büyük olarak başka bir tarayıcı verisi (örneğin soğutma sıvısı sıcaklığı)
+This card	Bu kart
+Change this card…	Bu kartı değiştir…
+Which value to chart?	Hangi veri grafikte gösterilsin?
+Change what it shows…	Neyi gösterdiğini değiştir…
+◀  Move left	◀  Sola taşı
+Move right  ▶	Sağa taşı  ▶
+Card width…	Kart genişliği…
+Card width	Kart genişliği
+Back to the default order and size	Varsayılan sıraya ve boyuta dön
+It's already on the left	Zaten solda
+It's already on the right	Zaten sağda
+Wide	Geniş
+Extra wide	Çok geniş
+✋  Adjust by touch (move and resize)	✋  Parmakla ayarla (taşı ve boyutlandır)
+Drag the handle between two cards to resize · drag a card to move it	İki kart arasındaki tutamacı sürükleyerek genişliği değiştir · taşımak için kartı sürükle
+adjusts itself	kendiliğinden ayarlanır
+TRIP	YOLCULUK
+ALTITUDE	İRTİFA
+grade —	eğim —
+Long-press to reset the trip or change the widgets	Yolculuğu sıfırlamak veya widget'ları değiştirmek için basılı tutun
+Remove this shortcut	Bu kısayolu kaldır
+Shortcut {}	Kısayol {}
+Altitude, grade and heading	İrtifa, eğim ve yön
+Trip (km, time, consumption)	Yolculuk (km, süre, tüketim)
+Vehicle value…	Araç verisi…
+Shortcuts (3 apps)	Kısayollar (3 uygulama)
+Vehicle value	Araç verisi
+Widget	Widget
+Remove the strip	Şeridi kaldır
+Widget strip	Widget şeridi
+Which value to show?	Hangi veri gösterilsin?
+Remove the widget strip below	Alttaki widget şeridini kaldır
+Widget strip below (altitude, trip, apps…)	Altta widget şeridi (irtifa, yolculuk, uygulamalar…)
+Drag the handles to resize · drag a card to move it · tap a widget to change it	Boyutları değiştirmek için tutamaçları sürükleyin · taşımak için kartı sürükleyin · değiştirmek için widget'a dokunun
+Add widget strip	Widget şeridi ekle
+Add a widget	Widget ekle
+Adjust sizes by touch	Boyutları parmakla ayarla
+Remove this widget	Bu widget'ı kaldır
+Shortcuts (apps)	Kısayollar (uygulamalar)
+MUSIC	MÜZİK
+Music (song and controls)	Müzik (şarkı ve kontroller)
+Drag the handles to resize · drag a card to move it · tap a widget to change it · ✕ hides a card	Boyutları değiştirmek için tutamaçları sürükleyin · taşımak için kartı sürükleyin · değiştirmek için widget'a dokunun · ✕ bir kartı gizler
+Hide the vehicle card	Araç kartını gizle
+Hide the music card	Müzik kartını gizle
+Show the vehicle card	Araç kartını göster
+Show the music card	Müzik kartını göster
+The AI receives only the code, the vehicle you typed and the engine data; never your location. The VIN is sent only if you enable it here. Each query is charged by your provider with your API key.	Yapay zeka yalnızca kodu, girdiğiniz aracı ve motor verilerini alır; konumunuzu asla almaz. VIN yalnızca burada etkinleştirirseniz gönderilir. Her sorgu sağlayıcınız tarafından API anahtarınızla ücretlendirilir.
+Android Auto / CarPlay apps with a notification: {} · media: {}	Bildirimi olan Android Auto / CarPlay uygulamaları: {} · medya: {}
+▶ with nothing playing opens your music app: {}	▶ hiçbir şey çalmıyorken müzik uygulamanızı açar: {}
+no (Android Auto / CarPlay connected)	hayır (Android Auto / CarPlay bağlı)
+Music from any app (Android 5+): {}	Herhangi bir uygulamadan müzik (Android 5+): {}
+not available on this Android	bu Android sürümünde kullanılamaz
+notification access {} · reader connected {}	bildirim erişimi {} · okuyucu bağlı {}
+YES	EVET
+NO	HAYIR
+Music audio in the system: {}	Sistemde müzik sesi: {}
+Media sessions: {}	Medya oturumları: {}
+none (no app publishes what's playing)	yok (çalanı yayınlayan uygulama yok)
+the reader didn't start	okuyucu başlamadı
+no access ({})	erişim yok ({})
+HCN screen (sourceinfo service): {}	HCN ekranı (sourceinfo hizmeti): {}
+not applicable (this screen isn't HCN)	geçerli değil (bu ekran HCN değil)
+not tested	denenmedi
+connected, polled every 2 s (no events)	bağlı, 2 sn'de bir sorgulanıyor (bildirim yok)
+connected, with service events	bağlı, hizmet bildirimleriyle
+System Bluetooth (AVRCP): {}	Sistem Bluetooth'u (AVRCP): {}
+no events	bildirim yok
+{} events, the last one {} s ago: {}	{} bildirim, sonuncusu {} sn önce: {}
+Live traffic: {}	Canlı trafik: {}
+active	etkin
+inactive	etkin değil
+unit source: {}	cihaz kaynağı: {}
+last reading: {}	son okuma: {}
+events received: {}	alınan bildirimler: {}
+file tags: {}	dosya etiketleri: {}
+{} s, {} s ago	{} sn, {} sn önce
+simulated (test hook)	simüle (test kancası)
+read: «{}» — {} · {}/{} s · {}	okunan: «{}» — {} · {}/{} sn · {}
+«{}» — {} · {} · {} s	«{}» — {} · {} · {} sn
+playing	çalıyor
+paused	duraklatıldı
+state ?	durum ?
+Magnetic gray	Manyetik gri
+Pearl white	İnci beyazı
+Deep black	Derin siyah
+Platinum gray	Platin gri
+Graphite	Grafit
+Racing red	Yarış kırmızısı
+Arctic blue	Arktik mavi
+Modern beige	Modern bej
+Next service	Sonraki bakım
+The Carbono theme car, seen from above. You can also change it with a long press on the car.	Carbono temasının aracı, yukarıdan görünüm. Araca uzun basarak da değiştirebilirsiniz.
+Clean cards on a textured carbon background with a soft light from below (or pearl gray in light mode). Your vehicle up large with the speedometer and the two nearest services, the map with the player and weather floating on top, and a pill-shaped app bar.	Dokulu karbon zemin üzerinde aşağıdan gelen yumuşak bir ışıkla sade kartlar (açık modda inci grisi). Hız göstergesi ve en yakın iki bakımla büyük araç görünümü, üzerinde müzik çalar ve hava durumu olan harita ve hap şeklinde uygulama çubuğu.
+RPM next to the speedometer	Hız göstergesinin yanında devir
+A small tachometer beside it, with the RPM from the OBD scanner (only while it's connected)	Yanında küçük bir devir göstergesi, OBD tarayıcısından gelen devirle (yalnızca bağlıyken)
+Car mileage (OBD scanner)	Aracın kilometresi (OBD tarayıcı)
+The car's odometer is {} and the oil change is due (every {}).	Aracın kilometresi {} ve yağ değişiminin zamanı geldi (her {}).
+In the center card	Ortadaki kartta
+Map and video: swipe the card to go from the map to the videos on the memory and USB drives	Harita ve video: haritadan bellek ve USB belleklerdeki videolara geçmek için kartı kaydırın
+Map and video	Harita ve video
+Video folder	Video klasörü
+Tap to choose. If you don't choose one, it searches the whole memory and the USB drives	Seçmek için dokun. Seçmezsen tüm bellekte ve USB belleklerde arar
+All	Tümü
+Video while moving	Hareket halinde video
+Above 5 km/h. The law forbids watching video while driving	5 km/s üzerinde. Sürüş sırasında video izlemek yasaktır
+Always cover	Her zaman kapat
+Without storage permission videos can't be searched	Depolama izni olmadan videolar aranamaz
+Searching for videos…	Videolar aranıyor…
+videos	video
+Can't play here	Burada oynatılamıyor
+open it in full screen	tam ekranda aç
+Searching for videos in the memory and USB drives…	Bellekte ve USB belleklerde videolar aranıyor…
+No videos. Copy videos (MP4 or MKV) to the memory or a USB drive, or choose the folder in Settings → Map & weather.	Video yok. Videoları (MP4 veya MKV) belleğe ya da bir USB belleğe kopyala veya klasörü Ayarlar → Harita ve hava durumu'ndan seç.
+Watch in full screen	Tam ekranda izle
+No video app for full screen	Tam ekran için video uygulaması yok
+Do you want to keep watching the video?	Videoyu izlemeye devam etmek istiyor musunuz?
+Picture paused while driving · audio keeps playing	Sürüş sırasında görüntü duraklatıldı · ses devam ediyor
+Only shown when the car is stopped	Yalnızca araç dururken gösterilir
+Without GPS or scanner, it's unknown whether the car is moving	GPS veya tarayıcı olmadan aracın hareket edip etmediği bilinmez
+Choose video	Video seç
+Careful while driving	Sürerken dikkat
+Keep your eyes on the road. Watching video while driving is dangerous and illegal in many countries. If you continue, you do so at your own risk.	Gözünüzü yoldan ayırmayın. Araç kullanırken video izlemek tehlikelidir ve birçok ülkede yasaktır. Devam ederseniz sorumluluk size aittir.
+Keep watching	İzlemeye devam et
+Storage	Depolama alanları
+No videos in this folder	Bu klasörde video yok
+No videos	Video yok
+Playing	Oynatılıyor
+Thumbnail in progress: opening anyway	Küçük resim hazırlanıyor: yine de açılıyor
+Open	Aç
+retry	yeniden deneme
+Ready	Hazır
+First frame	İlk kare
+no picture	görüntü yok
+The screen can't show the picture of this video	Ekran bu videonun görüntüsünü gösteremiyor
+Press and hold the full-screen button to open it in VLC or another app	VLC'de veya başka bir uygulamada açmak için tam ekran düğmesini basılı tutun
+None of the videos in the list could be opened	Listedeki videoların hiçbiri açılamadı
+no video	video yok
+Video diagnostics	Video tanılama
+Format of each video and what the screen can decode	Her videonun biçimi ve ekranın çözebildikleri
+Video decoders	Video kod çözücüleri
+Latest videos	Son videolar
+No video has been opened yet	Henüz hiç video açılmadı
+Saved to StradaDiag/video.txt	StradaDiag/video.txt dosyasına kaydedildi
+read with the video stopped	video durdurulmuşken okunur
+the screen has no decoder for	ekranda şunun için kod çözücü yok:
+asks for more than the screen can decode	ekranın çözebildiğinden fazlasını istiyor
+Not compatible with this screen	Bu ekranla uyumlu değil
+Convert it to H.264 at 720p or 1080p landscape, 30 frames per second	Yatay 720p veya 1080p, saniyede 30 kare H.264'e dönüştürün
+No thumbnail	Küçük resim yok
+Read several values per request	Sorgu başına birden çok veri oku
+Your scanner doesn't support it: Crux reads one value at a time. Turn it on to try again	Tarayıcınız bunu anlamıyor: Crux verileri tek tek okuyor. Yeniden denemek için açın
+Faster. Turn it off if your scanner keeps disconnecting	Daha hızlı. Tarayıcınız sürekli bağlantıyı kesiyorsa kapatın
+Thumbnail taken from the video	Küçük resim videodan alındı
+Huge	Dev
+«Extra large» and «Huge» also make the names bigger	«Çok büyük» ve «Dev» adları da büyütür
+Find album art online	Albüm kapağını internette ara
+If a song arrives without album art (e.g. over Bluetooth), it is looked up on MusicBrainz and Cover Art Archive and, if not found, on iTunes or Deezer. Only the title and artist are sent	Şarkı kapaksız gelirse (ör. Bluetooth ile), MusicBrainz ve Cover Art Archive'da, bulunamazsa iTunes'da veya Deezer'da aranır. Yalnızca şarkı adı ve sanatçı gönderilir
+Delete saved album art	Kayıtlı kapakları sil
+Covers downloaded from the internet and saved on this unit	İnternetten indirilip cihaza kaydedilenler
+Album art deleted	Kapaklar silindi
+Testing…	Test ediliyor…
+Test the album art search	Kapak aramasını test et
+Tests each server with the song that's playing and shows the exact error	Çalan şarkıyla her sunucuyu test eder ve tam hatayı gösterir
+Album art test	Kapak testi
+Saved to StradaDiag/caratulas.txt	StradaDiag/caratulas.txt dosyasına kaydedilir
+Navigate here	Buraya yol tarifi
+Car position	Arabanın konumu
+Bottom: while navigating, see more of the road ahead (with the map in direction of travel)	Aşağıda: navigasyon sırasında önünüzdeki yolu daha fazla görürsünüz (harita gidiş yönündeyken)
+Center	Orta
+Bottom	Aşağıda
+Welcome at startup	Açılışta karşılama
+A light glides behind the logo and the name, everything lights up and it greets you (about 7 seconds). Tap it to skip	Logonun ve adın arkasından bir ışık geçer, her şey aydınlanır ve sizi selamlar (yaklaşık 7 saniye). Geçmek için dokunun
+Voice greeting	Sesli selamlama
+Uses the screen's voice, no internet needed. If there's no voice for your language, only the text appears	Ekranın sesiyle, internetsiz. Diliniz için ses yoksa yalnızca yazı görünür
+Watch the welcome	Karşılamayı izle
+To be greeted by name, enter it in Your vehicle → Your name	Adınızla selamlanmak için Aracınız → Adınız bölümüne yazın
+No voice was found on this screen	Bu ekranda ses bulunamadı
+There's no voice for this language on this screen: only the text is shown	Bu ekranda bu dil için ses yok: yalnızca yazı gösterilir
+Export the factory Bluetooth app	Fabrika Bluetooth uygulamasını dışa aktar
+If Bluetooth music doesn't show on the home screen: save that app to a .zip file (on the screen or a USB drive) so you can send it and Crux can learn to read it. No ADB needed	Bluetooth müziği ana ekranda görünmüyorsa: o uygulamayı bir .zip dosyasına kaydedin (ekrana veya USB belleğe), gönderin ve Crux onu okumayı öğrensin. ADB gerekmez
+Export Bluetooth app	Bluetooth uygulamasını dışa aktar
+No factory Bluetooth apps were found	Fabrika Bluetooth uygulaması bulunamadı
+All factory Bluetooth and music apps (recommended)	Tüm fabrika Bluetooth ve müzik uygulamaları (önerilen)
+detected	algılandı
+Which app should be exported?	Hangi uygulama dışa aktarılsın?
+Where should the file be saved?	Dosya nereye kaydedilsin?
+Couldn't export	Dışa aktarılamadı
+Couldn't save the file	Dosya kaydedilemedi
+Attach that .zip file to your GitHub report (or to the message where you were asked for it). If it's larger than 25 MB, upload it to Google Drive and share the link.	Bu .zip dosyasını GitHub bildiriminize (veya istendiği mesaja) ekleyin. 25 MB'tan büyükse Google Drive'a yükleyip bağlantıyı paylaşın.
+Export ready	Dışa aktarma hazır
+Clean cards in three columns with your accent color: a tall player with big cover art (it slides away to one side and the map grows), the map with your city, a large clock, the weather for the coming days and your next maintenance with three app shortcuts. The app bar goes at the bottom or on one side.	Vurgu renginle üç sütunda sade kartlar: büyük kapak görselli uzun oynatıcı (yana kaydırılarak gizlenir ve harita büyür), şehrinle birlikte harita, büyük saat, önümüzdeki günlerin hava durumu ve üç uygulama kısayoluyla bir sonraki bakım. Uygulama çubuğu altta ya da yanda durur.
+Shortcut	Kısayol
+Change app	Uygulamayı değiştir
+Remove shortcut	Kısayolu kaldır
+Couldn't open the app. Long-press it to choose another one.	Uygulama açılamadı. Başka birini seçmek için basılı tut.
+It's hidden in App bar → Bar layout. On the sides, the cards reach all the way down.	Uygulama çubuğu → Çubuk düzeni bölümünde gizli. Yanlarda kartlar en alta kadar uzanır.
+On the sides, the cards reach all the way down.	Yanlarda kartlar en alta kadar uzanır.
+A pill-shaped dashboard with your accent color: the sporty speedometer and the map in circles with the logo in the middle, plus the time, weather and date on its tab. Swipe the pill to enlarge the map or watch a video. Below, the player with round cover art and your upcoming maintenance (swap their sides). The app bar goes on one side or at the bottom.	Vurgu renginde hap biçiminde bir gösterge paneli: sportif hız göstergesi ve ortasında logoyla yuvarlak harita; saat, hava durumu ve tarih de sekmesinde. Haritayı büyütmek ya da video izlemek için hapı kaydırın. Altta yuvarlak kapaklı oynatıcı ve yaklaşan bakımlarınız (yerlerini değiştirebilirsiniz). Uygulama çubuğu bir yanda ya da altta durur.
+Upcoming maintenance	Yaklaşan bakımlar
+Maintenance goes on the other side.	Bakımlar diğer tarafa geçer.
+On one side or along the bottom.	Bir yanda ya da en altta.
+It's hidden in App bar → Bar layout.	Uygulama çubuğu → Çubuk düzeni bölümünde gizli.
+Edit icon	Simgeyi düzenle
+Same for both themes	İki temada aynı
+One for each theme	Her tema için ayrı
+Tap an icon to change it. A square PNG with a transparent background works best	Değiştirmek için bir simgeye dokunun. En iyisi şeffaf arka planlı kare bir PNG görseli
+Icon for both themes	İki tema için simge
+Icon for the light theme	Açık tema için simge
+Icon for the dark theme	Koyu tema için simge
+Original icon	Orijinal simge
+Choose the image	Görseli seçin
+Looking for images…	Görseller aranıyor…
+Opening the image…	Görsel açılıyor…
+No images found (.png/.jpg). Copy them to the USB drive or to Download.	Görsel bulunamadı (.png/.jpg). Bunları USB belleğe veya Download klasörüne kopyalayın.
+Couldn't save the icon	Simge kaydedilemedi
+Map mode	Harita modu
+Separate from the interface theme. Auto: by schedule. System: follows the screen's dark mode	Arayüz temasından ayrı. Otomatik: zamanlamaya göre. Sistem: ekranın koyu modunu izler
+Same as the interface	Arayüzle aynı
+Dark map from	Koyu harita başlangıcı
+Light map from	Açık harita başlangıcı
+Your dashboard's unit, for oil and maintenance (e.g. an imported car that shows miles)	Göstergenizin birimi, yağ ve bakımlar için (ör. mil gösteren ithal bir araç)
+Same as speed	Hızla aynı
+Play when opened	Açılınca çal
+Asks the app to start playing. Almost all music apps accept it; some factory radios don't	Uygulamadan çalmaya başlamasını ister. Neredeyse tüm müzik uygulamaları kabul eder; bazı fabrika radyoları etmez
+You didn't choose an image: the icon stays as it was. Tap Light or Dark to choose one	Hiç resim seçmediniz: simge olduğu gibi kalır. Seçmek için Açık veya Koyu'ya dokunun
+Beware of scams	Dolandırıcılığa dikkat
+Crux is free and not for sale. stradaos.com and similar sites are not ours: don't pay or download anything there. The only official sources are:	Crux ücretsizdir ve satılmaz. stradaos.com ve benzeri siteler bize ait değildir: oradan hiçbir şey ödemeyin ve indirmeyin. Tek resmi kaynaklar şunlardır:
+If there is ever a new website, we'll announce it here and wherever we've always promoted Crux.	Bir gün yeni bir site olursa, bunu burada ve Crux'u her zaman tanıttığımız yerlerde duyuracağız.
+Official download	Resmi indirme
+Crux is free. Only download it from GitHub or from our website	Crux ücretsizdir. Yalnızca GitHub'dan veya web sitemizden indirin
+Crux is free and not for sale. The only official sources are GitHub (github.com/lordnordic-debug/Crux) and our website:	Crux ücretsizdir ve satılmaz. Tek resmi kaynaklar GitHub (github.com/lordnordic-debug/Crux) ve web sitemizdir:
+In {} the player sits on the map	{} temasında oynatıcı haritanın üzerindedir
+In {} the cards have a fixed place	{} temasında kartların yeri sabittir
+{} always shows your vehicle	{} aracınızı her zaman gösterir
+{} has no vehicle card	{} temasında araç kartı yok
+{} has its own speedometer	{} temasının kendi hız göstergesi var
+In {} you navigate with “Go to…” on the map	{} temasında haritadaki «Git…» ile gezinilir
+The {} bar has no room for names	{} çubuğunda adlar için yer yok
+{} has its own maintenance card	{} temasının kendi bakım kartı var
+Theme in use: {}	Kullanılan tema: {}
+Dimmed options don't change anything with this theme. They work again if you change themes.	Soluk seçenekler bu temada hiçbir şeyi değiştirmez. Temayı değiştirirseniz yeniden çalışır.
+Change theme	Temayı değiştir
+With a premium theme, the bar is either shown or hidden. Its side is below if the theme allows it	Premium bir temada çubuk ya görünür ya gizlidir. Tema izin veriyorsa konumu aşağıdadır
+Shown	Görünür
+Bar position	Çubuğun konumu
+On the driver's side (right-hand drive: Right)	Sürücü tarafında (sağdan direksiyonlu: Sağ)
+In {}, Extra large and Huge look like Large	{} temasında Çok büyük ve Devasa, Büyük gibi görünür
+Map buttons	Harita düğmeleri
+{} settings	{} ayarları
+Display	Ekran
+Your car	Aracınız
+Aurora and Cobalto are free. The others are unlocked with a donation of 5 USD, or 8 USD for two themes. All Crux features remain free.	Aurora ve Cobalto ücretsizdir. Diğerlerinin kilidi 5 USD bağışla, iki tema için 8 USD ile açılır. Crux'un tüm özellikleri ücretsiz kalır.
+Aurora and Cobalto are free. The others are unlocked with a donation. All Crux features remain free.	Aurora ve Cobalto ücretsizdir. Diğerlerinin kilidi bağışla açılır. Crux'un tüm özellikleri ücretsiz kalır.
+Remove	Kaldır
+Map view	Harita görünümü
+3D: the map tilts so you see more road ahead (best with «Direction of travel»). If the screen gets slow, go back to 2D	3D: harita eğilir ve önünüzde daha fazla yol görürsünüz («Gidiş yönü» ile daha iyi). Ekran yavaşlarsa 2D'ye dönün
+Street name	Sokak adı
+Below the car, like in Waze. With the offline map it comes from the .map file; otherwise it is looked up online	Arabanın altında, Waze'deki gibi. Çevrimdışı haritayla .map dosyasından gelir; yoksa internetten sorulur
+3D (tilted) map and street name	3D (eğik) harita ve sokak adı
+street name from the offline map	çevrimdışı haritadan sokak adı
+street name online (Photon)	internetten sokak adı (Photon)
+Phone screen	Telefon ekranı
+Enlarge	Büyüt
+Phone screen settings	Telefon ekranı ayarları
+Off in Settings → Connection	Ayarlar → Bağlantı'da kapalı
+Looking for phones on the network…	Ağda telefon aranıyor…
+This screen: %s	Bu ekran: %s
+See and use your phone here: maps, music or any app you like	Telefonunu burada gör ve kullan: harita, müzik ya da istediğin uygulama
+No network: connect the screen to Wi-Fi	Ağ yok: ekranı Wi-Fi'ye bağla
+iPhone: not for now. With iPhone use CarPlay (adapter); with Android you can also use Android Auto.	iPhone: şimdilik hayır. iPhone ile CarPlay (adaptör) kullan; Android ile Android Auto da kullanabilirsin.
+Install Crux Link	Crux Link'i yükle
+On your Android phone (5 or newer): scan the code or go to the Crux website.	Android telefonunda (5 veya daha yeni): kodu tara ya da Crux sayfasına gir.
+Connect both to the same network	İkisini aynı ağa bağla
+Easiest: the screen connects to the phone's hotspot.	En kolayı: ekran telefonun erişim noktasına (hotspot) bağlanır.
+Tap “Cast” on the phone	Telefonda «Yansıt»a dokun
+Android asks for permission every time. Sound keeps going through the car's Bluetooth.	Android her seferinde izin ister. Ses arabanın Bluetooth'undan gelmeye devam eder.
+Different Crux Link version: update both apps	Farklı Crux Link sürümü: iki uygulamayı da güncelle
+That app is not the official Crux Link	Bu uygulama resmi Crux Link değil
+See your Android phone here with the Crux Link app, over Wi-Fi	Android telefonunu burada Crux Link uygulamasıyla Wi-Fi üzerinden gör
+Open the phone panel	Telefon panelini aç
+Also with the edge tab or a “Phone” button on the bar	Kenardaki sekmeyle ya da çubuktaki «Telefon» düğmesiyle de olur
+On the side opposite the vehicle panel	Araç panelinin karşı tarafında
+This screen's address	Bu ekranın adresi
+In case the phone doesn't find it by itself: type it in Crux Link	Telefon kendi bulamazsa: Crux Link'e yaz
+No network	Ağ yok
+Download Crux Link	Crux Link'i indir
+The free app for your phone (Android 5 or newer)	Telefon için ücretsiz uygulama (Android 5 veya daha yeni)
+Install Crux Link on your Android phone to see its screen here.	Ekranını burada görmek için Android telefonuna Crux Link'i yükle.
+Phone connected: open it with the edge tab	Telefon bağlandı: kenar sekmesiyle aç
+Turn on “Phone screen” to use Crux Link	Crux Link'i kullanmak için «Telefon ekranı»nı aç
+Cards next to the phone	Telefonun yanında kartlar
+Weather, speed and shortcuts next to the video	Videonun yanında hava durumu, hız ve kısayollar
+Switch sound to Bluetooth	Sesi Bluetooth'a geçir
+When the phone connects, briefly opens “Bluetooth Audio” so the sound plays through the car	Telefon bağlanınca sesin arabadan çıkması için «Bluetooth Ses» kısa süre açılır
+While driving, use the phone screen only for maps, music and calls. Don't watch videos or play games: it's dangerous and illegal in many countries.	Araç kullanırken telefon ekranını yalnızca harita, müzik ve aramalar için kullanın. Video izlemeyin ve oyun oynamayın: tehlikelidir ve birçok ülkede yasaktır.
+Recents	Son uygulamalar
+Update Crux Link to control your phone from here	Telefonu buradan kontrol etmek için Crux Link'i güncelleyin
+Your phone needs Android 7 or newer to be controlled from here	Telefonun buradan kontrol edilebilmesi için Android 7 veya daha yenisi gerekir
+To control your phone from here, turn on touch control in Crux Link	Telefonu buradan kontrol etmek için Crux Link'te dokunmatik kontrolü açın
+Rotate phone	Telefonu döndür
+To rotate your phone from here, allow “Display over other apps” in Crux Link	Telefonu buradan döndürmek için Crux Link'te «Diğer uygulamaların üzerinde göster» iznini verin
+Phone in landscape: apps that only work in portrait may look odd	Telefon yatay: yalnızca dikey çalışan uygulamalar tuhaf görünebilir
+Phone back to normal	Telefon eski hâlinde
+No phone	Telefon yok
+Mirage Glass wallpaper	Mirage Glass duvar kâğıdı
+It shows behind the glass. Pick one of ours or your own image.	Camın arkasında görünür. Hazır olanlardan birini ya da kendi resmini seç.
+Liquid	Sıvı
+Boreal	Kutup ışığı
+Ocean	Okyanus
+Dunes	Kumullar
+Neon	Neon
+Forest	Orman
+Your image	Senin resmin
+Storage or USB	Bellek veya USB
+Choose image…	Resim seç…
+Glass	Cam
+Soft	Hafif
+Strong	Güçlü
+Darken the wallpaper	Arka planı karart
+A little	Biraz
+Wallpaper	Duvar kâğıdı
+Behind the glass. Also by long-pressing an empty spot on the home screen	Camın arkasında. Ana ekranda boş bir yere uzun basarak da
+Phone window	Telefon penceresi
+With no phone connected it shows the live map	Bağlı telefon yokken canlı haritayı gösterir
+In {} the window shows the map or your phone	{} temasında pencere haritayı veya telefonunu gösterir
+Glass cards over the wallpaper you choose (9 included or your own image). The Crux Link phone window sits on one side and, with no phone, shows the live map. The time, the weather, the speedometer in its three styles and the player with the album art behind the glass. Long-press an empty spot of the wallpaper to change it.	Seçtiğin duvar kâğıdının üzerinde cam kartlar (9 hazır ya da kendi resmin). Crux Link telefon penceresi bir yanda durur ve telefon yokken canlı haritayı gösterir. Saat, hava durumu, üç stilde hız göstergesi ve camın arkasında kapak resmiyle oynatıcı. Değiştirmek için duvar kâğıdında boş bir yere uzun bas.
+Aurora and Cobalto are free. The others are a one-time purchase on Google Play. All Crux features stay free.	Aurora ve Cobalto ücretsizdir. Diğerleri Google Play'den tek seferlik satın alınır. Crux'un tüm özellikleri ücretsiz kalır.
+Crux is free. Download it only from Google Play, GitHub or our website	Crux ücretsizdir. Yalnızca Google Play, GitHub veya web sitemizden indir
+The only official sources of Crux are Google Play, GitHub (github.com/lordnordic-debug/Crux) and our website. This is Crux on Google Play:	Crux'un tek resmi kaynakları Google Play, GitHub (github.com/lordnordic-debug/Crux) ve web sitemizdir. Google Play'deki Crux:
+If you enjoy Crux, give it a star on GitHub.	Crux'u beğendiysen GitHub'da yıldız ver.
+To install it, open “{}” with the screen's file manager.	Yüklemek için «{}» dosyasını ekranın dosya yöneticisiyle aç.
+Add folder…	Klasör ekle…
+Choose your videos folder (in the memory or on a USB drive) in Settings → Map & weather → Video folder.	Videolarının klasörünü (bellekte veya bir USB'de) Ayarlar → Harita ve hava durumu → Video klasörü bölümünden seç.
+Tap to choose your videos folder (in the memory or on a USB drive)	Videolarının klasörünü seçmek için dokun (bellekte veya bir USB'de)
+Couldn't open the folder	Klasör açılamadı
+Restore Google Play purchases	Google Play satın alımlarını geri yükle
+Your payment is pending. When Google confirms it, the theme unlocks by itself.	Ödemeniz beklemede. Google onayladığında tema kendiliğinden açılır.
+Check now	Şimdi kontrol et
+Connecting to Google Play…	Google Play'e bağlanılıyor…
+Buy {} once with Google Play. It's yours forever on every screen and phone with your Google account.	{} temasını Google Play ile bir kez satın alın. Google hesabınızla tüm ekranlarda ve telefonlarda sonsuza dek sizindir.
+All Crux features are still free.	Crux'un tüm özellikleri ücretsiz kalmaya devam ediyor.
+Buy · {}	Satın al · {}
+Buy	Satın al
+Restore purchases	Satın alımları geri yükle
+Payment pending	Ödeme beklemede
+{} is yours. Thanks for supporting Crux.	{} artık sizin. Crux'u desteklediğiniz için teşekkürler.
+Looking for your purchases on Google Play…	Google Play'deki satın alımlarınız aranıyor…
+We didn't find any themes bought with this Google account.	Bu Google hesabıyla satın alınmış tema bulunamadı.
+Done: you have 1 theme purchased.	Tamam: satın alınmış 1 temanız var.
+Done: you have {} themes purchased.	Tamam: satın alınmış {} temanız var.
+This theme isn't on sale on Google Play yet. Try again later.	Bu tema henüz Google Play'de satışta değil. Daha sonra tekrar deneyin.
+No connection to Google Play. Check the internet and try again.	Google Play bağlantısı yok. İnterneti kontrol edip tekrar deneyin.
+Google Play isn't available on this device or account. Open Play Store, sign in and try again.	Google Play bu cihazda veya hesapta kullanılamıyor. Play Store'u açın, oturum açın ve tekrar deneyin.
+Google Play couldn't complete the purchase. Try again; you weren't charged.	Google Play satın alımı tamamlayamadı. Tekrar deneyin; sizden ücret alınmadı.
+ADAS Vision	ADAS GÃ¶rÃ¼ÅŸÃ¼
+ADAS (Driver Assistance)	ADAS (SÃ¼rÃ¼cÃ¼ DesteÄŸi)
+Enable ADAS	ADAS'Ä± EtkinleÅŸtir
+Forward collision, lane departure, pedestrian & traffic alerts	Ã–n Ã§arpÄ±ÅŸma, ÅŸerit ihlali, yaya ve trafik uyarÄ±larÄ±
+Open ADAS Vision	ADAS GÃ¶rÃ¼ÅŸÃ¼nÃ¼ AÃ§
+Fullscreen camera, 3D road & reality modes	Tam ekran kamera, 3D yol ve gerÃ§eklik modlarÄ±
+ADAS settings	ADAS AyarlarÄ±
+Mode, camera source, calibration, alerts & neural pack	Mod, kamera kaynaÄŸÄ±, kalibrasyon, uyarÄ±lar ve nÃ¶ral paket
+3D Road	3D Yol
+Reality	GerÃ§eklik
+ADAS Â· Assist Only	ADAS Â· YalnÄ±zca Destek
+BRAKE!	FREN!
+Brake! Vehicle ahead	Fren yapÄ±n! Ã–nde araÃ§ var
+Pedestrian ahead	Ã–nde yaya var
+Lead vehicle moving	Ã–ndeki araÃ§ hareket etti
+Horizon	Ufuk
+Hood	Kaput
+Horizon updated	Ufuk gÃ¼ncellendi
+Horizon drift Â· Tap to calibrate	Ufuk kaymasÄ± Â· Kalibre etmek iÃ§in dokunun
+Drag horizon, hood & center to align	Hizalamak iÃ§in ufuk, kaput ve merkezi sÃ¼rÃ¼kleyin
+Camera Source	Kamera KaynaÄŸÄ±
+Camera source	Kamera kaynaÄŸÄ±
+Default mode	VarsayÄ±lan mod
+Open ADAS Fullscreen	ADAS Tam Ekran AÃ§
+Calibrate horizon & hood	Ufuk ve kaput kalibrasyonu
+ADAS on home map card	Ana harita kartÄ±nda ADAS
+Forward collision warning	Ã–n Ã§arpÄ±ÅŸma uyarÄ±sÄ±
+Lane departure warning	Åžerit takip uyarÄ±sÄ±
+Pedestrian & cyclist alert	Yaya ve bisikletli uyarÄ±sÄ±
+Lead vehicle departure	Ã–ndeki araÃ§ kalkÄ±ÅŸ uyarÄ±sÄ±
+Tier 2 Neural Pack	2. Kademe NÃ¶ral Paket
+Neural model pack	NÃ¶ral model paketi
+Companion engine	YardÄ±mcÄ± motor
+Offline map & GPS needed for 3D buildings	3D binalar iÃ§in Ã§evrimdÄ±ÅŸÄ± harita ve GPS gerekli
+ADAS paused: head unit hot	ADAS duraklatÄ±ldÄ±: Ã¼nite sÄ±cak
+ADAS alerts muted	ADAS uyarÄ±larÄ± sessize alÄ±ndÄ±
+ADAS alerts active	ADAS uyarÄ±larÄ± etkin
+ADAS is a driving aid only. Camera vision may miss vehicles, lanes, or pedestrians in poor weather, glare, or night conditions. Always keep your eyes on the road and stay in full control of your vehicle.	ADAS yalnÄ±zca bir sÃ¼rÃ¼ÅŸ desteÄŸidir. KÃ¶tÃ¼ hava, parlama veya gece koÅŸullarÄ±nda kamera araÃ§larÄ±, ÅŸeritleri veya yayalarÄ± kaÃ§Ä±rabilir. GÃ¶zÃ¼nÃ¼zÃ¼ daima yolda tutun ve aracÄ±n tam kontrolÃ¼nÃ¼ koruyun.
+I Understand	AnladÄ±m
+Demo Simulation	Demo SimÃ¼lasyon
+USB UVC	USB UVC
+System Camera	Sistem KamerasÄ±
+USB camera unplugged	USB kamera Ã§Ä±karÄ±ldÄ±
+Companion app not installed	YardÄ±mcÄ± uygulama yÃ¼klÃ¼ deÄŸil
+Requires Android 5.0+	Android 5.0+ gerektirir
+Not downloaded	Ä°ndirilmedi
+Enable Tier 2 neural detector	2. Kademe nÃ¶ral algÄ±layÄ±cÄ±yÄ± aÃ§

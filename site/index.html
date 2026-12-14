@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Crux Auto · Open-Source Android Auto Power Companion</title>
+<meta name="description" content="Free, ad-free, open-source Android Auto companion powered by Crux's offline maps, live OBD-II Surface gauges, pure-Java 3D ADAS vision, along-route weather, and multi-faith radio."/>
+<meta name="theme-color" content="#0A0B0E"/>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+<style>
+:root{
+  --bg:#0A0B0E;--panel:#13161D;--panel2:#191D26;--line:rgba(255,255,255,.09);
+  --t:#F2F4F8;--m:#94A3B8;--a:#FE3211;--a2:#FF6A3D;--ok:#10B981;--cyan:#38BDF8;--r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,100% - 40px);margin:0 auto}
+header{position:sticky;top:0;z-index:40;background:rgba(10,11,14,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.3px}
+.brand svg{width:32px;height:32px}
+.nav ul{display:flex;gap:22px;list-style:none;margin-left:auto;font-size:14.5px;color:var(--m)}
+.nav ul a:hover{color:var(--t)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 20px;border-radius:13px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:transform .18s,box-shadow .22s,background .18s}
+.btn:active{transform:scale(.97)}
+.btn-a{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;box-shadow:0 10px 28px -8px rgba(254,50,17,.65)}
+.btn-a:hover{transform:translateY(-2px);box-shadow:0 14px 36px -6px rgba(254,50,17,.8)}
+.btn-g{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--t)}
+.btn-g:hover{background:rgba(255,255,255,.11)}
+.btn-s{height:38px;padding:0 14px;font-size:13.5px;border-radius:10px}
+.hero{padding:68px 0 42px;background:radial-gradient(620px 340px at 72% 18%,rgba(254,50,17,.18),transparent 70%),radial-gradient(500px 300px at 18% 12%,rgba(56,189,248,.12),transparent 70%)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:99px;background:rgba(254,50,17,.14);border:1px solid rgba(254,50,17,.35);color:#FFB3A3;font-size:12.5px;font-weight:600;margin-bottom:18px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--a)}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-1.2px;font-weight:900;max-width:780px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin-top:16px;font-size:18px;color:var(--m);max-width:680px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;font-size:13px;color:var(--m)}
+.meta span b{color:var(--t)}
+
+/* Simulator */
+.sim-section{padding:36px 0 64px}
+.sim-frame{background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:18px;box-shadow:0 30px 70px -24px rgba(0,0,0,.75)}
+.sim-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.sim-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.sim-tab{height:36px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--m);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.sim-tab.active{background:rgba(254,50,17,.18);border-color:rgba(254,50,17,.55);color:#fff}
+.hu-screen{position:relative;display:grid;grid-template-columns:64px 1fr 270px;gap:10px;background:#07090D;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:10px;min-height:360px}
+.hu-rail{background:#10141C;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:12px 0;font-size:11px;color:var(--m)}
+.hu-rail .dot{width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.07);display:grid;place-items:center;font-weight:800;color:var(--t);cursor:pointer}
+.hu-rail .dot.on{background:var(--a);color:#fff}
+.hu-main{position:relative;background:#0E131D;border-radius:14px;overflow:hidden;min-height:340px}
+canvas#simCanvas{width:100%;height:100%;display:block}
+.hu-coolwalk{display:flex;flex-direction:column;gap:10px}
+.cw-card{flex:1;background:#121620;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.cw-tag{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--cyan);font-weight:700}
+.cw-title{font-size:17px;font-weight:700;margin-top:4px}
+.cw-sub{font-size:13px;color:var(--m)}
+.cw-pill{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:5px 10px;border-radius:8px;background:rgba(16,185,129,.14);color:#6EE7B7;font-size:12px;font-weight:600;width:max-content}
+
+/* Sections */
+section.pad{padding:52px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3.2vw,34px);font-weight:800;letter-spacing:-.5px;margin-bottom:10px}
+.sub{color:var(--m);max-width:650px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.card h3{font-size:17px;font-weight:700;margin-bottom:6px}
+.card p{font-size:14px;color:var(--m)}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:rgba(254,50,17,.15);color:#FFA694;margin-bottom:10px}
+.badge.ok{background:rgba(16,185,129,.15);color:#6EE7B7}
+.badge.cyan{background:rgba(56,189,248,.15);color:#7DD3FC}
+
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:14px}
+th{background:var(--panel2);font-weight:700}
+tr:last-child td{border-bottom:0}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.step-num{width:28px;height:28px;border-radius:8px;background:var(--a);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:10px}
+
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--m);font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+@media (max-width:860px){
+  .hu-screen{grid-template-columns:1fr}
+  .hu-rail{flex-direction:row;padding:8px 12px}
+  .nav ul{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#181B23"/><path d="M32 13L18 49L32 41L46 49Z" fill="#FE3211"/><path d="M32 20L23 44L32 38L41 44Z" fill="#FFF"/></svg>
+      <span>Crux Auto</span>
+    </a>
+    <ul>
+      <li><a href="#simulator">Simulator</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#flavors">Power vs Play</a></li>
+      <li><a href="#install">Install</a></li>
+    </ul>
+    <a class="btn btn-a btn-s" href="https://github.com/nothanks91/Crux-Auto/releases/download/beta/CruxAuto-beta.apk">Download APK</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="pill"><i></i> Open-Source · GPL-3.0 · Android 8.0+ &amp; Android Auto</div>
+      <h1>Your phone's <em>power-user cockpit</em> on Android Auto.</h1>
+      <p class="lead">
+        Built on Crux's pure-Java navigation, OBD-II, ADAS, weather, and multi-faith engines — now running natively on Android Auto with live Canvas gauges, offline Mapsforge routing, and Coolwalk split-screen audio.
+      </p>
+      <div class="cta">
+        <a class="btn btn-a" href="https://github.com/nothanks91/Crux-Auto/releases/download/beta/CruxAuto-beta.apk">Download Power Beta APK</a>
+        <a class="btn btn-g" href="https://github.com/nothanks91/Crux-Auto/releases">All Releases</a>
+        <a class="btn btn-g" href="https://github.com/nothanks91/Crux-Auto">GitHub Repo</a>
+      </div>
+      <div class="meta">
+        <span><b>Zero ads</b> or tracking</span>
+        <span><b>Hybrid core:</b> Java :core + Kotlin Compose Material 3</span>
+        <span><b>16 languages</b> built-in</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="simulator" class="sim-section">
+    <div class="wrap">
+      <div class="sim-frame">
+        <div class="sim-top">
+          <div>
+            <strong>Interactive Android Auto Head-Unit Preview</strong>
+            <div style="font-size:13px;color:var(--m)">Switch surface modes just like the in-car ActionStrip</div>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab active" data-mode="map">Offline Map + HUD</button>
+            <button class="sim-tab" data-mode="obd">OBD-II Cockpit</button>
+            <button class="sim-tab" data-mode="adas">ADAS 3D Road</button>
+          </div>
+        </div>
+        <div class="hu-screen">
+          <div class="hu-rail">
+            <div class="dot on" data-mode="map" title="Map">NAV</div>
+            <div class="dot" data-mode="obd" title="OBD">OBD</div>
+            <div class="dot" data-mode="adas" title="ADAS">3D</div>
+            <div id="clockLbl" style="font-weight:700">16:20</div>
+          </div>
+          <div class="hu-main">
+            <canvas id="simCanvas" width="760" height="360"></canvas>
+          </div>
+          <div class="hu-coolwalk">
+            <div class="cw-card">
+              <div>
+                <div class="cw-tag">Multi-Faith Companion</div>
+                <div class="cw-title" id="cwPrayer">Maghrib in 00:18:42</div>
+                <div class="cw-sub">Qibla 260° · Route alert ready if ETA &gt; window</div>
+              </div>
+              <div class="cw-pill">Media3 · Quran Radio Live</div>
+            </div>
+            <div class="cw-card">
+              <div>
+                <div class="cw-tag">Along-Route Weather &amp; Trip</div>
+                <div class="cw-title" id="cwWeather">21°C Clear · Eco 98/100</div>
+                <div class="cw-sub" id="cwTrip">14.6 km · 0 harsh events · Parked pin auto-saved</div>
+              </div>
+              <div class="cw-pill" style="background:rgba(56,189,248,.14);color:#7DD3FC">Speed Limit 80 km/h · Overpass</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="pad">
+    <div class="wrap">
+      <h2>Ported from Crux. Supercharged for Android Auto.</h2>
+      <p class="sub">Every core engine lives in a shared pure-Java <code>:core</code> library paired with a Kotlin Android Auto &amp; Material 3 Compose shell.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="badge">Navigation</div>
+          <h3>Offline .map &amp; A* Routing</h3>
+          <p>Download Mapsforge country maps in-app for offline tile rendering and routing when cell signal disappears, plus OSRM routes and instrument cluster turn guidance.</p>
+        </div>
+        <div class="card">
+          <div class="badge cyan">Road Awareness</div>
+          <h3>Speed Limits &amp; Camera Tiles</h3>
+          <p>21-day cached OpenStreetMap Overpass tiles deliver speed limits, speed cameras, rail crossings, speed bumps, tolls, and tunnel warnings.</p>
+        </div>
+        <div class="card">
+          <div class="badge">OBD-II + OEM</div>
+          <h3>Live Surface Gauges &amp; DTCs</h3>
+          <p>ELM327 via Bluetooth, Wi-Fi TCP, USB, or Demo mode fused with CarHardwareManager OEM data. Pre-drive battery checks and offline SAE fault lookup + AI explainers.</p>
+        </div>
+        <div class="card">
+          <div class="badge">ADAS Vision</div>
+          <h3>30 FPS 3D Road Copilot</h3>
+          <p>Phone Camera2 or Demo simulation drives Forward Collision, Lane Departure (&ge;45 km/h), Pedestrian corridor, and Lead-Vehicle Departure alerts.</p>
+        </div>
+        <div class="card">
+          <div class="badge ok">Faith + Media3</div>
+          <h3>Multi-Faith &amp; Coolwalk Radio</h3>
+          <p>Islam, Christianity, Judaism, Hinduism &amp; Sikhism: solar schedules, compasses, TTS travel prayers, nearest worship routing, and split-screen devotional radio.</p>
+        </div>
+        <div class="card">
+          <div class="badge cyan">Trip &amp; Weather</div>
+          <h3>Route Weather &amp; Eco Logger</h3>
+          <p>Samples Open-Meteo along active routes for rain/storms ahead, logs trip distance &amp; eco score with 1-tap CSV export, and saves parked GPS pins on disconnect.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flavors" class="pad">
+    <div class="wrap">
+      <h2>Power Build vs Play Build</h2>
+      <p class="sub">One codebase, two Gradle product flavors so power users get everything today while keeping a clean Play Store path.</p>
+      <table>
+        <thead>
+          <tr><th>Capability</th><th>Power Flavor (<code>com.crux.auto</code>)</th><th>Play Flavor (<code>com.crux.auto.play</code>)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Offline Navigation, RoadInfo, Weather, Faith &amp; Media3</td><td>Included</td><td>Included</td></tr>
+          <tr><td>Android Auto OBD-II Canvas Cockpit Gauges</td><td>Full 30 FPS Surface Cluster</td><td>Template Summary (<code>PaneTemplate</code>)</td></tr>
+          <tr><td>Android Auto 3D ADAS Road Surface</td><td>Unlocked (Demo &amp; Camera2)</td><td>Disabled on AA Surface</td></tr>
+          <tr><td>Android Auto Host Validation</td><td>All hosts + DHU (Developer Unknown Sources)</td><td>Play allowlist in release</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="install" class="pad">
+    <div class="wrap">
+      <h2>Install the Power Build in 60 Seconds</h2>
+      <p class="sub">No root required. Works on Android 8.0+ phones with wired or wireless Android Auto.</p>
+      <div class="steps">
+        <div class="card"><div class="step-num">1</div><h3>Install APK</h3><p>Download <code>CruxAuto-beta.apk</code> from GitHub Releases and install it on your phone.</p></div>
+        <div class="card"><div class="step-num">2</div><h3>Unlock AA Developer Mode</h3><p>Phone Settings &rarr; Apps &rarr; Android Auto &rarr; Additional settings &rarr; tap <b>Version</b> 10 times.</p></div>
+        <div class="card"><div class="step-num">3</div><h3>Allow Unknown Sources</h3><p>Open the 3-dot menu &rarr; Developer settings &rarr; enable <b>Unknown sources</b>.</p></div>
+        <div class="card"><div class="step-num">4</div><h3>Drive or Test Demo</h3><p>Toggle <b>OBD Demo</b> or <b>ADAS Simulation</b> on the phone Home tab to preview immediately in your car or DHU.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px">
+    <span>Crux Auto · Open-Source (GPL-3.0) · Companion to <a href="https://github.com/nothanks91/Crux" style="color:var(--t);text-decoration:underline">Crux</a></span>
+    <span>Do not interact with screens while driving.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
