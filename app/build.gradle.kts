@@ -26,6 +26,9 @@ android {
                 storePassword = System.getenv("CRUX_KEYSTORE_PASSWORD")
                 keyAlias = System.getenv("CRUX_KEY_ALIAS")
                 keyPassword = System.getenv("CRUX_KEY_PASSWORD")
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
             }
         }
     }
@@ -48,7 +51,7 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfigs.findByName("release")?.let { signingConfig = it }
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
