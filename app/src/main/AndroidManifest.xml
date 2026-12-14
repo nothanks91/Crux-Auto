@@ -64,7 +64,9 @@
         <service
             android:name=".car.CruxCarAppService"
             android:exported="true"
-            android:foregroundServiceType="location">
+            android:foregroundServiceType="location"
+            android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name">
             <intent-filter>
                 <action android:name="androidx.car.app.CarAppService" />
                 <category android:name="androidx.car.app.category.NAVIGATION" />
@@ -77,7 +79,6 @@
             android:foregroundServiceType="mediaPlayback">
             <intent-filter>
                 <action android:name="androidx.media3.session.MediaLibraryService" />
-                <action android:name="android.media.browse.MediaBrowserService" />
             </intent-filter>
         </service>
 

@@ -67,17 +67,19 @@ jobs:
         if: steps.check.outputs.skip != 'true'
         run: ./gradlew --no-daemon :core:testDebugUnitTest :app:testPowerDebugUnitTest
 
-      - name: Build release APKs
+      - name: Build release APKs and AAB bundles
         if: steps.check.outputs.skip != 'true'
         env:
           CRUX_KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           CRUX_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           CRUX_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          ./gradlew --no-daemon assemblePowerRelease assemblePlayRelease
+          ./gradlew --no-daemon assemblePowerRelease assemblePlayRelease bundlePowerRelease bundlePlayRelease
           mkdir -p "$RUNNER_TEMP/release-apks"
           cp app/build/outputs/apk/power/release/*.apk "$RUNNER_TEMP/release-apks/CruxAuto-power-$VERSION.apk"
           cp app/build/outputs/apk/play/release/*.apk "$RUNNER_TEMP/release-apks/CruxAuto-play-$VERSION.apk"
+          cp app/build/outputs/bundle/powerRelease/*.aab "$RUNNER_TEMP/release-apks/CruxAuto-power-$VERSION.aab"
+          cp app/build/outputs/bundle/playRelease/*.aab "$RUNNER_TEMP/release-apks/CruxAuto-play-$VERSION.aab"
 
       - name: Prepare release notes
         if: steps.check.outputs.skip != 'true'
@@ -98,4 +100,4 @@ jobs:
           target_commitish: ${{ github.sha }}
           name: Crux Auto ${{ env.VERSION }}
           body_path: ${{ runner.temp }}/notes.md
-          files: ${{ runner.temp }}/release-apks/*.apk
+          files: ${{ runner.temp }}/release-apks/*

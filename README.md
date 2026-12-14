@@ -36,13 +36,11 @@
 | **`power`** | `com.crux.auto` | GitHub / sideload power-user edition. Unlocks live Canvas OBD-II gauges & 3D ADAS road view on Android Auto `Surface` and accepts all AA hosts/DHU. |
 | **`play`** | `com.crux.auto.play` | Store-ready template-compliant edition using standard `PaneTemplate` / `ListTemplate` and Play host allowlist validation. |
 
-## Installing the Power Build on Android Auto
+## Installing on Android Auto
 
-1. Download **`CruxAuto-beta.apk`** (or the latest release APK) from [GitHub Releases](https://github.com/nothanks91/Crux-Auto/releases) and install it on your Android 8.0+ phone.
-2. On your phone, open **Settings → Apps → Android Auto → Additional settings in the app**.
-3. Tap **Version** 10 times to enable **Developer mode**.
-4. Open the **⋮ menu → Developer settings** and check **Unknown sources**.
-5. Connect to your car (or Android Auto Desktop Head Unit).
+> **Important (Android Auto `CarAppService` restriction):** Google blocks manually sideloaded Navigation/Template (`CarAppService`) APKs on real cars even when *Unknown sources* is enabled in AA Developer Settings.
+> - **For a real car (recommended):** Upload `CruxAuto-power-<version>.aab` (or `CruxAuto-play-<version>.aab`) from [GitHub Releases](https://github.com/nothanks91/Crux-Auto/releases) to **Google Play Console → Internal Testing** (no Google review required, live in minutes) and install onto your phone via Play Store.
+> - **For PC testing without a car:** Run Google's **Desktop Head Unit (DHU)** over USB (`adb forward tcp:5277 tcp:5277`) with **Unknown sources** enabled in AA Developer settings.
 
 ## Building Locally
 

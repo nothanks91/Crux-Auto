@@ -233,13 +233,13 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--m);font-size:
 
   <section id="install" class="pad">
     <div class="wrap">
-      <h2>Install the Power Build in 60 Seconds</h2>
-      <p class="sub">No root required. Works on Android 8.0+ phones with wired or wireless Android Auto.</p>
+      <h2>Install &amp; Test on Android Auto</h2>
+      <p class="sub">Android Auto blocks manually sideloaded Navigation (<code>CarAppService</code>) APKs on real cars even with Unknown sources enabled. Use Play Console Internal Testing (<code>.aab</code>) for real cars or DHU on PC.</p>
       <div class="steps">
-        <div class="card"><div class="step-num">1</div><h3>Install APK</h3><p>Download <code>CruxAuto-beta.apk</code> from GitHub Releases and install it on your phone.</p></div>
-        <div class="card"><div class="step-num">2</div><h3>Unlock AA Developer Mode</h3><p>Phone Settings &rarr; Apps &rarr; Android Auto &rarr; Additional settings &rarr; tap <b>Version</b> 10 times.</p></div>
-        <div class="card"><div class="step-num">3</div><h3>Allow Unknown Sources</h3><p>Open the 3-dot menu &rarr; Developer settings &rarr; enable <b>Unknown sources</b>.</p></div>
-        <div class="card"><div class="step-num">4</div><h3>Drive or Test Demo</h3><p>Toggle <b>OBD Demo</b> or <b>ADAS Simulation</b> on the phone Home tab to preview immediately in your car or DHU.</p></div>
+        <div class="card"><div class="step-num">1</div><h3>Download AAB / APK</h3><p>Grab <code>CruxAuto-power-1.0.1.aab</code> (for real cars) or <code>CruxAuto-beta.apk</code> (for phone/DHU) from GitHub Releases.</p></div>
+        <div class="card"><div class="step-num">2</div><h3>Real Car: Play Internal Track</h3><p>Upload the <code>.aab</code> to Google Play Console &rarr; Internal Testing (no review needed) and install via Play Store on your phone.</p></div>
+        <div class="card"><div class="step-num">3</div><h3>PC Testing: AA DHU</h3><p>Enable AA Developer Mode &rarr; <b>Unknown sources</b>, start Head Unit Server, and run Google's Desktop Head Unit over ADB.</p></div>
+        <div class="card"><div class="step-num">4</div><h3>Preview with Demo Mode</h3><p>Toggle <b>OBD Demo</b> or <b>ADAS Simulation</b> on the phone Home tab to test gauges and 3D ADAS immediately.</p></div>
       </div>
     </div>
   </section>

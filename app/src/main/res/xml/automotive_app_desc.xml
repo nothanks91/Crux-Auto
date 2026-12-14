@@ -1,4 +1,4 @@
-<automotiveApp>
-    <uses name="template" />
-    <uses name="media" />
+<?xml version="1.0" encoding="utf-8"?>
+<automotiveApp xmlns:tools="http://schemas.android.com/tools">
+    <uses name="template" tools:ignore="InvalidUsesTagAttribute" />
 </automotiveApp>
